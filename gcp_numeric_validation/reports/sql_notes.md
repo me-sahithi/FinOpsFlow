@@ -27,3 +27,21 @@ Suggested SQL types are based on the observed CSV fields and values. Adjust prec
 - Validate `Unrounded Cost ($)` against `Usage Quantity * Cost per Quantity ($)` with a $0.01 tolerance during ingestion.
 - Keep date columns as timestamp types, not VARCHAR, after validating their formats.
 - No observed nulls were present in the supplied file; choose NOT NULL based on application requirements.
+
+
+## Additional validation rules and observed results
+
+### Date order
+- Require `Usage End Date >= Usage Start Date` for each usage record.
+- Parse both values as `DATETIME`/`TIMESTAMP` before comparing; reject or quarantine unparseable timestamps.
+- Observed parse failures: 0; observed rows with end before start: 0.
+- Example check: `CHECK (usage_end_date >= usage_start_date)` where supported and where both values are non-null.
+
+### Negative quantities and unit prices
+- Observed negative `Usage Quantity` values: 0; observed negative `Cost per Quantity ($)` values: 0. None were present in this dataset.
+- Do not assume negatives are always invalid in future billing feeds: negative quantities or amounts can encode credits, refunds, reversals, or corrections. Preserve and classify legitimate adjustment records. If the source contract explicitly defines this as usage charges only, flag negatives for manual review or quarantine rather than silently changing their sign or deleting them.
+- Only enforce `CHECK (usage_quantity >= 0)` and `CHECK (cost_per_quantity_usd >= 0)` if the business/source contract excludes adjustment rows.
+
+### Rounded cost and zero amounts
+- Compare `Rounded Cost ($)` with `Unrounded Cost ($)` rounded to the nearest whole dollar. The observed mismatch count is 2 of 124,275. The two mismatches are exact .50 ties and reflect a tie-breaking convention difference; agree the rounding mode with the upstream billing system before enforcing a strict database constraint.
+- 13 rows have both `Rounded Cost ($)` and `Total Cost (INR)` equal to zero. Their unrounded USD amounts range from $0.1382 to $0.4893, below $0.50, so the zeros are consistent with whole-dollar rounding.

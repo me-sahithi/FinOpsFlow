@@ -94,3 +94,25 @@ Tolerance: **$0.01**; a mismatch is a row where the absolute difference exceeds 
 - CPU and memory utilization values all fall within the required 0–100 range.
 - The unrounded cost formula passes the $0.01 tolerance check.
 - IQR outliers are present in `Usage Quantity`, `Unrounded Cost ($)`, `Rounded Cost ($)`, and `Total Cost (INR)`; these are statistical flags for review, not automatically invalid records.
+
+
+## Additional reviewer-requested validations
+
+### Rounded Cost ($) versus Unrounded Cost ($)
+- Compared all 124,275 rows against nearest-whole-dollar rounding using pandas round-half-to-even semantics.
+- Mismatch count: **2**.
+- The two mismatches are tie cases: $3,613.50 was stored as $3,613 (expected $3,614 under ties-to-even), and $3,838.50 was stored as $3,839 (expected $3,838 under ties-to-even). Confirm the producer's tie-breaking convention if exact replication is required.
+
+### Zero rounded cost investigation
+- 13 rows have zero Rounded Cost ($) and/or Total Cost (INR); all 13 have both fields equal to zero.
+- Their underlying Unrounded Cost ($) values range from $0.1382 to $0.4893, all below $0.50. These zero amounts are consistent with rounding to the nearest whole dollar. The INR zeros follow from the rounded USD amount being zero.
+
+### Date validation
+- Parsed both usage date columns as datetimes: parse failures = 0.
+- Rows where Usage End Date is earlier than Usage Start Date: **0**.
+- Rule: `Usage End Date >= Usage Start Date`.
+
+### Negative quantities and prices
+- Negative Usage Quantity values: **0**.
+- Negative Cost per Quantity ($) values: **0**.
+- No negative values were observed in either field. Keep the validation in place for future loads. If future negative entries represent credits/refunds/reversals, preserve and classify them rather than silently removing them; if the feed is charges-only, flag them for review.
