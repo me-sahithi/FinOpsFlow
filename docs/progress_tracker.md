@@ -36,8 +36,11 @@
 | Memory utilisation distribution | Completed |
 | Low-utilisation analysis by service | Completed |
 | EDA findings and interpretations documented | Completed |
-| Progress tracker update | In progress |
+| EDA report (`eda_report.md`) | Completed |
+| EDA documentation review | Completed |
+| Progress tracker update | Completed |
 | Git commit and push of latest work | Pending |
+
 
 ## 3. EDA Key Findings
 
@@ -55,11 +58,22 @@
 
 ## 4. Pending Work
 
-- Review and finalise the EDA notebook.
-- Update and verify project documentation.
-- Commit and push the latest changes to `me-sahithi`.
-- Continue integration with other team members' work.
-- Complete remaining project deliverables and dashboard preparation.
+| Task | Responsible Member(s) | Status |
+|---|---|---|
+| Numeric data validation and cost checks | Member 2 | In progress |
+| Dimension cleaning and validation | Member 3 | In progress |
+| Data quality, anomaly and low-utilisation validation | Member 4 | In progress |
+| Complete and review all members' deliverables | All members | Pending |
+| Review and merge members' Pull Requests | Team Leader | Pending |
+| Integrate cleaned datasets into the final project dataset | Team | Pending |
+| Complete SQLite database and SQL queries | Team | Pending |
+| Complete simulated business and unit economics table | Team | Pending |
+| Build all 7 Power BI dashboard pages | Team | Pending |
+| Complete Project Charter and project documentation | Team | In progress |
+| Prepare final project report | Team | Pending |
+| Conduct peer review and final validation | All members | Pending |
+| Prepare preview presentation and mentor update | Team Leader / Team | Pending |
+| Final project integration and submission | All members | Pending |
 
 ## 5. GitHub Workflow
 
