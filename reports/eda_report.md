@@ -260,6 +260,23 @@ A bar chart was created to compare the number of billing records across months.
 
 Monthly record counts vary over the analysis period. December 2023 has the lowest record count, which may require further investigation. A lower count alone does not establish missing or incomplete data.
 
+### December 2023 Billing Record Investigation
+
+A daily billing-record investigation was performed to understand why December 2023 had the lowest monthly record count.
+
+**Key findings:**
+- Total December 2023 records: 4,237.
+- Daily record counts were generally higher during the first part of the month.
+- A decline was observed during the final week.
+- December 30 had only 17 records.
+- No records had a usage start date on December 31.
+- The latest usage end date was December 31, 2023.
+- Only 12 records had a usage end date on December 31.
+
+**Conclusion:**
+
+The dataset shows a noticeable decline in billing-record start dates toward the end of December 2023. This pattern requires further investigation. The available results do not establish whether the decline represents missing data or an underlying usage pattern.
+
 ## 16. Single-Month and Multi-Month Usage Analysis
 
 Billing records were classified according to whether their usage periods span more than one calendar month.
