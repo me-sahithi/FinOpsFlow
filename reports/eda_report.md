@@ -132,19 +132,43 @@ These measurements help understand resource usage patterns and support further u
 Low-utilisation analysis was performed to identify billing records where both CPU and memory utilisation were below 20%.
 
 **Condition used:**
-
 - CPU Utilization (%) < 20
 - Memory Utilization (%) < 20
+
+### 9.1 Overall Low-Utilisation Findings
 
 **Key findings:**
 - Low-utilisation billing records: 4,943.
 - Associated unrounded cost: approximately $6,947,094.31.
-- Cloud Tasks has the highest associated low-utilisation cost.
+- Distinct resources represented: 979.
+- Cloud Tasks has the highest associated low-utilisation cost, at approximately $669,611.56.
 - Cloud SQL has the highest number of low-utilisation billing records, with 314 records.
 
-These results identify billing records that may deserve further investigation for possible optimisation.
+### 9.2 Hours-Based Low-Utilisation Analysis
 
-**Important note:** These are billing records, not necessarily unique resources. The associated cost should not be treated as confirmed savings. Further investigation is required before estimating actual cost savings.
+A separate analysis was performed using only billing records with the usage unit set to Hours. This provides a narrower view of potential compute-resource optimisation candidates.
+
+**Additional condition:**
+- Usage Unit = Hours.
+
+**Key findings:**
+- Hours-based low-utilisation records: 1,380.
+- Associated unrounded cost: approximately $979,242.60.
+- Distinct resources represented: 270.
+- Six services were included in this analysis.
+
+| Service | Billing Records | Associated Cost (USD) |
+|---|---:|---:|
+| Cloud SQL | 314 | 220,122.45 |
+| Cloud Spanner | 256 | 193,454.75 |
+| App Engine | 187 | 144,291.68 |
+| Compute Engine | 202 | 143,137.19 |
+| Cloud Dataproc | 178 | 140,618.73 |
+| Cloud Dataflow | 243 | 137,617.81 |
+| **Total** | **1,380** | **979,242.60** |
+
+**Important note:** These figures represent associated billing costs, not confirmed savings. The results identify records and resources that may require further investigation before any cost optimisation or savings estimates are made. CPU and memory utilisation may not be meaningful indicators for every service type, so the hours-based analysis provides a more focused comparison.
+
 
 ## 10. Visualisations Created
 
@@ -275,7 +299,15 @@ A daily billing-record investigation was performed to understand why December 20
 
 **Conclusion:**
 
-The dataset shows a noticeable decline in billing-record start dates toward the end of December 2023. This pattern requires further investigation. The available results do not establish whether the decline represents missing data or an underlying usage pattern.
+The investigation identified a substantial decline in billing-record start dates during the final week of December 2023.
+
+The average daily record count from January 2022 to November 2023 was approximately 171.7 records. In comparison, daily records declined from 133 on December 24 to just 17 on December 30, with no records starting on December 31.
+
+The average usage duration also declined towards the end of December, from 66.8 hours on December 24 to 10.1 hours on December 30, compared with an overall average of 138.3 hours.
+
+These findings strongly suggest that the dataset ends around December 31, 2023, and that December 2023 has incomplete coverage.
+
+**Important implication:** December 2023's lower billing-record count and cost should not be interpreted as a normal monthly trend or evidence of cost savings. Monthly costs are allocated using the usage start month, so this boundary effect should be considered when interpreting monthly comparisons.
 
 ## 16. Single-Month and Multi-Month Usage Analysis
 
@@ -287,15 +319,15 @@ The `spans_months` column was used for this analysis.
 
 | Usage category | Number of records | Percentage |
 |---|---:|---:|
-| Single-month records | 101,683 | 81.81% |
-| Multi-month records | 22,592 | 18.19% |
+| Single-month records | 101,683 | 81.82% |
+| Multi-month records | 22,592 | 18.18% |
 | Total | 124,275 | 100% |
 
 A bar chart was created to compare single-month and multi-month billing records.
 
 **Observation:**
 
-Most billing records fall within a single calendar month, while approximately 18.19% span multiple months.
+Most billing records fall within a single calendar month, while approximately 18.18% span multiple months.
 
 Multi-month records require careful consideration when allocating costs to individual months, as the full record cost should not automatically be assigned to only one month.
 
@@ -320,3 +352,21 @@ The relationship between CPU utilisation, memory utilisation and unrounded cloud
 A correlation heatmap was generated to visualise these relationships.
 
 **Note:** Correlation does not imply causation. These results describe linear relationships across the dataset and do not establish that utilisation has no effect on cost in every service or resource.
+
+## 18. Limitations and Considerations
+
+The following limitations should be considered when interpreting the analysis:
+
+1. **Synthetic dataset:** The dataset is synthetic and may not fully represent actual cloud billing patterns or real-world business conditions.
+
+2. **Usage-based cost allocation:** Monthly cost analysis uses the usage start month. Records spanning multiple calendar months may therefore affect monthly cost interpretation.
+
+3. **Multi-month billing records:** Approximately 18.18% of records span multiple calendar months. Their costs should be interpreted carefully when performing monthly comparisons.
+
+4. **Incomplete December 2023 coverage:** The sharp decline in daily billing records toward the end of December 2023 suggests that the dataset may end around December 31, 2023. December's lower cost should not be interpreted as a normal monthly trend or confirmed savings.
+
+5. **Low-utilisation does not mean confirmed savings:** Billing costs associated with low-utilisation records are potential investigation candidates, not guaranteed savings.
+
+6. **Utilisation and cost relationship:** The correlation analysis shows very weak linear relationships between CPU utilisation, memory utilisation and cost. This does not establish that utilisation has no effect on cloud costs.
+
+7. **Simulated business assumptions:** Any business metrics, unit economics or savings scenarios introduced later should be clearly labelled as illustrative or hypothetical.
