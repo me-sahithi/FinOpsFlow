@@ -1,4 +1,7 @@
-data/
+data/*
+!data/
+!data/master_v0.1.csv
+
 .ipynb_checkpoints/
 __pycache__/
 *.py[cod]
