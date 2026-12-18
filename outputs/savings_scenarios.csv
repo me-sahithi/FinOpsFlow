@@ -1,0 +1,8 @@
+Service Name,Low_Utilisation_Records,Low_Utilisation_Cost_USD,Estimated_Low_Savings_20pct_USD,Estimated_Base_Savings_30pct_USD,Estimated_High_Savings_50pct_USD,Savings_Status
+App Engine,187,144291.6808,28858.336160000003,43287.50424,72145.8404,Hypothetical Estimate - Not Actual Savings
+Cloud Dataflow,243,137617.8065,27523.5613,41285.34195,68808.90325,Hypothetical Estimate - Not Actual Savings
+Cloud Dataproc,178,140618.7274,28123.74548,42185.61822,70309.3637,Hypothetical Estimate - Not Actual Savings
+Cloud SQL,314,220122.4493,44024.48986,66036.73479,110061.22465,Hypothetical Estimate - Not Actual Savings
+Cloud Spanner,256,193454.7455,38690.9491,58036.42365,96727.37275,Hypothetical Estimate - Not Actual Savings
+Compute Engine,202,143137.1924,28627.43848,42941.15772,71568.5962,Hypothetical Estimate - Not Actual Savings
+TOTAL,1380,979242.6019,195848.52038,293772.78057000006,489621.30095,Hypothetical Estimate - Not Actual Savings
