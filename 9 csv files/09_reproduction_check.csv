@@ -1,0 +1,22 @@
+Item,Earlier finding,Reproduced now,Status,Note
+Rows in file,"124,275","124,275",MATCH,
+Missing values,0,0,MATCH,
+Full duplicate rows,0,0,MATCH,
+Duplicate Resource+Start+End,0,0,MATCH,
+Cost = Qty x Rate mismatches,0,0,MATCH,
+ZERO_COST rows,13,13,MATCH,
+HIGH_COST rows,357,358,DIFFERENT,Earlier method rounded the z-score to 2 decimals. Exact rule gives 358.
+LONG_WINDOW rows,367,367,MATCH,
+UTIL_EXTREME rows,28,28,MATCH,
+Unique unusual records,698,699,DIFFERENT,Follows from HIGH_COST: exact rule gives 699 (earlier 698).
+Records with more than one flag,67,67,MATCH,Direct count. Equals total flags - unique records only because no record has 3+ flags.
+Low-util rows (both < 20%),"4,943","4,943",MATCH,
+Very-low rows (both < 10%),"1,223","1,223",MATCH,
+"Low-util cost, $ million",6.95,6.95,MATCH,
+"Very-low cost, $ million",1.68,1.68,MATCH,
+"Headline saving Low, $ million",0.20,0.20,MATCH,
+"Headline saving Base, $ million",0.29,0.29,MATCH,
+"Headline saving High, $ million",0.49,0.49,MATCH,
+"All-services saving Low, $ million",1.39,1.39,MATCH,
+"All-services saving Base, $ million",2.08,2.08,MATCH,
+"All-services saving High, $ million",3.47,3.47,MATCH,

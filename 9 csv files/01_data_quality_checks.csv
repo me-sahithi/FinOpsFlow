@@ -1,0 +1,19 @@
+Check,Result,Status,Note
+Missing (blank) values,0,PASS,
+Full duplicate rows,0,PASS,
+Duplicate on Resource ID + Start + End,0,PASS,
+Overlapping billing windows (same resource),0,PASS,No double counting risk
+Extra spaces in text columns,0,PASS,
+Max number of units per service,1,PASS,
+Cost = Quantity x Rate (tolerance $0.01),0 mismatches (max difference $0.00000005),PASS,
+Rounded Cost differs from round(Unrounded),"2 rows (all are .5 ties: [3613.5, 3838.5])",INFO,Real rounding errors (difference above 0.5): 0
+Total Cost (INR) = Rounded USD x 83,0 mismatches,INFO,"Fixed rate 83 used, not a real exchange rate"
+"Quantity, rate or cost <= 0",0,PASS,
+CPU and Memory between 0 and 100,Yes,PASS,
+Rows with Rounded Cost = $0,13,WARN,Actual cost is below $0.50; this is a rounding effect
+CPU / Memory distribution,"CPU mean 50.0%, Memory mean 50.0%; both spread evenly 0-100",WARN,Looks random-generated
+Network Outbound < Inbound,0 rows; mean Out/In ratio 1.003,WARN,Outbound is always slightly higher: not like real traffic
+"Largest |correlation| of cost with CPU, Memory, Network",0.002,WARN,Utilisation has no link with cost
+Median max/min rate ratio within one service,99x,WARN,Real pricing does not vary this much inside one service
+Billing windows longer than 30 days (720 hrs),"1,370 rows (max 2,179 hrs)",WARN,Daily/monthly analysis needs a method
+Rows starting in Dec 2023,"4,237",INFO,Data stops on 30 Dec 2023: partial month

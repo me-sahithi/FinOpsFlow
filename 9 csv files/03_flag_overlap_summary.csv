@@ -1,0 +1,8 @@
+Measure,Value
+Total flags (sum of the 4 flags),766.0
+Unique unusual records,699.0
+Records with exactly 1 flag,632.0
+Records with more than 1 flag (direct count),67.0
+Records with 3 or more flags,0.0
+Extra flags (total flags - unique records),67.0
+Cost of all unique unusual records ($),2827855.39
