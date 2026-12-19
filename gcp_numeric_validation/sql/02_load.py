@@ -14,7 +14,16 @@ EXPECTED_COST = 176460601.38
 
 def main():
     print("Starting GCP Cloud Billing data loading...")
+    if not DATA_FILE.is_file():
+        raise FileNotFoundError(
+            f"CSV data file not found: {DATA_FILE}"
+        )
 
+    if not SCHEMA_FILE.is_file():
+        raise FileNotFoundError(
+            f"SQL schema file not found: {SCHEMA_FILE}"
+        )
+    
     df = pd.read_csv(DATA_FILE)
     print(f"CSV records loaded: {len(df):,}")
 
