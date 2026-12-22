@@ -66,10 +66,18 @@ Outliers are values below Q1 − 1.5×IQR or above Q3 + 1.5×IQR. Counts are per
 
 ## CPU and memory percentage validation
 
-| Column | Minimum | Maximum | Outside 0–100 | Result |
-|---|---:|---:|---:|---|
-| `CPU Utilization (%)` | 0.00 | 100.00 | 0 | **PASS** |
-| `Memory Utilization (%)` | 0.00 | 100.00 | 0 | **PASS** |
+
+## CPU and memory percentage validation
+
+Missing values are included in the PASS/FAIL validation.
+
+| Column | Minimum | Maximum | Outside 0–100 | Missing | Result |
+|---|---:|---:|---:|---:|---|
+| `CPU Utilization (%)` | 0.00 | 100.00 | 0 | 0 | **PASS** |
+| `Memory Utilization (%)` | 0.00 | 100.00 | 0 | 0 | **PASS** |
+
+Both columns contain no missing values or out-of-range values.
+
 
 ## Cost formula verification
 
@@ -99,9 +107,18 @@ Tolerance: **$0.01**; a mismatch is a row where the absolute difference exceeds 
 ## Additional reviewer-requested validations
 
 ### Rounded Cost ($) versus Unrounded Cost ($)
+- 
+### Rounded Cost ($) versus Unrounded Cost ($)
+
 - Compared all 124,275 rows against nearest-whole-dollar rounding using pandas round-half-to-even semantics.
 - Mismatch count: **2**.
-- The two mismatches are tie cases: $3,613.50 was stored as $3,613 (expected $3,614 under ties-to-even), and $3,838.50 was stored as $3,839 (expected $3,838 under ties-to-even). Confirm the producer's tie-breaking convention if exact replication is required.
+- Both mismatches are half-dollar tie cases:
+  - $3,613.50 was stored as $3,613, whereas ties-to-even gives $3,614.
+  - $3,838.50 was stored as $3,839, whereas ties-to-even gives $3,838.
+- These differences occur because the upstream data producer may use a different rounding convention for exact half-dollar values.
+- The upstream rounding convention needs confirmation.
+- Original dataset values have not been modified. Both mismatches are documented for review.
+
 
 ### Zero rounded cost investigation
 - 13 rows have zero Rounded Cost ($) and/or Total Cost (INR); all 13 have both fields equal to zero.
