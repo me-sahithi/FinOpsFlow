@@ -51,19 +51,30 @@ def main():
 
         print("\n--- Database Validation Results ---")
         print(f"Expected rows: {EXPECTED_ROWS:,}")
-        print(f"Actual rows: {row_count:,}")
+        print(f"Actual rows: {row_count:,}")       
         print(f"Expected cost: ${EXPECTED_COST:,.2f}")
         print(f"Actual cost: ${total_cost:,.2f}")
 
+        row_count_valid = row_count == EXPECTED_ROWS
+        cost_valid = abs(total_cost - EXPECTED_COST) < 0.01
+
         print(
             "Row count validation:",
-            "PASS" if row_count == EXPECTED_ROWS else "FAIL"
+            "PASS" if row_count_valid else "FAIL"
         )
 
         print(
             "Unrounded cost validation:",
-            "PASS" if abs(total_cost - EXPECTED_COST) < 0.01 else "FAIL"
+            "PASS" if cost_valid else "FAIL"
         )
+
+        if not row_count_valid or not cost_valid:
+            raise ValueError(
+                "Database validation failed. "
+                "Please check the loaded row count and total cost."
+            )
+
+        print("All database validations passed.")
 
 
 if __name__ == "__main__":
