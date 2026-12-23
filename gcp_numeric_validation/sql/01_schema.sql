@@ -1,9 +1,4 @@
-
--- GCP Cloud Billing Cost Database Schema
-
 CREATE TABLE IF NOT EXISTS cloud_billing (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-
     "Resource ID" TEXT,
     "Service Name" TEXT,
     "Usage Quantity" REAL,
@@ -11,12 +6,12 @@ CREATE TABLE IF NOT EXISTS cloud_billing (
     "Region / Zone" TEXT,
     "CPU Utilization (%)" REAL,
     "Memory Utilization (%)" REAL,
-    "Network Inbound Data (Bytes)" REAL,
-    "Network Outbound Data (Bytes)" REAL,
+    "Network Inbound Data (Bytes)" INTEGER,
+    "Network Outbound Data (Bytes)" INTEGER,
     "Usage Start Date" TEXT,
     "Usage End Date" TEXT,
     "Cost per Quantity ($)" REAL,
     "Unrounded Cost ($)" REAL,
-    "Rounded Cost ($)" REAL,
-    "Total Cost (INR)" REAL
+    "Rounded Cost ($)" INTEGER,
+    "Total Cost (INR)" INTEGER
 );
