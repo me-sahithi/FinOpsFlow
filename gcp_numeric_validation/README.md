@@ -38,11 +38,38 @@ The notebook included here was executed successfully against the supplied CSV.
 Python, Pandas, Jupyter Notebook, SQL, VS Code, Git and GitHub.
 
 ### How to Run
+### How to Run
+
 1. Clone or download the project repository.
 2. Install the required Python libraries:
-   `pip install pandas numpy`
-3. Open `02_numeric_checks.ipynb` in Jupyter Notebook or VS Code.
-4. Select the Python kernel.
-5. Run all notebook cells to execute the validations.
 
-Validation results and supporting CSV files are available in the `outputs` and `reports` folders.
+   ```bash
+   pip install pandas numpy
+   ```
+
+3. Open `gcp_numeric_validation/02_numeric_checks.ipynb` in Jupyter Notebook or VS Code.
+4. Select the Python kernel.
+5. Run all notebook cells to execute the numeric validations.
+
+### SQL Database Loading
+
+1. Ensure the dataset is available at `gcp_numeric_validation/data/data.csv`.
+2. Run the SQL loader from the repository root:
+
+   ```bash
+   python gcp_numeric_validation/sql/02_load.py
+   ```
+
+3. The script creates and loads the SQLite database and validates the expected row count and total cost. It raises an error if validation fails.
+
+### Generated Output Files
+
+The numeric validation generates these four CSV files in the `gcp_numeric_validation/outputs/` folder:
+
+- `cost_mismatches.csv`
+- `date_validation_issues.csv`
+- `rounded_cost_mismatches.csv`
+- `zero_cost_investigation.csv`
+
+Validation reports are available in the `gcp_numeric_validation/reports/` folder.
+
