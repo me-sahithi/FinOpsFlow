@@ -53,15 +53,15 @@ The allocated amounts represent a distribution of existing billing costs. They m
 
 ### Cost Reconciliation Results
 
-The allocated cost was reconciled against the original billing cost using the SQLite database.
-
 | Metric | Amount |
 |---|---:|
 | Original billing cost | $176,460,601.38 |
 | Allocated cost | $176,460,601.38 |
 | Difference | $0.00 |
 
-**Result:** Cost reconciliation passed. The allocated cost matches the original billing cost exactly after rounding to two decimal places.
+**Result:** Overall cost reconciliation passed. The allocated cost matches the original billing cost after rounding to two decimal places.
+
+**Rounding note:** Independently rounded department totals add up to $176,460,601.39, which is $0.01 higher than the overall billing total. This is a department-level rounding difference.
 
 ## 6. Important Limitations
 
@@ -100,18 +100,17 @@ The table may be used to demonstrate:
 
 The CSV generation, SQLite table creation, data import, resource mapping, and allocation-range checks completed successfully.
 
-**Pending validation:** None for the current implementation.
+### Reproducibility Details
 
-**Reproducibility Test:**
-- Random seed: 42
-- Original and regenerated CSV files compared.
-- Both files were byte-for-byte identical.
-- Result: PASSED.
+- Random seed: 42.
+- Resources are read in sorted order before generation.
+- A fixed random seed is used to support reproducible output.
+- Byte-for-byte comparison of the original and regenerated CSV files: Not independently verified in this review.
 
 ## 9. Status
 
-**Status: Implemented – generation, SQLite integration, validation, cost reconciliation, and reproducibility testing completed.**
+**Status: Implemented – generation, SQLite integration, validation, and overall cost reconciliation completed.**
 
 The implementation contains 1,000 simulated business assignments, with one assignment per resource and 100% allocation.
 
-All current validation checks passed. Allocated costs match original billing costs, with a difference of $0.00. Reproducibility was confirmed using the fixed random seed of 42.
+Overall allocated costs match original billing costs after rounding to two decimal places. The fixed random seed and sorted resource order support reproducible generation; however, byte-for-byte reproducibility has not been independently verified in this review.
