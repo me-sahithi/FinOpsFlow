@@ -58,13 +58,17 @@ The difference is due to row-level rounding.
 
 ## 7. Pending Reconciliation
 
-- M2 numeric validation corrections: Pending
-- M3 dimension verification corrections: Pending
-- SQL and Python reconciliation: Pending
+- M2 canonical numeric validation: In progress
+- M3 dimension verification: In progress
+- SQL and Python reconciliation: Partially completed; fresh SQLite rebuild and core totals verified, final integrated reconciliation pending
 - Peer review: Pending
 
 ## 8. Notes
 
 These figures are verified reference checkpoints from the selected public dataset. The dataset is synthetic/public and is being used because original company billing data is unavailable.
 
-All final figures must be recalculated and reconciled before final reporting.
+Member 1's Notebook 07 provides a secondary numeric validation cross-check. It does not replace Member 2's canonical validation deliverable.
+
+The fresh SQLite rebuild verified 124,275 staging records and 124,275 fact records, with total unrounded cost of $176,460,601.38.
+
+All final figures must be recalculated and reconciled against the final integrated dataset before final reporting.
