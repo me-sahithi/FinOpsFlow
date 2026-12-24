@@ -1,6 +1,4 @@
-data/*
-!data/
-!data/master_v0.1.csv
+data/
 
 .ipynb_checkpoints/
 __pycache__/

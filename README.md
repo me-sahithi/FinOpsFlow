@@ -27,18 +27,18 @@ The raw dataset and generated CSV files are stored locally and excluded from thi
 
 ## 4. Repository Structure
 
-```text
 FinOpsFlow/
-│
-├── data/             # Local datasets and generated CSV files (not tracked)
-├── docs/             # Project documentation and reference files
+├── data/             # Local datasets (not tracked)
+├── docs/             # Project documentation
 ├── notebooks/        # Python Jupyter notebooks
 ├── reports/          # Data cleaning and analysis reports
-├── scripts/          # Supporting Python scripts
-├── src/              # Source code
+├── sql/              # Database schema and SQL queries
+├── scripts/          # Supporting scripts
+├── outputs/          # Generated outputs
+├── powerbi/          # Power BI dashboard files
+├── src/              # Reusable source code
 ├── requirements.txt  # Python dependencies
 └── README.md         # Project overview and instructions
-```
 
 ## 5. Setup Instructions
 
