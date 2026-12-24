@@ -19,3 +19,34 @@ CREATE TABLE IF NOT EXISTS simulated_business (
 
 CREATE INDEX IF NOT EXISTS idx_simulated_business_resource
 ON simulated_business(resource_id);
+
+-- 3. Validate resource allocation totals
+SELECT
+    resource_id,
+    ROUND(SUM(allocation_percentage), 2) AS total_allocation
+FROM simulated_business
+GROUP BY resource_id
+HAVING ABS(SUM(allocation_percentage) - 100) > 0.01;
+
+-- 4. Validate one department per cost centre
+SELECT
+    cost_center,
+    COUNT(DISTINCT department) AS department_count
+FROM simulated_business
+GROUP BY cost_center
+HAVING COUNT(DISTINCT department) > 1;
+
+-- 5. Calculate allocated cloud cost by department
+SELECT
+    sb.department,
+    ROUND(
+        SUM(f.unrounded_cost * sb.allocation_percentage / 100.0),
+        2
+    ) AS allocated_cost_usd
+FROM simulated_business sb
+JOIN dim_resource dr
+    ON sb.resource_id = dr.resource_id
+JOIN fact_cloud_billing f
+    ON dr.resource_key = f.resource_key
+GROUP BY sb.department
+ORDER BY allocated_cost_usd DESC;

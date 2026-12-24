@@ -45,12 +45,13 @@ GROUP BY dr.resource_id
 ORDER BY total_cost DESC
 LIMIT 10;
 
--- 6. Low CPU utilization records
+-- 6. Low CPU and Memory Utilisation Records
 SELECT
-    COUNT(*) AS low_cpu_records,
+    COUNT(*) AS low_utilisation_records,
     ROUND(SUM(unrounded_cost), 2) AS associated_cost
 FROM fact_cloud_billing
-WHERE cpu_utilization < 20;
+WHERE cpu_utilization < 20
+  AND memory_utilization < 20;
 
 -- 7. Average CPU and memory utilization
 SELECT

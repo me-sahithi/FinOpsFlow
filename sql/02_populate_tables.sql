@@ -1,24 +1,36 @@
+-- IMPORTANT: Run this script only once after creating and loading a fresh database.
+-- Do not rerun against populated tables; duplicate keys may cause the transaction to fail.
+
 
 PRAGMA foreign_keys = ON;
 
 BEGIN TRANSACTION;
 
+-- Convert imported True/False values into integer 1/0
+UPDATE staging_cloud_billing
+SET spans_months = CASE
+    WHEN LOWER(CAST(spans_months AS TEXT)) = 'true' THEN 1
+    WHEN LOWER(CAST(spans_months AS TEXT)) = 'false' THEN 0
+    ELSE CAST(spans_months AS INTEGER)
+END;
+
+
 -- 1. Populate service dimension
-INSERT OR IGNORE INTO dim_service (service_name)
+INSERT INTO dim_service (service_name)
 SELECT DISTINCT service_name
 FROM staging_cloud_billing
 WHERE service_name IS NOT NULL
 ORDER BY service_name;
 
 -- 2. Populate resource dimension
-INSERT OR IGNORE INTO dim_resource (resource_id)
+INSERT INTO dim_resource (resource_id)
 SELECT DISTINCT resource_id
 FROM staging_cloud_billing
 WHERE resource_id IS NOT NULL
 ORDER BY resource_id;
 
 -- 3. Populate month dimension
-INSERT OR IGNORE INTO dim_month (
+INSERT INTO dim_month (
     month_key,
     year,
     month_number,
@@ -47,7 +59,7 @@ WHERE usage_month IS NOT NULL
 ORDER BY usage_month;
 
 -- 4. Populate billing fact table
-INSERT OR IGNORE INTO fact_cloud_billing (
+INSERT INTO fact_cloud_billing (
     usage_id,
     service_id,
     resource_key,

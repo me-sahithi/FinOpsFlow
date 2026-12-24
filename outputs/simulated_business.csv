@@ -1,1001 +1,1001 @@
 business_id,resource_id,department,business_unit,environment,owner_team,cost_center,allocation_percentage,data_label
-BIZ0001,resource_1,Engineering,Cloud Platform,Production,Team Gamma,CC350,100.0,SIMULATED
-BIZ0002,resource_10,Finance,Financial Systems,Production,Team Alpha,CC792,100.0,SIMULATED
-BIZ0003,resource_100,Research,Data Science,Production,Team Delta,CC132,100.0,SIMULATED
-BIZ0004,resource_1000,Engineering,Cloud Platform,Development,Team Beta,CC617,100.0,SIMULATED
-BIZ0005,resource_101,Research,Data Science,Production,Team Beta,CC833,100.0,SIMULATED
-BIZ0006,resource_102,Research,AI Research,Development,Team Delta,CC703,100.0,SIMULATED
-BIZ0007,resource_103,Operations,Cloud Operations,Development,Team Delta,CC448,100.0,SIMULATED
-BIZ0008,resource_104,Operations,Cloud Operations,Development,Team Gamma,CC204,100.0,SIMULATED
-BIZ0009,resource_105,Engineering,Application Development,Development,Team Gamma,CC967,100.0,SIMULATED
-BIZ0010,resource_106,Operations,Infrastructure,Development,Team Delta,CC649,100.0,SIMULATED
-BIZ0011,resource_107,Engineering,Application Development,Development,Team Epsilon,CC400,100.0,SIMULATED
-BIZ0012,resource_108,Research,AI Research,Production,Team Beta,CC821,100.0,SIMULATED
-BIZ0013,resource_109,Engineering,Cloud Platform,Production,Team Beta,CC891,100.0,SIMULATED
-BIZ0014,resource_11,Operations,Cloud Operations,Development,Team Alpha,CC489,100.0,SIMULATED
-BIZ0015,resource_110,Operations,Infrastructure,Production,Team Gamma,CC266,100.0,SIMULATED
-BIZ0016,resource_111,Operations,Infrastructure,Development,Team Gamma,CC818,100.0,SIMULATED
-BIZ0017,resource_112,Engineering,Cloud Platform,Production,Team Beta,CC267,100.0,SIMULATED
-BIZ0018,resource_113,Marketing,Customer Analytics,Testing,Team Epsilon,CC324,100.0,SIMULATED
-BIZ0019,resource_114,Operations,Cloud Operations,Development,Team Alpha,CC924,100.0,SIMULATED
-BIZ0020,resource_115,Operations,Infrastructure,Testing,Team Alpha,CC316,100.0,SIMULATED
-BIZ0021,resource_116,Research,AI Research,Development,Team Delta,CC505,100.0,SIMULATED
-BIZ0022,resource_117,Marketing,Digital Marketing,Testing,Team Beta,CC352,100.0,SIMULATED
-BIZ0023,resource_118,Research,AI Research,Production,Team Epsilon,CC538,100.0,SIMULATED
-BIZ0024,resource_119,Research,AI Research,Testing,Team Beta,CC241,100.0,SIMULATED
-BIZ0025,resource_12,Research,AI Research,Development,Team Alpha,CC981,100.0,SIMULATED
-BIZ0026,resource_120,Engineering,Cloud Platform,Production,Team Beta,CC911,100.0,SIMULATED
-BIZ0027,resource_121,Marketing,Digital Marketing,Testing,Team Delta,CC710,100.0,SIMULATED
-BIZ0028,resource_122,Marketing,Customer Analytics,Production,Team Alpha,CC796,100.0,SIMULATED
-BIZ0029,resource_123,Engineering,Application Development,Production,Team Gamma,CC214,100.0,SIMULATED
-BIZ0030,resource_124,Operations,Infrastructure,Development,Team Delta,CC103,100.0,SIMULATED
-BIZ0031,resource_125,Operations,Cloud Operations,Production,Team Alpha,CC991,100.0,SIMULATED
-BIZ0032,resource_126,Operations,Cloud Operations,Development,Team Gamma,CC880,100.0,SIMULATED
-BIZ0033,resource_127,Finance,Financial Systems,Production,Team Gamma,CC600,100.0,SIMULATED
-BIZ0034,resource_128,Engineering,Cloud Platform,Testing,Team Gamma,CC345,100.0,SIMULATED
-BIZ0035,resource_129,Engineering,Cloud Platform,Production,Team Alpha,CC187,100.0,SIMULATED
-BIZ0036,resource_13,Marketing,Digital Marketing,Production,Team Beta,CC231,100.0,SIMULATED
-BIZ0037,resource_130,Marketing,Digital Marketing,Testing,Team Epsilon,CC993,100.0,SIMULATED
-BIZ0038,resource_131,Research,AI Research,Development,Team Epsilon,CC873,100.0,SIMULATED
-BIZ0039,resource_132,Finance,Business Analytics,Testing,Team Gamma,CC548,100.0,SIMULATED
-BIZ0040,resource_133,Research,AI Research,Development,Team Beta,CC330,100.0,SIMULATED
-BIZ0041,resource_134,Engineering,Application Development,Development,Team Epsilon,CC667,100.0,SIMULATED
-BIZ0042,resource_135,Finance,Financial Systems,Development,Team Alpha,CC824,100.0,SIMULATED
-BIZ0043,resource_136,Engineering,Cloud Platform,Development,Team Alpha,CC980,100.0,SIMULATED
-BIZ0044,resource_137,Operations,Cloud Operations,Production,Team Beta,CC385,100.0,SIMULATED
-BIZ0045,resource_138,Marketing,Digital Marketing,Production,Team Beta,CC840,100.0,SIMULATED
-BIZ0046,resource_139,Research,AI Research,Development,Team Delta,CC926,100.0,SIMULATED
-BIZ0047,resource_14,Marketing,Digital Marketing,Development,Team Alpha,CC774,100.0,SIMULATED
-BIZ0048,resource_140,Marketing,Customer Analytics,Testing,Team Delta,CC578,100.0,SIMULATED
-BIZ0049,resource_141,Engineering,Cloud Platform,Development,Team Delta,CC845,100.0,SIMULATED
-BIZ0050,resource_142,Operations,Cloud Operations,Development,Team Beta,CC294,100.0,SIMULATED
-BIZ0051,resource_143,Research,AI Research,Development,Team Delta,CC287,100.0,SIMULATED
-BIZ0052,resource_144,Operations,Infrastructure,Development,Team Alpha,CC553,100.0,SIMULATED
-BIZ0053,resource_145,Research,Data Science,Development,Team Epsilon,CC956,100.0,SIMULATED
-BIZ0054,resource_146,Engineering,Cloud Platform,Development,Team Beta,CC516,100.0,SIMULATED
-BIZ0055,resource_147,Marketing,Customer Analytics,Development,Team Delta,CC160,100.0,SIMULATED
-BIZ0056,resource_148,Finance,Business Analytics,Development,Team Delta,CC371,100.0,SIMULATED
-BIZ0057,resource_149,Marketing,Customer Analytics,Testing,Team Epsilon,CC777,100.0,SIMULATED
-BIZ0058,resource_15,Marketing,Digital Marketing,Development,Team Gamma,CC322,100.0,SIMULATED
-BIZ0059,resource_150,Engineering,Cloud Platform,Production,Team Gamma,CC158,100.0,SIMULATED
-BIZ0060,resource_151,Engineering,Application Development,Production,Team Epsilon,CC261,100.0,SIMULATED
-BIZ0061,resource_152,Engineering,Cloud Platform,Development,Team Alpha,CC709,100.0,SIMULATED
-BIZ0062,resource_153,Engineering,Cloud Platform,Testing,Team Alpha,CC683,100.0,SIMULATED
-BIZ0063,resource_154,Finance,Financial Systems,Production,Team Alpha,CC529,100.0,SIMULATED
-BIZ0064,resource_155,Research,AI Research,Testing,Team Beta,CC785,100.0,SIMULATED
-BIZ0065,resource_156,Operations,Cloud Operations,Testing,Team Delta,CC234,100.0,SIMULATED
-BIZ0066,resource_157,Operations,Infrastructure,Testing,Team Alpha,CC109,100.0,SIMULATED
-BIZ0067,resource_158,Marketing,Digital Marketing,Development,Team Epsilon,CC318,100.0,SIMULATED
-BIZ0068,resource_159,Research,AI Research,Development,Team Gamma,CC170,100.0,SIMULATED
-BIZ0069,resource_16,Finance,Business Analytics,Testing,Team Beta,CC548,100.0,SIMULATED
-BIZ0070,resource_160,Research,AI Research,Production,Team Epsilon,CC108,100.0,SIMULATED
-BIZ0071,resource_161,Research,AI Research,Production,Team Alpha,CC999,100.0,SIMULATED
-BIZ0072,resource_162,Finance,Business Analytics,Development,Team Alpha,CC860,100.0,SIMULATED
-BIZ0073,resource_163,Research,Data Science,Testing,Team Gamma,CC719,100.0,SIMULATED
-BIZ0074,resource_164,Finance,Business Analytics,Development,Team Gamma,CC617,100.0,SIMULATED
-BIZ0075,resource_165,Marketing,Customer Analytics,Development,Team Alpha,CC749,100.0,SIMULATED
-BIZ0076,resource_166,Marketing,Customer Analytics,Development,Team Alpha,CC441,100.0,SIMULATED
-BIZ0077,resource_167,Finance,Business Analytics,Development,Team Delta,CC664,100.0,SIMULATED
-BIZ0078,resource_168,Marketing,Digital Marketing,Development,Team Alpha,CC807,100.0,SIMULATED
-BIZ0079,resource_169,Finance,Financial Systems,Testing,Team Epsilon,CC665,100.0,SIMULATED
-BIZ0080,resource_17,Finance,Business Analytics,Development,Team Alpha,CC415,100.0,SIMULATED
-BIZ0081,resource_170,Operations,Cloud Operations,Testing,Team Beta,CC798,100.0,SIMULATED
-BIZ0082,resource_171,Finance,Financial Systems,Testing,Team Epsilon,CC995,100.0,SIMULATED
-BIZ0083,resource_172,Marketing,Digital Marketing,Development,Team Beta,CC919,100.0,SIMULATED
-BIZ0084,resource_173,Finance,Business Analytics,Development,Team Beta,CC854,100.0,SIMULATED
-BIZ0085,resource_174,Operations,Infrastructure,Production,Team Beta,CC373,100.0,SIMULATED
-BIZ0086,resource_175,Finance,Financial Systems,Testing,Team Alpha,CC979,100.0,SIMULATED
-BIZ0087,resource_176,Marketing,Digital Marketing,Development,Team Delta,CC458,100.0,SIMULATED
-BIZ0088,resource_177,Operations,Cloud Operations,Development,Team Alpha,CC775,100.0,SIMULATED
-BIZ0089,resource_178,Finance,Business Analytics,Testing,Team Gamma,CC985,100.0,SIMULATED
-BIZ0090,resource_179,Engineering,Application Development,Testing,Team Epsilon,CC509,100.0,SIMULATED
-BIZ0091,resource_18,Research,AI Research,Development,Team Alpha,CC998,100.0,SIMULATED
-BIZ0092,resource_180,Operations,Cloud Operations,Production,Team Gamma,CC139,100.0,SIMULATED
-BIZ0093,resource_181,Engineering,Application Development,Testing,Team Gamma,CC546,100.0,SIMULATED
-BIZ0094,resource_182,Research,Data Science,Testing,Team Epsilon,CC294,100.0,SIMULATED
-BIZ0095,resource_183,Operations,Cloud Operations,Production,Team Delta,CC101,100.0,SIMULATED
-BIZ0096,resource_184,Research,Data Science,Testing,Team Delta,CC171,100.0,SIMULATED
-BIZ0097,resource_185,Operations,Infrastructure,Production,Team Alpha,CC837,100.0,SIMULATED
-BIZ0098,resource_186,Operations,Infrastructure,Production,Team Delta,CC434,100.0,SIMULATED
-BIZ0099,resource_187,Marketing,Customer Analytics,Production,Team Beta,CC296,100.0,SIMULATED
-BIZ0100,resource_188,Marketing,Customer Analytics,Production,Team Beta,CC730,100.0,SIMULATED
-BIZ0101,resource_189,Research,AI Research,Testing,Team Epsilon,CC953,100.0,SIMULATED
-BIZ0102,resource_19,Engineering,Application Development,Testing,Team Beta,CC540,100.0,SIMULATED
-BIZ0103,resource_190,Research,AI Research,Testing,Team Delta,CC552,100.0,SIMULATED
-BIZ0104,resource_191,Finance,Business Analytics,Production,Team Beta,CC774,100.0,SIMULATED
-BIZ0105,resource_192,Engineering,Application Development,Production,Team Epsilon,CC443,100.0,SIMULATED
-BIZ0106,resource_193,Engineering,Cloud Platform,Production,Team Gamma,CC330,100.0,SIMULATED
-BIZ0107,resource_194,Finance,Financial Systems,Development,Team Alpha,CC350,100.0,SIMULATED
-BIZ0108,resource_195,Marketing,Digital Marketing,Testing,Team Delta,CC744,100.0,SIMULATED
-BIZ0109,resource_196,Research,Data Science,Production,Team Delta,CC606,100.0,SIMULATED
-BIZ0110,resource_197,Marketing,Digital Marketing,Development,Team Alpha,CC868,100.0,SIMULATED
-BIZ0111,resource_198,Engineering,Application Development,Development,Team Beta,CC923,100.0,SIMULATED
-BIZ0112,resource_199,Research,AI Research,Development,Team Epsilon,CC355,100.0,SIMULATED
-BIZ0113,resource_2,Engineering,Application Development,Development,Team Delta,CC783,100.0,SIMULATED
-BIZ0114,resource_20,Research,AI Research,Testing,Team Epsilon,CC934,100.0,SIMULATED
-BIZ0115,resource_200,Research,AI Research,Production,Team Delta,CC262,100.0,SIMULATED
-BIZ0116,resource_201,Marketing,Customer Analytics,Testing,Team Beta,CC960,100.0,SIMULATED
-BIZ0117,resource_202,Operations,Infrastructure,Production,Team Beta,CC381,100.0,SIMULATED
-BIZ0118,resource_203,Marketing,Digital Marketing,Production,Team Gamma,CC340,100.0,SIMULATED
-BIZ0119,resource_204,Operations,Infrastructure,Testing,Team Epsilon,CC182,100.0,SIMULATED
-BIZ0120,resource_205,Finance,Financial Systems,Development,Team Delta,CC810,100.0,SIMULATED
-BIZ0121,resource_206,Finance,Financial Systems,Development,Team Delta,CC517,100.0,SIMULATED
-BIZ0122,resource_207,Operations,Infrastructure,Testing,Team Alpha,CC311,100.0,SIMULATED
-BIZ0123,resource_208,Marketing,Customer Analytics,Production,Team Alpha,CC977,100.0,SIMULATED
-BIZ0124,resource_209,Research,AI Research,Testing,Team Alpha,CC460,100.0,SIMULATED
-BIZ0125,resource_21,Operations,Infrastructure,Testing,Team Epsilon,CC865,100.0,SIMULATED
-BIZ0126,resource_210,Research,Data Science,Testing,Team Beta,CC379,100.0,SIMULATED
-BIZ0127,resource_211,Marketing,Customer Analytics,Development,Team Delta,CC444,100.0,SIMULATED
-BIZ0128,resource_212,Marketing,Digital Marketing,Testing,Team Beta,CC737,100.0,SIMULATED
-BIZ0129,resource_213,Research,Data Science,Testing,Team Epsilon,CC677,100.0,SIMULATED
-BIZ0130,resource_214,Engineering,Cloud Platform,Production,Team Delta,CC238,100.0,SIMULATED
-BIZ0131,resource_215,Marketing,Digital Marketing,Development,Team Gamma,CC488,100.0,SIMULATED
-BIZ0132,resource_216,Operations,Cloud Operations,Testing,Team Gamma,CC445,100.0,SIMULATED
-BIZ0133,resource_217,Marketing,Customer Analytics,Testing,Team Gamma,CC954,100.0,SIMULATED
-BIZ0134,resource_218,Engineering,Application Development,Development,Team Epsilon,CC153,100.0,SIMULATED
-BIZ0135,resource_219,Operations,Cloud Operations,Production,Team Alpha,CC899,100.0,SIMULATED
-BIZ0136,resource_22,Engineering,Cloud Platform,Development,Team Beta,CC959,100.0,SIMULATED
-BIZ0137,resource_220,Engineering,Cloud Platform,Development,Team Beta,CC584,100.0,SIMULATED
-BIZ0138,resource_221,Engineering,Cloud Platform,Testing,Team Gamma,CC885,100.0,SIMULATED
-BIZ0139,resource_222,Operations,Cloud Operations,Production,Team Epsilon,CC865,100.0,SIMULATED
-BIZ0140,resource_223,Engineering,Cloud Platform,Testing,Team Alpha,CC692,100.0,SIMULATED
-BIZ0141,resource_224,Engineering,Application Development,Production,Team Delta,CC506,100.0,SIMULATED
-BIZ0142,resource_225,Finance,Financial Systems,Production,Team Beta,CC204,100.0,SIMULATED
-BIZ0143,resource_226,Operations,Cloud Operations,Production,Team Alpha,CC455,100.0,SIMULATED
-BIZ0144,resource_227,Research,AI Research,Production,Team Gamma,CC170,100.0,SIMULATED
-BIZ0145,resource_228,Research,AI Research,Development,Team Delta,CC942,100.0,SIMULATED
-BIZ0146,resource_229,Marketing,Digital Marketing,Testing,Team Gamma,CC750,100.0,SIMULATED
-BIZ0147,resource_23,Marketing,Digital Marketing,Testing,Team Beta,CC851,100.0,SIMULATED
-BIZ0148,resource_230,Research,AI Research,Production,Team Epsilon,CC893,100.0,SIMULATED
-BIZ0149,resource_231,Marketing,Customer Analytics,Testing,Team Epsilon,CC374,100.0,SIMULATED
-BIZ0150,resource_232,Operations,Cloud Operations,Development,Team Gamma,CC561,100.0,SIMULATED
-BIZ0151,resource_233,Finance,Business Analytics,Production,Team Epsilon,CC784,100.0,SIMULATED
-BIZ0152,resource_234,Marketing,Customer Analytics,Development,Team Delta,CC971,100.0,SIMULATED
-BIZ0153,resource_235,Operations,Cloud Operations,Testing,Team Beta,CC463,100.0,SIMULATED
-BIZ0154,resource_236,Operations,Infrastructure,Testing,Team Epsilon,CC818,100.0,SIMULATED
-BIZ0155,resource_237,Operations,Cloud Operations,Production,Team Beta,CC187,100.0,SIMULATED
-BIZ0156,resource_238,Finance,Business Analytics,Testing,Team Epsilon,CC876,100.0,SIMULATED
-BIZ0157,resource_239,Finance,Business Analytics,Production,Team Delta,CC558,100.0,SIMULATED
-BIZ0158,resource_24,Engineering,Cloud Platform,Testing,Team Beta,CC514,100.0,SIMULATED
-BIZ0159,resource_240,Finance,Business Analytics,Production,Team Epsilon,CC477,100.0,SIMULATED
-BIZ0160,resource_241,Marketing,Customer Analytics,Testing,Team Epsilon,CC438,100.0,SIMULATED
-BIZ0161,resource_242,Operations,Infrastructure,Testing,Team Gamma,CC357,100.0,SIMULATED
-BIZ0162,resource_243,Finance,Financial Systems,Production,Team Beta,CC423,100.0,SIMULATED
-BIZ0163,resource_244,Engineering,Cloud Platform,Development,Team Beta,CC856,100.0,SIMULATED
-BIZ0164,resource_245,Marketing,Customer Analytics,Production,Team Epsilon,CC878,100.0,SIMULATED
-BIZ0165,resource_246,Research,AI Research,Development,Team Beta,CC403,100.0,SIMULATED
-BIZ0166,resource_247,Finance,Business Analytics,Development,Team Gamma,CC114,100.0,SIMULATED
-BIZ0167,resource_248,Research,Data Science,Testing,Team Alpha,CC155,100.0,SIMULATED
-BIZ0168,resource_249,Research,AI Research,Production,Team Beta,CC753,100.0,SIMULATED
-BIZ0169,resource_25,Marketing,Digital Marketing,Development,Team Epsilon,CC391,100.0,SIMULATED
-BIZ0170,resource_250,Marketing,Customer Analytics,Testing,Team Gamma,CC288,100.0,SIMULATED
-BIZ0171,resource_251,Engineering,Application Development,Testing,Team Alpha,CC941,100.0,SIMULATED
-BIZ0172,resource_252,Engineering,Application Development,Testing,Team Alpha,CC690,100.0,SIMULATED
-BIZ0173,resource_253,Engineering,Cloud Platform,Development,Team Epsilon,CC411,100.0,SIMULATED
-BIZ0174,resource_254,Engineering,Cloud Platform,Development,Team Epsilon,CC882,100.0,SIMULATED
-BIZ0175,resource_255,Marketing,Digital Marketing,Production,Team Delta,CC561,100.0,SIMULATED
-BIZ0176,resource_256,Marketing,Customer Analytics,Production,Team Delta,CC412,100.0,SIMULATED
-BIZ0177,resource_257,Research,Data Science,Production,Team Alpha,CC881,100.0,SIMULATED
-BIZ0178,resource_258,Finance,Financial Systems,Testing,Team Alpha,CC260,100.0,SIMULATED
-BIZ0179,resource_259,Finance,Financial Systems,Production,Team Alpha,CC260,100.0,SIMULATED
-BIZ0180,resource_26,Engineering,Application Development,Testing,Team Epsilon,CC581,100.0,SIMULATED
-BIZ0181,resource_260,Operations,Cloud Operations,Development,Team Gamma,CC823,100.0,SIMULATED
-BIZ0182,resource_261,Operations,Infrastructure,Development,Team Beta,CC370,100.0,SIMULATED
-BIZ0183,resource_262,Research,Data Science,Testing,Team Alpha,CC657,100.0,SIMULATED
-BIZ0184,resource_263,Finance,Financial Systems,Testing,Team Beta,CC173,100.0,SIMULATED
-BIZ0185,resource_264,Engineering,Cloud Platform,Testing,Team Epsilon,CC866,100.0,SIMULATED
-BIZ0186,resource_265,Research,AI Research,Testing,Team Alpha,CC579,100.0,SIMULATED
-BIZ0187,resource_266,Operations,Infrastructure,Testing,Team Epsilon,CC652,100.0,SIMULATED
-BIZ0188,resource_267,Marketing,Customer Analytics,Development,Team Epsilon,CC140,100.0,SIMULATED
-BIZ0189,resource_268,Marketing,Customer Analytics,Production,Team Gamma,CC126,100.0,SIMULATED
-BIZ0190,resource_269,Engineering,Cloud Platform,Production,Team Epsilon,CC701,100.0,SIMULATED
-BIZ0191,resource_27,Engineering,Application Development,Production,Team Alpha,CC881,100.0,SIMULATED
-BIZ0192,resource_270,Finance,Business Analytics,Production,Team Delta,CC384,100.0,SIMULATED
-BIZ0193,resource_271,Finance,Business Analytics,Production,Team Delta,CC193,100.0,SIMULATED
-BIZ0194,resource_272,Marketing,Customer Analytics,Testing,Team Gamma,CC428,100.0,SIMULATED
-BIZ0195,resource_273,Engineering,Cloud Platform,Testing,Team Delta,CC810,100.0,SIMULATED
-BIZ0196,resource_274,Marketing,Customer Analytics,Production,Team Delta,CC933,100.0,SIMULATED
-BIZ0197,resource_275,Research,Data Science,Testing,Team Alpha,CC422,100.0,SIMULATED
-BIZ0198,resource_276,Operations,Infrastructure,Development,Team Delta,CC985,100.0,SIMULATED
-BIZ0199,resource_277,Research,Data Science,Production,Team Epsilon,CC573,100.0,SIMULATED
-BIZ0200,resource_278,Marketing,Digital Marketing,Development,Team Epsilon,CC470,100.0,SIMULATED
-BIZ0201,resource_279,Research,AI Research,Production,Team Delta,CC878,100.0,SIMULATED
-BIZ0202,resource_28,Engineering,Cloud Platform,Testing,Team Epsilon,CC234,100.0,SIMULATED
-BIZ0203,resource_280,Operations,Infrastructure,Production,Team Delta,CC224,100.0,SIMULATED
-BIZ0204,resource_281,Engineering,Cloud Platform,Production,Team Beta,CC418,100.0,SIMULATED
-BIZ0205,resource_282,Research,Data Science,Production,Team Delta,CC195,100.0,SIMULATED
-BIZ0206,resource_283,Finance,Financial Systems,Testing,Team Alpha,CC763,100.0,SIMULATED
-BIZ0207,resource_284,Finance,Business Analytics,Production,Team Gamma,CC621,100.0,SIMULATED
-BIZ0208,resource_285,Operations,Infrastructure,Testing,Team Delta,CC349,100.0,SIMULATED
-BIZ0209,resource_286,Marketing,Digital Marketing,Testing,Team Beta,CC713,100.0,SIMULATED
-BIZ0210,resource_287,Research,Data Science,Development,Team Gamma,CC891,100.0,SIMULATED
-BIZ0211,resource_288,Marketing,Customer Analytics,Production,Team Gamma,CC940,100.0,SIMULATED
-BIZ0212,resource_289,Engineering,Application Development,Production,Team Gamma,CC957,100.0,SIMULATED
-BIZ0213,resource_29,Research,AI Research,Development,Team Delta,CC651,100.0,SIMULATED
-BIZ0214,resource_290,Marketing,Customer Analytics,Testing,Team Epsilon,CC881,100.0,SIMULATED
-BIZ0215,resource_291,Research,AI Research,Testing,Team Gamma,CC990,100.0,SIMULATED
-BIZ0216,resource_292,Finance,Financial Systems,Production,Team Delta,CC339,100.0,SIMULATED
-BIZ0217,resource_293,Marketing,Digital Marketing,Testing,Team Delta,CC822,100.0,SIMULATED
-BIZ0218,resource_294,Marketing,Customer Analytics,Production,Team Beta,CC607,100.0,SIMULATED
-BIZ0219,resource_295,Engineering,Cloud Platform,Production,Team Epsilon,CC439,100.0,SIMULATED
-BIZ0220,resource_296,Engineering,Application Development,Development,Team Epsilon,CC567,100.0,SIMULATED
-BIZ0221,resource_297,Engineering,Cloud Platform,Testing,Team Beta,CC176,100.0,SIMULATED
-BIZ0222,resource_298,Marketing,Customer Analytics,Testing,Team Epsilon,CC809,100.0,SIMULATED
-BIZ0223,resource_299,Marketing,Digital Marketing,Testing,Team Epsilon,CC489,100.0,SIMULATED
-BIZ0224,resource_3,Operations,Infrastructure,Production,Team Alpha,CC732,100.0,SIMULATED
-BIZ0225,resource_30,Engineering,Cloud Platform,Production,Team Gamma,CC332,100.0,SIMULATED
-BIZ0226,resource_300,Engineering,Application Development,Development,Team Alpha,CC554,100.0,SIMULATED
-BIZ0227,resource_301,Finance,Business Analytics,Development,Team Alpha,CC432,100.0,SIMULATED
-BIZ0228,resource_302,Engineering,Application Development,Testing,Team Gamma,CC541,100.0,SIMULATED
-BIZ0229,resource_303,Finance,Financial Systems,Production,Team Delta,CC679,100.0,SIMULATED
-BIZ0230,resource_304,Finance,Financial Systems,Development,Team Alpha,CC724,100.0,SIMULATED
-BIZ0231,resource_305,Marketing,Digital Marketing,Testing,Team Epsilon,CC246,100.0,SIMULATED
-BIZ0232,resource_306,Finance,Business Analytics,Production,Team Gamma,CC570,100.0,SIMULATED
-BIZ0233,resource_307,Operations,Cloud Operations,Testing,Team Gamma,CC793,100.0,SIMULATED
-BIZ0234,resource_308,Research,Data Science,Development,Team Delta,CC453,100.0,SIMULATED
-BIZ0235,resource_309,Research,AI Research,Production,Team Delta,CC806,100.0,SIMULATED
-BIZ0236,resource_31,Operations,Infrastructure,Testing,Team Beta,CC493,100.0,SIMULATED
-BIZ0237,resource_310,Marketing,Digital Marketing,Development,Team Delta,CC685,100.0,SIMULATED
-BIZ0238,resource_311,Operations,Infrastructure,Production,Team Gamma,CC122,100.0,SIMULATED
-BIZ0239,resource_312,Marketing,Customer Analytics,Development,Team Epsilon,CC985,100.0,SIMULATED
-BIZ0240,resource_313,Engineering,Application Development,Testing,Team Beta,CC721,100.0,SIMULATED
-BIZ0241,resource_314,Operations,Cloud Operations,Production,Team Beta,CC735,100.0,SIMULATED
-BIZ0242,resource_315,Operations,Cloud Operations,Production,Team Alpha,CC742,100.0,SIMULATED
-BIZ0243,resource_316,Engineering,Application Development,Testing,Team Alpha,CC693,100.0,SIMULATED
-BIZ0244,resource_317,Operations,Cloud Operations,Development,Team Gamma,CC434,100.0,SIMULATED
-BIZ0245,resource_318,Marketing,Digital Marketing,Development,Team Beta,CC905,100.0,SIMULATED
-BIZ0246,resource_319,Research,AI Research,Production,Team Epsilon,CC379,100.0,SIMULATED
-BIZ0247,resource_32,Finance,Business Analytics,Testing,Team Gamma,CC864,100.0,SIMULATED
-BIZ0248,resource_320,Operations,Cloud Operations,Testing,Team Alpha,CC244,100.0,SIMULATED
-BIZ0249,resource_321,Finance,Business Analytics,Production,Team Gamma,CC192,100.0,SIMULATED
-BIZ0250,resource_322,Marketing,Digital Marketing,Testing,Team Epsilon,CC226,100.0,SIMULATED
-BIZ0251,resource_323,Marketing,Customer Analytics,Production,Team Gamma,CC698,100.0,SIMULATED
-BIZ0252,resource_324,Marketing,Customer Analytics,Development,Team Beta,CC582,100.0,SIMULATED
-BIZ0253,resource_325,Engineering,Application Development,Production,Team Beta,CC763,100.0,SIMULATED
-BIZ0254,resource_326,Engineering,Application Development,Production,Team Gamma,CC764,100.0,SIMULATED
-BIZ0255,resource_327,Marketing,Digital Marketing,Development,Team Alpha,CC138,100.0,SIMULATED
-BIZ0256,resource_328,Operations,Infrastructure,Development,Team Alpha,CC340,100.0,SIMULATED
-BIZ0257,resource_329,Research,Data Science,Testing,Team Delta,CC479,100.0,SIMULATED
-BIZ0258,resource_33,Research,AI Research,Production,Team Beta,CC524,100.0,SIMULATED
-BIZ0259,resource_330,Engineering,Application Development,Production,Team Delta,CC386,100.0,SIMULATED
-BIZ0260,resource_331,Engineering,Application Development,Development,Team Delta,CC555,100.0,SIMULATED
-BIZ0261,resource_332,Finance,Business Analytics,Development,Team Gamma,CC657,100.0,SIMULATED
-BIZ0262,resource_333,Operations,Cloud Operations,Testing,Team Gamma,CC294,100.0,SIMULATED
-BIZ0263,resource_334,Engineering,Application Development,Development,Team Beta,CC757,100.0,SIMULATED
-BIZ0264,resource_335,Research,Data Science,Development,Team Gamma,CC349,100.0,SIMULATED
-BIZ0265,resource_336,Finance,Financial Systems,Development,Team Epsilon,CC312,100.0,SIMULATED
-BIZ0266,resource_337,Research,Data Science,Development,Team Gamma,CC892,100.0,SIMULATED
-BIZ0267,resource_338,Finance,Financial Systems,Testing,Team Beta,CC233,100.0,SIMULATED
-BIZ0268,resource_339,Research,AI Research,Development,Team Alpha,CC776,100.0,SIMULATED
-BIZ0269,resource_34,Engineering,Cloud Platform,Development,Team Gamma,CC908,100.0,SIMULATED
-BIZ0270,resource_340,Finance,Business Analytics,Development,Team Beta,CC371,100.0,SIMULATED
-BIZ0271,resource_341,Engineering,Cloud Platform,Production,Team Delta,CC638,100.0,SIMULATED
-BIZ0272,resource_342,Engineering,Cloud Platform,Testing,Team Delta,CC896,100.0,SIMULATED
-BIZ0273,resource_343,Operations,Cloud Operations,Testing,Team Epsilon,CC326,100.0,SIMULATED
-BIZ0274,resource_344,Research,Data Science,Production,Team Epsilon,CC408,100.0,SIMULATED
-BIZ0275,resource_345,Marketing,Digital Marketing,Development,Team Delta,CC967,100.0,SIMULATED
-BIZ0276,resource_346,Marketing,Customer Analytics,Production,Team Alpha,CC602,100.0,SIMULATED
-BIZ0277,resource_347,Marketing,Digital Marketing,Development,Team Gamma,CC722,100.0,SIMULATED
-BIZ0278,resource_348,Finance,Financial Systems,Development,Team Gamma,CC739,100.0,SIMULATED
-BIZ0279,resource_349,Research,AI Research,Testing,Team Epsilon,CC643,100.0,SIMULATED
-BIZ0280,resource_35,Operations,Infrastructure,Production,Team Epsilon,CC540,100.0,SIMULATED
-BIZ0281,resource_350,Engineering,Cloud Platform,Production,Team Epsilon,CC838,100.0,SIMULATED
-BIZ0282,resource_351,Finance,Business Analytics,Testing,Team Beta,CC523,100.0,SIMULATED
-BIZ0283,resource_352,Operations,Infrastructure,Testing,Team Delta,CC847,100.0,SIMULATED
-BIZ0284,resource_353,Engineering,Application Development,Testing,Team Gamma,CC781,100.0,SIMULATED
-BIZ0285,resource_354,Operations,Infrastructure,Development,Team Delta,CC168,100.0,SIMULATED
-BIZ0286,resource_355,Engineering,Cloud Platform,Development,Team Delta,CC198,100.0,SIMULATED
-BIZ0287,resource_356,Operations,Cloud Operations,Production,Team Alpha,CC700,100.0,SIMULATED
-BIZ0288,resource_357,Research,AI Research,Production,Team Alpha,CC520,100.0,SIMULATED
-BIZ0289,resource_358,Operations,Infrastructure,Production,Team Alpha,CC394,100.0,SIMULATED
-BIZ0290,resource_359,Research,AI Research,Testing,Team Alpha,CC691,100.0,SIMULATED
-BIZ0291,resource_36,Research,Data Science,Development,Team Delta,CC329,100.0,SIMULATED
-BIZ0292,resource_360,Engineering,Application Development,Production,Team Gamma,CC217,100.0,SIMULATED
-BIZ0293,resource_361,Operations,Cloud Operations,Testing,Team Epsilon,CC885,100.0,SIMULATED
-BIZ0294,resource_362,Research,Data Science,Production,Team Gamma,CC129,100.0,SIMULATED
-BIZ0295,resource_363,Finance,Business Analytics,Production,Team Gamma,CC447,100.0,SIMULATED
-BIZ0296,resource_364,Operations,Cloud Operations,Development,Team Beta,CC679,100.0,SIMULATED
-BIZ0297,resource_365,Marketing,Digital Marketing,Development,Team Alpha,CC193,100.0,SIMULATED
-BIZ0298,resource_366,Research,Data Science,Testing,Team Delta,CC564,100.0,SIMULATED
-BIZ0299,resource_367,Operations,Cloud Operations,Testing,Team Gamma,CC838,100.0,SIMULATED
-BIZ0300,resource_368,Operations,Cloud Operations,Development,Team Beta,CC261,100.0,SIMULATED
-BIZ0301,resource_369,Research,Data Science,Production,Team Alpha,CC378,100.0,SIMULATED
-BIZ0302,resource_37,Marketing,Customer Analytics,Testing,Team Epsilon,CC552,100.0,SIMULATED
-BIZ0303,resource_370,Marketing,Customer Analytics,Development,Team Epsilon,CC216,100.0,SIMULATED
-BIZ0304,resource_371,Operations,Infrastructure,Development,Team Gamma,CC794,100.0,SIMULATED
-BIZ0305,resource_372,Research,AI Research,Production,Team Gamma,CC146,100.0,SIMULATED
-BIZ0306,resource_373,Finance,Business Analytics,Production,Team Alpha,CC107,100.0,SIMULATED
-BIZ0307,resource_374,Finance,Business Analytics,Development,Team Beta,CC882,100.0,SIMULATED
-BIZ0308,resource_375,Operations,Infrastructure,Testing,Team Alpha,CC107,100.0,SIMULATED
-BIZ0309,resource_376,Marketing,Customer Analytics,Development,Team Beta,CC489,100.0,SIMULATED
-BIZ0310,resource_377,Research,Data Science,Production,Team Epsilon,CC953,100.0,SIMULATED
-BIZ0311,resource_378,Operations,Cloud Operations,Testing,Team Alpha,CC546,100.0,SIMULATED
-BIZ0312,resource_379,Engineering,Application Development,Development,Team Gamma,CC689,100.0,SIMULATED
-BIZ0313,resource_38,Marketing,Customer Analytics,Production,Team Delta,CC396,100.0,SIMULATED
-BIZ0314,resource_380,Engineering,Application Development,Development,Team Gamma,CC275,100.0,SIMULATED
-BIZ0315,resource_381,Research,AI Research,Production,Team Gamma,CC190,100.0,SIMULATED
-BIZ0316,resource_382,Marketing,Digital Marketing,Development,Team Delta,CC703,100.0,SIMULATED
-BIZ0317,resource_383,Marketing,Digital Marketing,Testing,Team Gamma,CC863,100.0,SIMULATED
-BIZ0318,resource_384,Operations,Cloud Operations,Testing,Team Beta,CC178,100.0,SIMULATED
-BIZ0319,resource_385,Research,Data Science,Production,Team Epsilon,CC298,100.0,SIMULATED
-BIZ0320,resource_386,Operations,Infrastructure,Production,Team Beta,CC341,100.0,SIMULATED
-BIZ0321,resource_387,Engineering,Cloud Platform,Testing,Team Beta,CC277,100.0,SIMULATED
-BIZ0322,resource_388,Research,Data Science,Production,Team Alpha,CC281,100.0,SIMULATED
-BIZ0323,resource_389,Marketing,Customer Analytics,Production,Team Epsilon,CC559,100.0,SIMULATED
-BIZ0324,resource_39,Research,AI Research,Production,Team Gamma,CC254,100.0,SIMULATED
-BIZ0325,resource_390,Marketing,Digital Marketing,Testing,Team Delta,CC746,100.0,SIMULATED
-BIZ0326,resource_391,Operations,Infrastructure,Production,Team Alpha,CC460,100.0,SIMULATED
-BIZ0327,resource_392,Research,Data Science,Testing,Team Delta,CC562,100.0,SIMULATED
-BIZ0328,resource_393,Engineering,Cloud Platform,Testing,Team Gamma,CC178,100.0,SIMULATED
-BIZ0329,resource_394,Engineering,Application Development,Testing,Team Epsilon,CC667,100.0,SIMULATED
-BIZ0330,resource_395,Engineering,Application Development,Production,Team Beta,CC429,100.0,SIMULATED
-BIZ0331,resource_396,Research,AI Research,Production,Team Beta,CC163,100.0,SIMULATED
-BIZ0332,resource_397,Marketing,Digital Marketing,Testing,Team Alpha,CC616,100.0,SIMULATED
-BIZ0333,resource_398,Finance,Financial Systems,Development,Team Delta,CC549,100.0,SIMULATED
-BIZ0334,resource_399,Research,Data Science,Testing,Team Gamma,CC389,100.0,SIMULATED
-BIZ0335,resource_4,Marketing,Customer Analytics,Testing,Team Epsilon,CC153,100.0,SIMULATED
-BIZ0336,resource_40,Operations,Cloud Operations,Testing,Team Alpha,CC671,100.0,SIMULATED
-BIZ0337,resource_400,Marketing,Customer Analytics,Testing,Team Epsilon,CC994,100.0,SIMULATED
-BIZ0338,resource_401,Finance,Business Analytics,Development,Team Epsilon,CC779,100.0,SIMULATED
-BIZ0339,resource_402,Finance,Business Analytics,Testing,Team Delta,CC232,100.0,SIMULATED
-BIZ0340,resource_403,Research,Data Science,Testing,Team Epsilon,CC485,100.0,SIMULATED
-BIZ0341,resource_404,Operations,Cloud Operations,Production,Team Epsilon,CC195,100.0,SIMULATED
-BIZ0342,resource_405,Marketing,Customer Analytics,Development,Team Gamma,CC416,100.0,SIMULATED
-BIZ0343,resource_406,Finance,Financial Systems,Testing,Team Delta,CC296,100.0,SIMULATED
-BIZ0344,resource_407,Finance,Financial Systems,Development,Team Alpha,CC402,100.0,SIMULATED
-BIZ0345,resource_408,Engineering,Cloud Platform,Production,Team Gamma,CC997,100.0,SIMULATED
-BIZ0346,resource_409,Research,Data Science,Production,Team Delta,CC257,100.0,SIMULATED
-BIZ0347,resource_41,Finance,Financial Systems,Production,Team Epsilon,CC928,100.0,SIMULATED
-BIZ0348,resource_410,Finance,Business Analytics,Development,Team Delta,CC473,100.0,SIMULATED
-BIZ0349,resource_411,Finance,Business Analytics,Production,Team Gamma,CC870,100.0,SIMULATED
-BIZ0350,resource_412,Marketing,Digital Marketing,Production,Team Beta,CC416,100.0,SIMULATED
-BIZ0351,resource_413,Marketing,Digital Marketing,Testing,Team Epsilon,CC551,100.0,SIMULATED
-BIZ0352,resource_414,Marketing,Customer Analytics,Testing,Team Epsilon,CC640,100.0,SIMULATED
-BIZ0353,resource_415,Marketing,Digital Marketing,Development,Team Epsilon,CC241,100.0,SIMULATED
-BIZ0354,resource_416,Operations,Cloud Operations,Production,Team Delta,CC995,100.0,SIMULATED
-BIZ0355,resource_417,Operations,Cloud Operations,Production,Team Epsilon,CC971,100.0,SIMULATED
-BIZ0356,resource_418,Engineering,Application Development,Development,Team Beta,CC379,100.0,SIMULATED
-BIZ0357,resource_419,Marketing,Digital Marketing,Testing,Team Alpha,CC327,100.0,SIMULATED
-BIZ0358,resource_42,Marketing,Customer Analytics,Development,Team Delta,CC154,100.0,SIMULATED
-BIZ0359,resource_420,Marketing,Customer Analytics,Development,Team Delta,CC183,100.0,SIMULATED
-BIZ0360,resource_421,Operations,Cloud Operations,Development,Team Gamma,CC201,100.0,SIMULATED
-BIZ0361,resource_422,Operations,Cloud Operations,Development,Team Alpha,CC393,100.0,SIMULATED
-BIZ0362,resource_423,Marketing,Digital Marketing,Production,Team Delta,CC559,100.0,SIMULATED
-BIZ0363,resource_424,Research,Data Science,Development,Team Alpha,CC362,100.0,SIMULATED
-BIZ0364,resource_425,Finance,Financial Systems,Production,Team Epsilon,CC640,100.0,SIMULATED
-BIZ0365,resource_426,Marketing,Digital Marketing,Testing,Team Beta,CC408,100.0,SIMULATED
-BIZ0366,resource_427,Engineering,Cloud Platform,Development,Team Delta,CC754,100.0,SIMULATED
-BIZ0367,resource_428,Research,AI Research,Development,Team Alpha,CC956,100.0,SIMULATED
-BIZ0368,resource_429,Marketing,Digital Marketing,Production,Team Epsilon,CC688,100.0,SIMULATED
-BIZ0369,resource_43,Finance,Financial Systems,Testing,Team Delta,CC101,100.0,SIMULATED
-BIZ0370,resource_430,Research,AI Research,Development,Team Epsilon,CC526,100.0,SIMULATED
-BIZ0371,resource_431,Finance,Financial Systems,Production,Team Gamma,CC169,100.0,SIMULATED
-BIZ0372,resource_432,Research,Data Science,Testing,Team Delta,CC144,100.0,SIMULATED
-BIZ0373,resource_433,Marketing,Customer Analytics,Testing,Team Alpha,CC465,100.0,SIMULATED
-BIZ0374,resource_434,Engineering,Application Development,Development,Team Alpha,CC890,100.0,SIMULATED
-BIZ0375,resource_435,Research,AI Research,Development,Team Alpha,CC460,100.0,SIMULATED
-BIZ0376,resource_436,Research,AI Research,Production,Team Beta,CC950,100.0,SIMULATED
-BIZ0377,resource_437,Marketing,Customer Analytics,Production,Team Beta,CC930,100.0,SIMULATED
-BIZ0378,resource_438,Finance,Financial Systems,Production,Team Delta,CC137,100.0,SIMULATED
-BIZ0379,resource_439,Operations,Cloud Operations,Development,Team Beta,CC142,100.0,SIMULATED
-BIZ0380,resource_44,Operations,Infrastructure,Production,Team Delta,CC934,100.0,SIMULATED
-BIZ0381,resource_440,Research,AI Research,Testing,Team Alpha,CC871,100.0,SIMULATED
-BIZ0382,resource_441,Finance,Business Analytics,Testing,Team Alpha,CC986,100.0,SIMULATED
-BIZ0383,resource_442,Operations,Infrastructure,Development,Team Gamma,CC547,100.0,SIMULATED
-BIZ0384,resource_443,Marketing,Customer Analytics,Testing,Team Gamma,CC291,100.0,SIMULATED
-BIZ0385,resource_444,Marketing,Customer Analytics,Testing,Team Epsilon,CC373,100.0,SIMULATED
-BIZ0386,resource_445,Engineering,Application Development,Development,Team Delta,CC716,100.0,SIMULATED
-BIZ0387,resource_446,Finance,Business Analytics,Testing,Team Alpha,CC181,100.0,SIMULATED
-BIZ0388,resource_447,Operations,Infrastructure,Testing,Team Delta,CC717,100.0,SIMULATED
-BIZ0389,resource_448,Marketing,Digital Marketing,Production,Team Delta,CC459,100.0,SIMULATED
-BIZ0390,resource_449,Marketing,Digital Marketing,Production,Team Gamma,CC729,100.0,SIMULATED
-BIZ0391,resource_45,Marketing,Customer Analytics,Production,Team Alpha,CC176,100.0,SIMULATED
-BIZ0392,resource_450,Marketing,Customer Analytics,Production,Team Beta,CC131,100.0,SIMULATED
-BIZ0393,resource_451,Finance,Business Analytics,Development,Team Beta,CC168,100.0,SIMULATED
-BIZ0394,resource_452,Finance,Business Analytics,Testing,Team Delta,CC680,100.0,SIMULATED
-BIZ0395,resource_453,Engineering,Cloud Platform,Production,Team Delta,CC479,100.0,SIMULATED
-BIZ0396,resource_454,Operations,Infrastructure,Development,Team Epsilon,CC240,100.0,SIMULATED
-BIZ0397,resource_455,Research,AI Research,Testing,Team Gamma,CC765,100.0,SIMULATED
-BIZ0398,resource_456,Operations,Cloud Operations,Development,Team Alpha,CC853,100.0,SIMULATED
-BIZ0399,resource_457,Finance,Business Analytics,Production,Team Delta,CC675,100.0,SIMULATED
-BIZ0400,resource_458,Engineering,Application Development,Testing,Team Delta,CC319,100.0,SIMULATED
-BIZ0401,resource_459,Research,AI Research,Production,Team Delta,CC304,100.0,SIMULATED
-BIZ0402,resource_46,Engineering,Cloud Platform,Development,Team Delta,CC276,100.0,SIMULATED
-BIZ0403,resource_460,Marketing,Digital Marketing,Production,Team Gamma,CC783,100.0,SIMULATED
-BIZ0404,resource_461,Operations,Cloud Operations,Production,Team Epsilon,CC397,100.0,SIMULATED
-BIZ0405,resource_462,Operations,Cloud Operations,Production,Team Beta,CC912,100.0,SIMULATED
-BIZ0406,resource_463,Operations,Cloud Operations,Development,Team Beta,CC911,100.0,SIMULATED
-BIZ0407,resource_464,Finance,Financial Systems,Testing,Team Alpha,CC469,100.0,SIMULATED
-BIZ0408,resource_465,Research,AI Research,Testing,Team Epsilon,CC232,100.0,SIMULATED
-BIZ0409,resource_466,Research,Data Science,Development,Team Gamma,CC507,100.0,SIMULATED
-BIZ0410,resource_467,Marketing,Customer Analytics,Testing,Team Epsilon,CC175,100.0,SIMULATED
-BIZ0411,resource_468,Finance,Business Analytics,Production,Team Alpha,CC560,100.0,SIMULATED
-BIZ0412,resource_469,Marketing,Customer Analytics,Development,Team Epsilon,CC755,100.0,SIMULATED
-BIZ0413,resource_47,Research,Data Science,Development,Team Delta,CC614,100.0,SIMULATED
-BIZ0414,resource_470,Engineering,Cloud Platform,Production,Team Beta,CC411,100.0,SIMULATED
-BIZ0415,resource_471,Finance,Financial Systems,Testing,Team Beta,CC454,100.0,SIMULATED
-BIZ0416,resource_472,Research,AI Research,Development,Team Gamma,CC301,100.0,SIMULATED
-BIZ0417,resource_473,Research,AI Research,Development,Team Gamma,CC729,100.0,SIMULATED
-BIZ0418,resource_474,Research,Data Science,Production,Team Beta,CC706,100.0,SIMULATED
-BIZ0419,resource_475,Research,Data Science,Development,Team Epsilon,CC837,100.0,SIMULATED
-BIZ0420,resource_476,Research,AI Research,Production,Team Alpha,CC945,100.0,SIMULATED
-BIZ0421,resource_477,Engineering,Cloud Platform,Development,Team Epsilon,CC371,100.0,SIMULATED
-BIZ0422,resource_478,Finance,Business Analytics,Production,Team Alpha,CC609,100.0,SIMULATED
-BIZ0423,resource_479,Research,AI Research,Production,Team Gamma,CC594,100.0,SIMULATED
-BIZ0424,resource_48,Finance,Business Analytics,Testing,Team Delta,CC174,100.0,SIMULATED
-BIZ0425,resource_480,Engineering,Cloud Platform,Testing,Team Delta,CC595,100.0,SIMULATED
-BIZ0426,resource_481,Marketing,Digital Marketing,Testing,Team Epsilon,CC247,100.0,SIMULATED
-BIZ0427,resource_482,Operations,Infrastructure,Production,Team Gamma,CC508,100.0,SIMULATED
-BIZ0428,resource_483,Finance,Business Analytics,Production,Team Epsilon,CC208,100.0,SIMULATED
-BIZ0429,resource_484,Operations,Cloud Operations,Testing,Team Alpha,CC373,100.0,SIMULATED
-BIZ0430,resource_485,Marketing,Digital Marketing,Development,Team Alpha,CC151,100.0,SIMULATED
-BIZ0431,resource_486,Operations,Infrastructure,Production,Team Delta,CC354,100.0,SIMULATED
-BIZ0432,resource_487,Finance,Business Analytics,Production,Team Gamma,CC294,100.0,SIMULATED
-BIZ0433,resource_488,Finance,Business Analytics,Production,Team Delta,CC610,100.0,SIMULATED
-BIZ0434,resource_489,Operations,Infrastructure,Development,Team Alpha,CC502,100.0,SIMULATED
-BIZ0435,resource_49,Research,AI Research,Development,Team Beta,CC697,100.0,SIMULATED
-BIZ0436,resource_490,Operations,Cloud Operations,Development,Team Gamma,CC606,100.0,SIMULATED
-BIZ0437,resource_491,Research,AI Research,Testing,Team Epsilon,CC108,100.0,SIMULATED
-BIZ0438,resource_492,Engineering,Application Development,Development,Team Gamma,CC844,100.0,SIMULATED
-BIZ0439,resource_493,Operations,Infrastructure,Testing,Team Alpha,CC510,100.0,SIMULATED
-BIZ0440,resource_494,Engineering,Cloud Platform,Testing,Team Epsilon,CC395,100.0,SIMULATED
-BIZ0441,resource_495,Engineering,Application Development,Production,Team Delta,CC882,100.0,SIMULATED
-BIZ0442,resource_496,Research,AI Research,Production,Team Epsilon,CC221,100.0,SIMULATED
-BIZ0443,resource_497,Finance,Financial Systems,Testing,Team Gamma,CC913,100.0,SIMULATED
-BIZ0444,resource_498,Operations,Infrastructure,Development,Team Beta,CC716,100.0,SIMULATED
-BIZ0445,resource_499,Research,AI Research,Production,Team Alpha,CC146,100.0,SIMULATED
-BIZ0446,resource_5,Engineering,Cloud Platform,Production,Team Gamma,CC923,100.0,SIMULATED
-BIZ0447,resource_50,Marketing,Customer Analytics,Development,Team Epsilon,CC627,100.0,SIMULATED
-BIZ0448,resource_500,Finance,Business Analytics,Production,Team Gamma,CC266,100.0,SIMULATED
-BIZ0449,resource_501,Marketing,Customer Analytics,Production,Team Gamma,CC619,100.0,SIMULATED
-BIZ0450,resource_502,Research,AI Research,Production,Team Epsilon,CC406,100.0,SIMULATED
-BIZ0451,resource_503,Marketing,Digital Marketing,Testing,Team Gamma,CC789,100.0,SIMULATED
-BIZ0452,resource_504,Engineering,Application Development,Production,Team Gamma,CC915,100.0,SIMULATED
-BIZ0453,resource_505,Engineering,Application Development,Testing,Team Epsilon,CC691,100.0,SIMULATED
-BIZ0454,resource_506,Finance,Financial Systems,Production,Team Delta,CC274,100.0,SIMULATED
-BIZ0455,resource_507,Research,AI Research,Development,Team Beta,CC132,100.0,SIMULATED
-BIZ0456,resource_508,Research,Data Science,Development,Team Alpha,CC551,100.0,SIMULATED
-BIZ0457,resource_509,Operations,Infrastructure,Development,Team Delta,CC807,100.0,SIMULATED
-BIZ0458,resource_51,Finance,Business Analytics,Production,Team Epsilon,CC582,100.0,SIMULATED
-BIZ0459,resource_510,Engineering,Cloud Platform,Production,Team Beta,CC674,100.0,SIMULATED
-BIZ0460,resource_511,Operations,Infrastructure,Production,Team Delta,CC421,100.0,SIMULATED
-BIZ0461,resource_512,Finance,Business Analytics,Production,Team Gamma,CC659,100.0,SIMULATED
-BIZ0462,resource_513,Operations,Infrastructure,Production,Team Delta,CC296,100.0,SIMULATED
-BIZ0463,resource_514,Finance,Business Analytics,Production,Team Gamma,CC330,100.0,SIMULATED
-BIZ0464,resource_515,Operations,Infrastructure,Production,Team Beta,CC806,100.0,SIMULATED
-BIZ0465,resource_516,Marketing,Customer Analytics,Testing,Team Gamma,CC673,100.0,SIMULATED
-BIZ0466,resource_517,Operations,Infrastructure,Development,Team Epsilon,CC792,100.0,SIMULATED
-BIZ0467,resource_518,Research,AI Research,Testing,Team Gamma,CC891,100.0,SIMULATED
-BIZ0468,resource_519,Finance,Business Analytics,Development,Team Gamma,CC831,100.0,SIMULATED
-BIZ0469,resource_52,Engineering,Application Development,Testing,Team Gamma,CC865,100.0,SIMULATED
-BIZ0470,resource_520,Marketing,Digital Marketing,Development,Team Epsilon,CC377,100.0,SIMULATED
-BIZ0471,resource_521,Research,AI Research,Development,Team Alpha,CC730,100.0,SIMULATED
-BIZ0472,resource_522,Research,Data Science,Development,Team Alpha,CC785,100.0,SIMULATED
-BIZ0473,resource_523,Research,Data Science,Production,Team Beta,CC153,100.0,SIMULATED
-BIZ0474,resource_524,Engineering,Application Development,Testing,Team Delta,CC202,100.0,SIMULATED
-BIZ0475,resource_525,Finance,Financial Systems,Production,Team Beta,CC516,100.0,SIMULATED
-BIZ0476,resource_526,Marketing,Customer Analytics,Production,Team Beta,CC874,100.0,SIMULATED
-BIZ0477,resource_527,Operations,Infrastructure,Testing,Team Alpha,CC887,100.0,SIMULATED
-BIZ0478,resource_528,Engineering,Cloud Platform,Production,Team Alpha,CC279,100.0,SIMULATED
-BIZ0479,resource_529,Marketing,Digital Marketing,Development,Team Delta,CC906,100.0,SIMULATED
-BIZ0480,resource_53,Marketing,Digital Marketing,Production,Team Gamma,CC997,100.0,SIMULATED
-BIZ0481,resource_530,Engineering,Cloud Platform,Testing,Team Epsilon,CC717,100.0,SIMULATED
-BIZ0482,resource_531,Engineering,Application Development,Testing,Team Delta,CC756,100.0,SIMULATED
-BIZ0483,resource_532,Research,AI Research,Development,Team Epsilon,CC579,100.0,SIMULATED
-BIZ0484,resource_533,Operations,Cloud Operations,Development,Team Gamma,CC266,100.0,SIMULATED
-BIZ0485,resource_534,Marketing,Customer Analytics,Production,Team Beta,CC114,100.0,SIMULATED
-BIZ0486,resource_535,Operations,Infrastructure,Production,Team Beta,CC279,100.0,SIMULATED
-BIZ0487,resource_536,Research,AI Research,Testing,Team Epsilon,CC435,100.0,SIMULATED
-BIZ0488,resource_537,Engineering,Application Development,Production,Team Alpha,CC289,100.0,SIMULATED
-BIZ0489,resource_538,Finance,Business Analytics,Testing,Team Beta,CC106,100.0,SIMULATED
-BIZ0490,resource_539,Operations,Infrastructure,Development,Team Delta,CC871,100.0,SIMULATED
-BIZ0491,resource_54,Operations,Infrastructure,Testing,Team Epsilon,CC840,100.0,SIMULATED
-BIZ0492,resource_540,Research,Data Science,Testing,Team Gamma,CC809,100.0,SIMULATED
-BIZ0493,resource_541,Finance,Financial Systems,Production,Team Alpha,CC576,100.0,SIMULATED
-BIZ0494,resource_542,Operations,Cloud Operations,Testing,Team Epsilon,CC820,100.0,SIMULATED
-BIZ0495,resource_543,Operations,Cloud Operations,Production,Team Gamma,CC476,100.0,SIMULATED
-BIZ0496,resource_544,Research,Data Science,Development,Team Beta,CC589,100.0,SIMULATED
-BIZ0497,resource_545,Finance,Business Analytics,Production,Team Epsilon,CC482,100.0,SIMULATED
-BIZ0498,resource_546,Marketing,Customer Analytics,Production,Team Beta,CC880,100.0,SIMULATED
-BIZ0499,resource_547,Finance,Financial Systems,Production,Team Delta,CC640,100.0,SIMULATED
-BIZ0500,resource_548,Operations,Cloud Operations,Production,Team Alpha,CC163,100.0,SIMULATED
-BIZ0501,resource_549,Research,Data Science,Production,Team Epsilon,CC253,100.0,SIMULATED
-BIZ0502,resource_55,Finance,Business Analytics,Production,Team Delta,CC219,100.0,SIMULATED
-BIZ0503,resource_550,Finance,Business Analytics,Development,Team Epsilon,CC556,100.0,SIMULATED
-BIZ0504,resource_551,Engineering,Application Development,Development,Team Epsilon,CC525,100.0,SIMULATED
-BIZ0505,resource_552,Marketing,Digital Marketing,Production,Team Delta,CC788,100.0,SIMULATED
-BIZ0506,resource_553,Operations,Cloud Operations,Testing,Team Gamma,CC936,100.0,SIMULATED
-BIZ0507,resource_554,Engineering,Cloud Platform,Production,Team Alpha,CC146,100.0,SIMULATED
-BIZ0508,resource_555,Marketing,Customer Analytics,Production,Team Alpha,CC654,100.0,SIMULATED
-BIZ0509,resource_556,Engineering,Cloud Platform,Testing,Team Alpha,CC393,100.0,SIMULATED
-BIZ0510,resource_557,Marketing,Digital Marketing,Development,Team Delta,CC483,100.0,SIMULATED
-BIZ0511,resource_558,Marketing,Customer Analytics,Testing,Team Delta,CC182,100.0,SIMULATED
-BIZ0512,resource_559,Research,Data Science,Production,Team Gamma,CC221,100.0,SIMULATED
-BIZ0513,resource_56,Finance,Business Analytics,Production,Team Beta,CC845,100.0,SIMULATED
-BIZ0514,resource_560,Finance,Financial Systems,Development,Team Gamma,CC574,100.0,SIMULATED
-BIZ0515,resource_561,Research,AI Research,Production,Team Delta,CC943,100.0,SIMULATED
-BIZ0516,resource_562,Finance,Financial Systems,Testing,Team Gamma,CC258,100.0,SIMULATED
-BIZ0517,resource_563,Operations,Cloud Operations,Production,Team Alpha,CC132,100.0,SIMULATED
-BIZ0518,resource_564,Marketing,Digital Marketing,Development,Team Beta,CC168,100.0,SIMULATED
-BIZ0519,resource_565,Engineering,Cloud Platform,Testing,Team Epsilon,CC788,100.0,SIMULATED
-BIZ0520,resource_566,Engineering,Cloud Platform,Production,Team Alpha,CC511,100.0,SIMULATED
-BIZ0521,resource_567,Marketing,Digital Marketing,Production,Team Beta,CC872,100.0,SIMULATED
-BIZ0522,resource_568,Engineering,Cloud Platform,Production,Team Gamma,CC339,100.0,SIMULATED
-BIZ0523,resource_569,Research,AI Research,Production,Team Epsilon,CC891,100.0,SIMULATED
-BIZ0524,resource_57,Operations,Cloud Operations,Testing,Team Beta,CC776,100.0,SIMULATED
-BIZ0525,resource_570,Research,Data Science,Testing,Team Gamma,CC381,100.0,SIMULATED
-BIZ0526,resource_571,Engineering,Cloud Platform,Production,Team Delta,CC669,100.0,SIMULATED
-BIZ0527,resource_572,Marketing,Digital Marketing,Testing,Team Delta,CC904,100.0,SIMULATED
-BIZ0528,resource_573,Research,AI Research,Production,Team Delta,CC518,100.0,SIMULATED
-BIZ0529,resource_574,Finance,Business Analytics,Testing,Team Beta,CC872,100.0,SIMULATED
-BIZ0530,resource_575,Research,AI Research,Development,Team Beta,CC407,100.0,SIMULATED
-BIZ0531,resource_576,Finance,Business Analytics,Development,Team Epsilon,CC522,100.0,SIMULATED
-BIZ0532,resource_577,Marketing,Digital Marketing,Testing,Team Beta,CC361,100.0,SIMULATED
-BIZ0533,resource_578,Finance,Business Analytics,Production,Team Alpha,CC560,100.0,SIMULATED
-BIZ0534,resource_579,Operations,Cloud Operations,Production,Team Beta,CC152,100.0,SIMULATED
-BIZ0535,resource_58,Operations,Infrastructure,Production,Team Epsilon,CC717,100.0,SIMULATED
-BIZ0536,resource_580,Engineering,Cloud Platform,Development,Team Epsilon,CC841,100.0,SIMULATED
-BIZ0537,resource_581,Research,Data Science,Testing,Team Beta,CC990,100.0,SIMULATED
-BIZ0538,resource_582,Operations,Infrastructure,Development,Team Beta,CC294,100.0,SIMULATED
-BIZ0539,resource_583,Engineering,Application Development,Development,Team Epsilon,CC820,100.0,SIMULATED
-BIZ0540,resource_584,Finance,Business Analytics,Development,Team Epsilon,CC429,100.0,SIMULATED
-BIZ0541,resource_585,Operations,Infrastructure,Testing,Team Epsilon,CC764,100.0,SIMULATED
-BIZ0542,resource_586,Operations,Infrastructure,Testing,Team Gamma,CC625,100.0,SIMULATED
-BIZ0543,resource_587,Marketing,Customer Analytics,Development,Team Delta,CC879,100.0,SIMULATED
-BIZ0544,resource_588,Operations,Cloud Operations,Testing,Team Gamma,CC523,100.0,SIMULATED
-BIZ0545,resource_589,Engineering,Cloud Platform,Production,Team Beta,CC116,100.0,SIMULATED
-BIZ0546,resource_59,Operations,Infrastructure,Testing,Team Beta,CC300,100.0,SIMULATED
-BIZ0547,resource_590,Operations,Cloud Operations,Testing,Team Epsilon,CC953,100.0,SIMULATED
-BIZ0548,resource_591,Finance,Business Analytics,Production,Team Gamma,CC363,100.0,SIMULATED
-BIZ0549,resource_592,Marketing,Customer Analytics,Testing,Team Beta,CC850,100.0,SIMULATED
-BIZ0550,resource_593,Operations,Cloud Operations,Development,Team Epsilon,CC600,100.0,SIMULATED
-BIZ0551,resource_594,Finance,Financial Systems,Production,Team Alpha,CC959,100.0,SIMULATED
-BIZ0552,resource_595,Engineering,Cloud Platform,Development,Team Delta,CC240,100.0,SIMULATED
-BIZ0553,resource_596,Finance,Financial Systems,Production,Team Beta,CC109,100.0,SIMULATED
-BIZ0554,resource_597,Finance,Business Analytics,Testing,Team Alpha,CC732,100.0,SIMULATED
-BIZ0555,resource_598,Research,AI Research,Production,Team Delta,CC116,100.0,SIMULATED
-BIZ0556,resource_599,Engineering,Application Development,Development,Team Alpha,CC642,100.0,SIMULATED
-BIZ0557,resource_6,Operations,Infrastructure,Development,Team Epsilon,CC932,100.0,SIMULATED
-BIZ0558,resource_60,Marketing,Digital Marketing,Development,Team Alpha,CC636,100.0,SIMULATED
-BIZ0559,resource_600,Finance,Financial Systems,Development,Team Epsilon,CC639,100.0,SIMULATED
-BIZ0560,resource_601,Operations,Infrastructure,Testing,Team Delta,CC180,100.0,SIMULATED
-BIZ0561,resource_602,Operations,Infrastructure,Testing,Team Epsilon,CC349,100.0,SIMULATED
-BIZ0562,resource_603,Finance,Business Analytics,Production,Team Alpha,CC769,100.0,SIMULATED
-BIZ0563,resource_604,Engineering,Cloud Platform,Testing,Team Delta,CC486,100.0,SIMULATED
-BIZ0564,resource_605,Research,AI Research,Development,Team Alpha,CC819,100.0,SIMULATED
-BIZ0565,resource_606,Finance,Financial Systems,Testing,Team Delta,CC760,100.0,SIMULATED
-BIZ0566,resource_607,Operations,Cloud Operations,Production,Team Alpha,CC335,100.0,SIMULATED
-BIZ0567,resource_608,Finance,Business Analytics,Testing,Team Alpha,CC176,100.0,SIMULATED
-BIZ0568,resource_609,Operations,Cloud Operations,Development,Team Gamma,CC116,100.0,SIMULATED
-BIZ0569,resource_61,Finance,Financial Systems,Production,Team Delta,CC178,100.0,SIMULATED
-BIZ0570,resource_610,Operations,Cloud Operations,Production,Team Beta,CC680,100.0,SIMULATED
-BIZ0571,resource_611,Marketing,Customer Analytics,Testing,Team Beta,CC909,100.0,SIMULATED
-BIZ0572,resource_612,Engineering,Application Development,Development,Team Alpha,CC547,100.0,SIMULATED
-BIZ0573,resource_613,Finance,Financial Systems,Testing,Team Epsilon,CC887,100.0,SIMULATED
-BIZ0574,resource_614,Research,AI Research,Testing,Team Alpha,CC749,100.0,SIMULATED
-BIZ0575,resource_615,Operations,Infrastructure,Testing,Team Beta,CC464,100.0,SIMULATED
-BIZ0576,resource_616,Research,AI Research,Testing,Team Beta,CC796,100.0,SIMULATED
-BIZ0577,resource_617,Research,AI Research,Development,Team Epsilon,CC402,100.0,SIMULATED
-BIZ0578,resource_618,Finance,Financial Systems,Development,Team Gamma,CC257,100.0,SIMULATED
-BIZ0579,resource_619,Marketing,Digital Marketing,Production,Team Delta,CC424,100.0,SIMULATED
-BIZ0580,resource_62,Operations,Cloud Operations,Development,Team Alpha,CC415,100.0,SIMULATED
-BIZ0581,resource_620,Marketing,Customer Analytics,Testing,Team Alpha,CC235,100.0,SIMULATED
-BIZ0582,resource_621,Engineering,Cloud Platform,Testing,Team Delta,CC670,100.0,SIMULATED
-BIZ0583,resource_622,Research,AI Research,Development,Team Alpha,CC191,100.0,SIMULATED
-BIZ0584,resource_623,Operations,Cloud Operations,Production,Team Epsilon,CC903,100.0,SIMULATED
-BIZ0585,resource_624,Operations,Infrastructure,Development,Team Gamma,CC523,100.0,SIMULATED
-BIZ0586,resource_625,Marketing,Digital Marketing,Production,Team Epsilon,CC348,100.0,SIMULATED
-BIZ0587,resource_626,Research,Data Science,Production,Team Delta,CC273,100.0,SIMULATED
-BIZ0588,resource_627,Finance,Business Analytics,Testing,Team Gamma,CC604,100.0,SIMULATED
-BIZ0589,resource_628,Finance,Financial Systems,Development,Team Delta,CC382,100.0,SIMULATED
-BIZ0590,resource_629,Marketing,Customer Analytics,Testing,Team Alpha,CC469,100.0,SIMULATED
-BIZ0591,resource_63,Operations,Cloud Operations,Production,Team Delta,CC708,100.0,SIMULATED
-BIZ0592,resource_630,Research,Data Science,Testing,Team Alpha,CC238,100.0,SIMULATED
-BIZ0593,resource_631,Operations,Cloud Operations,Testing,Team Gamma,CC961,100.0,SIMULATED
-BIZ0594,resource_632,Research,AI Research,Testing,Team Delta,CC442,100.0,SIMULATED
-BIZ0595,resource_633,Marketing,Digital Marketing,Testing,Team Gamma,CC717,100.0,SIMULATED
-BIZ0596,resource_634,Finance,Business Analytics,Testing,Team Beta,CC507,100.0,SIMULATED
-BIZ0597,resource_635,Operations,Infrastructure,Production,Team Delta,CC689,100.0,SIMULATED
-BIZ0598,resource_636,Finance,Business Analytics,Testing,Team Gamma,CC936,100.0,SIMULATED
-BIZ0599,resource_637,Marketing,Customer Analytics,Development,Team Epsilon,CC304,100.0,SIMULATED
-BIZ0600,resource_638,Research,Data Science,Production,Team Epsilon,CC127,100.0,SIMULATED
-BIZ0601,resource_639,Marketing,Digital Marketing,Testing,Team Gamma,CC951,100.0,SIMULATED
-BIZ0602,resource_64,Engineering,Application Development,Production,Team Delta,CC242,100.0,SIMULATED
-BIZ0603,resource_640,Operations,Cloud Operations,Testing,Team Beta,CC832,100.0,SIMULATED
-BIZ0604,resource_641,Marketing,Customer Analytics,Development,Team Delta,CC712,100.0,SIMULATED
-BIZ0605,resource_642,Marketing,Customer Analytics,Production,Team Epsilon,CC990,100.0,SIMULATED
-BIZ0606,resource_643,Marketing,Digital Marketing,Testing,Team Epsilon,CC708,100.0,SIMULATED
-BIZ0607,resource_644,Engineering,Cloud Platform,Development,Team Gamma,CC270,100.0,SIMULATED
-BIZ0608,resource_645,Research,Data Science,Production,Team Delta,CC870,100.0,SIMULATED
-BIZ0609,resource_646,Operations,Infrastructure,Development,Team Alpha,CC200,100.0,SIMULATED
-BIZ0610,resource_647,Operations,Cloud Operations,Production,Team Epsilon,CC671,100.0,SIMULATED
-BIZ0611,resource_648,Research,Data Science,Testing,Team Gamma,CC500,100.0,SIMULATED
-BIZ0612,resource_649,Marketing,Digital Marketing,Testing,Team Alpha,CC594,100.0,SIMULATED
-BIZ0613,resource_65,Engineering,Application Development,Testing,Team Alpha,CC218,100.0,SIMULATED
-BIZ0614,resource_650,Finance,Business Analytics,Testing,Team Gamma,CC566,100.0,SIMULATED
-BIZ0615,resource_651,Finance,Business Analytics,Testing,Team Delta,CC199,100.0,SIMULATED
-BIZ0616,resource_652,Marketing,Customer Analytics,Testing,Team Alpha,CC407,100.0,SIMULATED
-BIZ0617,resource_653,Engineering,Cloud Platform,Development,Team Gamma,CC763,100.0,SIMULATED
-BIZ0618,resource_654,Engineering,Cloud Platform,Production,Team Beta,CC628,100.0,SIMULATED
-BIZ0619,resource_655,Finance,Financial Systems,Testing,Team Epsilon,CC536,100.0,SIMULATED
-BIZ0620,resource_656,Marketing,Digital Marketing,Testing,Team Beta,CC290,100.0,SIMULATED
-BIZ0621,resource_657,Marketing,Customer Analytics,Development,Team Epsilon,CC302,100.0,SIMULATED
-BIZ0622,resource_658,Marketing,Customer Analytics,Testing,Team Alpha,CC821,100.0,SIMULATED
-BIZ0623,resource_659,Finance,Financial Systems,Testing,Team Alpha,CC691,100.0,SIMULATED
-BIZ0624,resource_66,Engineering,Cloud Platform,Testing,Team Gamma,CC301,100.0,SIMULATED
-BIZ0625,resource_660,Marketing,Digital Marketing,Testing,Team Delta,CC640,100.0,SIMULATED
-BIZ0626,resource_661,Operations,Infrastructure,Production,Team Delta,CC701,100.0,SIMULATED
-BIZ0627,resource_662,Engineering,Application Development,Testing,Team Delta,CC732,100.0,SIMULATED
-BIZ0628,resource_663,Finance,Business Analytics,Production,Team Epsilon,CC186,100.0,SIMULATED
-BIZ0629,resource_664,Finance,Business Analytics,Development,Team Beta,CC412,100.0,SIMULATED
-BIZ0630,resource_665,Engineering,Cloud Platform,Testing,Team Beta,CC623,100.0,SIMULATED
-BIZ0631,resource_666,Marketing,Customer Analytics,Production,Team Beta,CC688,100.0,SIMULATED
-BIZ0632,resource_667,Marketing,Customer Analytics,Development,Team Delta,CC750,100.0,SIMULATED
-BIZ0633,resource_668,Research,Data Science,Production,Team Beta,CC601,100.0,SIMULATED
-BIZ0634,resource_669,Operations,Cloud Operations,Development,Team Gamma,CC962,100.0,SIMULATED
-BIZ0635,resource_67,Marketing,Digital Marketing,Testing,Team Alpha,CC596,100.0,SIMULATED
-BIZ0636,resource_670,Finance,Financial Systems,Testing,Team Epsilon,CC617,100.0,SIMULATED
-BIZ0637,resource_671,Marketing,Customer Analytics,Production,Team Delta,CC525,100.0,SIMULATED
-BIZ0638,resource_672,Marketing,Customer Analytics,Development,Team Alpha,CC678,100.0,SIMULATED
-BIZ0639,resource_673,Engineering,Cloud Platform,Testing,Team Alpha,CC381,100.0,SIMULATED
-BIZ0640,resource_674,Finance,Business Analytics,Development,Team Delta,CC679,100.0,SIMULATED
-BIZ0641,resource_675,Marketing,Digital Marketing,Production,Team Alpha,CC374,100.0,SIMULATED
-BIZ0642,resource_676,Research,AI Research,Production,Team Alpha,CC878,100.0,SIMULATED
-BIZ0643,resource_677,Marketing,Digital Marketing,Testing,Team Alpha,CC853,100.0,SIMULATED
-BIZ0644,resource_678,Finance,Business Analytics,Development,Team Delta,CC369,100.0,SIMULATED
-BIZ0645,resource_679,Operations,Cloud Operations,Testing,Team Alpha,CC894,100.0,SIMULATED
-BIZ0646,resource_68,Finance,Financial Systems,Production,Team Epsilon,CC805,100.0,SIMULATED
-BIZ0647,resource_680,Operations,Infrastructure,Development,Team Epsilon,CC242,100.0,SIMULATED
-BIZ0648,resource_681,Finance,Financial Systems,Development,Team Epsilon,CC459,100.0,SIMULATED
-BIZ0649,resource_682,Research,AI Research,Production,Team Epsilon,CC272,100.0,SIMULATED
-BIZ0650,resource_683,Operations,Infrastructure,Testing,Team Epsilon,CC373,100.0,SIMULATED
-BIZ0651,resource_684,Research,Data Science,Development,Team Delta,CC160,100.0,SIMULATED
-BIZ0652,resource_685,Operations,Cloud Operations,Production,Team Beta,CC355,100.0,SIMULATED
-BIZ0653,resource_686,Finance,Business Analytics,Development,Team Delta,CC601,100.0,SIMULATED
-BIZ0654,resource_687,Finance,Business Analytics,Production,Team Delta,CC484,100.0,SIMULATED
-BIZ0655,resource_688,Marketing,Digital Marketing,Production,Team Alpha,CC512,100.0,SIMULATED
-BIZ0656,resource_689,Research,AI Research,Production,Team Gamma,CC565,100.0,SIMULATED
-BIZ0657,resource_69,Marketing,Customer Analytics,Production,Team Alpha,CC989,100.0,SIMULATED
-BIZ0658,resource_690,Engineering,Application Development,Production,Team Gamma,CC970,100.0,SIMULATED
-BIZ0659,resource_691,Engineering,Application Development,Development,Team Delta,CC944,100.0,SIMULATED
-BIZ0660,resource_692,Finance,Business Analytics,Testing,Team Gamma,CC948,100.0,SIMULATED
-BIZ0661,resource_693,Operations,Infrastructure,Production,Team Epsilon,CC233,100.0,SIMULATED
-BIZ0662,resource_694,Research,AI Research,Testing,Team Alpha,CC147,100.0,SIMULATED
-BIZ0663,resource_695,Engineering,Application Development,Development,Team Alpha,CC978,100.0,SIMULATED
-BIZ0664,resource_696,Finance,Business Analytics,Testing,Team Alpha,CC538,100.0,SIMULATED
-BIZ0665,resource_697,Finance,Financial Systems,Production,Team Gamma,CC262,100.0,SIMULATED
-BIZ0666,resource_698,Operations,Cloud Operations,Production,Team Gamma,CC356,100.0,SIMULATED
-BIZ0667,resource_699,Engineering,Application Development,Production,Team Beta,CC153,100.0,SIMULATED
-BIZ0668,resource_7,Marketing,Customer Analytics,Production,Team Beta,CC539,100.0,SIMULATED
-BIZ0669,resource_70,Engineering,Cloud Platform,Development,Team Beta,CC588,100.0,SIMULATED
-BIZ0670,resource_700,Engineering,Cloud Platform,Production,Team Beta,CC631,100.0,SIMULATED
-BIZ0671,resource_701,Marketing,Digital Marketing,Development,Team Gamma,CC936,100.0,SIMULATED
-BIZ0672,resource_702,Engineering,Application Development,Production,Team Beta,CC589,100.0,SIMULATED
-BIZ0673,resource_703,Engineering,Cloud Platform,Testing,Team Alpha,CC848,100.0,SIMULATED
-BIZ0674,resource_704,Engineering,Cloud Platform,Testing,Team Gamma,CC406,100.0,SIMULATED
-BIZ0675,resource_705,Finance,Business Analytics,Development,Team Beta,CC170,100.0,SIMULATED
-BIZ0676,resource_706,Research,Data Science,Production,Team Beta,CC550,100.0,SIMULATED
-BIZ0677,resource_707,Operations,Cloud Operations,Production,Team Beta,CC521,100.0,SIMULATED
-BIZ0678,resource_708,Research,AI Research,Development,Team Alpha,CC202,100.0,SIMULATED
-BIZ0679,resource_709,Finance,Financial Systems,Production,Team Delta,CC459,100.0,SIMULATED
-BIZ0680,resource_71,Marketing,Customer Analytics,Development,Team Beta,CC383,100.0,SIMULATED
-BIZ0681,resource_710,Engineering,Cloud Platform,Production,Team Epsilon,CC714,100.0,SIMULATED
-BIZ0682,resource_711,Research,AI Research,Production,Team Alpha,CC968,100.0,SIMULATED
-BIZ0683,resource_712,Operations,Cloud Operations,Production,Team Epsilon,CC621,100.0,SIMULATED
-BIZ0684,resource_713,Finance,Business Analytics,Testing,Team Alpha,CC902,100.0,SIMULATED
-BIZ0685,resource_714,Finance,Business Analytics,Testing,Team Alpha,CC346,100.0,SIMULATED
-BIZ0686,resource_715,Marketing,Digital Marketing,Production,Team Alpha,CC469,100.0,SIMULATED
-BIZ0687,resource_716,Operations,Cloud Operations,Testing,Team Epsilon,CC530,100.0,SIMULATED
-BIZ0688,resource_717,Operations,Cloud Operations,Testing,Team Alpha,CC117,100.0,SIMULATED
-BIZ0689,resource_718,Research,Data Science,Development,Team Gamma,CC320,100.0,SIMULATED
-BIZ0690,resource_719,Engineering,Cloud Platform,Testing,Team Epsilon,CC393,100.0,SIMULATED
-BIZ0691,resource_72,Research,AI Research,Testing,Team Delta,CC184,100.0,SIMULATED
-BIZ0692,resource_720,Research,Data Science,Testing,Team Alpha,CC417,100.0,SIMULATED
-BIZ0693,resource_721,Engineering,Cloud Platform,Development,Team Epsilon,CC434,100.0,SIMULATED
-BIZ0694,resource_722,Marketing,Digital Marketing,Testing,Team Delta,CC847,100.0,SIMULATED
-BIZ0695,resource_723,Finance,Financial Systems,Development,Team Alpha,CC544,100.0,SIMULATED
-BIZ0696,resource_724,Engineering,Application Development,Production,Team Epsilon,CC156,100.0,SIMULATED
-BIZ0697,resource_725,Operations,Cloud Operations,Development,Team Alpha,CC824,100.0,SIMULATED
-BIZ0698,resource_726,Finance,Financial Systems,Development,Team Delta,CC455,100.0,SIMULATED
-BIZ0699,resource_727,Research,AI Research,Development,Team Gamma,CC229,100.0,SIMULATED
-BIZ0700,resource_728,Operations,Cloud Operations,Development,Team Gamma,CC926,100.0,SIMULATED
-BIZ0701,resource_729,Marketing,Customer Analytics,Production,Team Alpha,CC369,100.0,SIMULATED
-BIZ0702,resource_73,Research,Data Science,Testing,Team Delta,CC623,100.0,SIMULATED
-BIZ0703,resource_730,Operations,Cloud Operations,Testing,Team Epsilon,CC270,100.0,SIMULATED
-BIZ0704,resource_731,Operations,Cloud Operations,Testing,Team Alpha,CC687,100.0,SIMULATED
-BIZ0705,resource_732,Engineering,Cloud Platform,Production,Team Epsilon,CC102,100.0,SIMULATED
-BIZ0706,resource_733,Engineering,Cloud Platform,Development,Team Alpha,CC583,100.0,SIMULATED
-BIZ0707,resource_734,Operations,Infrastructure,Development,Team Beta,CC978,100.0,SIMULATED
-BIZ0708,resource_735,Engineering,Application Development,Development,Team Gamma,CC354,100.0,SIMULATED
-BIZ0709,resource_736,Marketing,Customer Analytics,Testing,Team Alpha,CC685,100.0,SIMULATED
-BIZ0710,resource_737,Operations,Cloud Operations,Production,Team Alpha,CC283,100.0,SIMULATED
-BIZ0711,resource_738,Finance,Financial Systems,Testing,Team Alpha,CC998,100.0,SIMULATED
-BIZ0712,resource_739,Marketing,Customer Analytics,Testing,Team Gamma,CC188,100.0,SIMULATED
-BIZ0713,resource_74,Research,AI Research,Development,Team Gamma,CC305,100.0,SIMULATED
-BIZ0714,resource_740,Operations,Infrastructure,Production,Team Epsilon,CC348,100.0,SIMULATED
-BIZ0715,resource_741,Marketing,Customer Analytics,Production,Team Delta,CC891,100.0,SIMULATED
-BIZ0716,resource_742,Finance,Financial Systems,Development,Team Alpha,CC519,100.0,SIMULATED
-BIZ0717,resource_743,Engineering,Cloud Platform,Production,Team Gamma,CC751,100.0,SIMULATED
-BIZ0718,resource_744,Engineering,Application Development,Development,Team Delta,CC969,100.0,SIMULATED
-BIZ0719,resource_745,Operations,Cloud Operations,Development,Team Epsilon,CC343,100.0,SIMULATED
-BIZ0720,resource_746,Marketing,Customer Analytics,Development,Team Beta,CC828,100.0,SIMULATED
-BIZ0721,resource_747,Operations,Cloud Operations,Development,Team Beta,CC965,100.0,SIMULATED
-BIZ0722,resource_748,Research,AI Research,Production,Team Gamma,CC569,100.0,SIMULATED
-BIZ0723,resource_749,Engineering,Cloud Platform,Production,Team Beta,CC752,100.0,SIMULATED
-BIZ0724,resource_75,Marketing,Digital Marketing,Production,Team Epsilon,CC163,100.0,SIMULATED
-BIZ0725,resource_750,Marketing,Digital Marketing,Development,Team Gamma,CC367,100.0,SIMULATED
-BIZ0726,resource_751,Operations,Infrastructure,Production,Team Gamma,CC425,100.0,SIMULATED
-BIZ0727,resource_752,Marketing,Customer Analytics,Development,Team Alpha,CC307,100.0,SIMULATED
-BIZ0728,resource_753,Finance,Financial Systems,Development,Team Alpha,CC268,100.0,SIMULATED
-BIZ0729,resource_754,Marketing,Customer Analytics,Testing,Team Delta,CC223,100.0,SIMULATED
-BIZ0730,resource_755,Research,AI Research,Development,Team Delta,CC415,100.0,SIMULATED
-BIZ0731,resource_756,Marketing,Customer Analytics,Development,Team Alpha,CC261,100.0,SIMULATED
-BIZ0732,resource_757,Operations,Cloud Operations,Development,Team Gamma,CC251,100.0,SIMULATED
-BIZ0733,resource_758,Engineering,Cloud Platform,Testing,Team Delta,CC625,100.0,SIMULATED
-BIZ0734,resource_759,Engineering,Application Development,Testing,Team Beta,CC131,100.0,SIMULATED
-BIZ0735,resource_76,Marketing,Customer Analytics,Production,Team Epsilon,CC355,100.0,SIMULATED
-BIZ0736,resource_760,Engineering,Application Development,Development,Team Beta,CC224,100.0,SIMULATED
-BIZ0737,resource_761,Engineering,Cloud Platform,Development,Team Beta,CC302,100.0,SIMULATED
-BIZ0738,resource_762,Marketing,Customer Analytics,Production,Team Alpha,CC696,100.0,SIMULATED
-BIZ0739,resource_763,Research,AI Research,Development,Team Alpha,CC166,100.0,SIMULATED
-BIZ0740,resource_764,Finance,Business Analytics,Development,Team Alpha,CC967,100.0,SIMULATED
-BIZ0741,resource_765,Operations,Cloud Operations,Development,Team Delta,CC151,100.0,SIMULATED
-BIZ0742,resource_766,Finance,Business Analytics,Production,Team Delta,CC608,100.0,SIMULATED
-BIZ0743,resource_767,Engineering,Application Development,Production,Team Delta,CC276,100.0,SIMULATED
-BIZ0744,resource_768,Operations,Cloud Operations,Development,Team Gamma,CC386,100.0,SIMULATED
-BIZ0745,resource_769,Marketing,Digital Marketing,Development,Team Epsilon,CC734,100.0,SIMULATED
-BIZ0746,resource_77,Research,Data Science,Production,Team Gamma,CC610,100.0,SIMULATED
-BIZ0747,resource_770,Marketing,Customer Analytics,Development,Team Alpha,CC386,100.0,SIMULATED
-BIZ0748,resource_771,Marketing,Digital Marketing,Testing,Team Beta,CC758,100.0,SIMULATED
-BIZ0749,resource_772,Research,Data Science,Production,Team Epsilon,CC913,100.0,SIMULATED
-BIZ0750,resource_773,Engineering,Application Development,Production,Team Gamma,CC591,100.0,SIMULATED
-BIZ0751,resource_774,Research,AI Research,Testing,Team Epsilon,CC614,100.0,SIMULATED
-BIZ0752,resource_775,Operations,Infrastructure,Testing,Team Beta,CC126,100.0,SIMULATED
-BIZ0753,resource_776,Operations,Cloud Operations,Development,Team Gamma,CC159,100.0,SIMULATED
-BIZ0754,resource_777,Marketing,Customer Analytics,Production,Team Beta,CC263,100.0,SIMULATED
-BIZ0755,resource_778,Engineering,Cloud Platform,Production,Team Beta,CC372,100.0,SIMULATED
-BIZ0756,resource_779,Research,Data Science,Development,Team Epsilon,CC966,100.0,SIMULATED
-BIZ0757,resource_78,Marketing,Customer Analytics,Development,Team Beta,CC342,100.0,SIMULATED
-BIZ0758,resource_780,Research,AI Research,Production,Team Gamma,CC705,100.0,SIMULATED
-BIZ0759,resource_781,Engineering,Application Development,Production,Team Epsilon,CC245,100.0,SIMULATED
-BIZ0760,resource_782,Research,Data Science,Testing,Team Epsilon,CC416,100.0,SIMULATED
-BIZ0761,resource_783,Finance,Business Analytics,Development,Team Alpha,CC157,100.0,SIMULATED
-BIZ0762,resource_784,Finance,Financial Systems,Development,Team Epsilon,CC589,100.0,SIMULATED
-BIZ0763,resource_785,Engineering,Application Development,Production,Team Beta,CC925,100.0,SIMULATED
-BIZ0764,resource_786,Finance,Business Analytics,Production,Team Beta,CC921,100.0,SIMULATED
-BIZ0765,resource_787,Operations,Cloud Operations,Development,Team Beta,CC700,100.0,SIMULATED
-BIZ0766,resource_788,Finance,Financial Systems,Production,Team Gamma,CC174,100.0,SIMULATED
-BIZ0767,resource_789,Operations,Infrastructure,Production,Team Alpha,CC444,100.0,SIMULATED
-BIZ0768,resource_79,Operations,Infrastructure,Development,Team Beta,CC849,100.0,SIMULATED
-BIZ0769,resource_790,Marketing,Customer Analytics,Production,Team Gamma,CC278,100.0,SIMULATED
-BIZ0770,resource_791,Research,AI Research,Development,Team Epsilon,CC934,100.0,SIMULATED
-BIZ0771,resource_792,Finance,Business Analytics,Testing,Team Gamma,CC230,100.0,SIMULATED
-BIZ0772,resource_793,Finance,Financial Systems,Production,Team Epsilon,CC500,100.0,SIMULATED
-BIZ0773,resource_794,Research,Data Science,Development,Team Epsilon,CC425,100.0,SIMULATED
-BIZ0774,resource_795,Research,Data Science,Production,Team Epsilon,CC206,100.0,SIMULATED
-BIZ0775,resource_796,Marketing,Digital Marketing,Testing,Team Alpha,CC343,100.0,SIMULATED
-BIZ0776,resource_797,Operations,Infrastructure,Development,Team Alpha,CC941,100.0,SIMULATED
-BIZ0777,resource_798,Operations,Infrastructure,Development,Team Gamma,CC314,100.0,SIMULATED
-BIZ0778,resource_799,Finance,Financial Systems,Testing,Team Gamma,CC905,100.0,SIMULATED
-BIZ0779,resource_8,Engineering,Cloud Platform,Development,Team Delta,CC548,100.0,SIMULATED
-BIZ0780,resource_80,Marketing,Digital Marketing,Testing,Team Delta,CC487,100.0,SIMULATED
-BIZ0781,resource_800,Operations,Infrastructure,Development,Team Delta,CC907,100.0,SIMULATED
-BIZ0782,resource_801,Research,Data Science,Development,Team Delta,CC175,100.0,SIMULATED
-BIZ0783,resource_802,Engineering,Application Development,Development,Team Gamma,CC367,100.0,SIMULATED
-BIZ0784,resource_803,Engineering,Cloud Platform,Testing,Team Beta,CC484,100.0,SIMULATED
-BIZ0785,resource_804,Finance,Financial Systems,Production,Team Alpha,CC446,100.0,SIMULATED
-BIZ0786,resource_805,Research,AI Research,Production,Team Alpha,CC541,100.0,SIMULATED
-BIZ0787,resource_806,Finance,Business Analytics,Development,Team Alpha,CC203,100.0,SIMULATED
-BIZ0788,resource_807,Operations,Cloud Operations,Development,Team Delta,CC813,100.0,SIMULATED
-BIZ0789,resource_808,Research,AI Research,Production,Team Gamma,CC404,100.0,SIMULATED
-BIZ0790,resource_809,Finance,Financial Systems,Development,Team Delta,CC685,100.0,SIMULATED
-BIZ0791,resource_81,Research,AI Research,Development,Team Alpha,CC469,100.0,SIMULATED
-BIZ0792,resource_810,Engineering,Application Development,Development,Team Gamma,CC943,100.0,SIMULATED
-BIZ0793,resource_811,Research,AI Research,Development,Team Alpha,CC126,100.0,SIMULATED
-BIZ0794,resource_812,Finance,Financial Systems,Production,Team Gamma,CC183,100.0,SIMULATED
-BIZ0795,resource_813,Marketing,Digital Marketing,Testing,Team Delta,CC582,100.0,SIMULATED
-BIZ0796,resource_814,Marketing,Customer Analytics,Development,Team Epsilon,CC496,100.0,SIMULATED
-BIZ0797,resource_815,Finance,Business Analytics,Testing,Team Gamma,CC291,100.0,SIMULATED
-BIZ0798,resource_816,Marketing,Digital Marketing,Testing,Team Delta,CC576,100.0,SIMULATED
-BIZ0799,resource_817,Operations,Cloud Operations,Testing,Team Epsilon,CC163,100.0,SIMULATED
-BIZ0800,resource_818,Finance,Financial Systems,Development,Team Gamma,CC927,100.0,SIMULATED
-BIZ0801,resource_819,Research,AI Research,Production,Team Beta,CC666,100.0,SIMULATED
-BIZ0802,resource_82,Engineering,Application Development,Production,Team Delta,CC648,100.0,SIMULATED
-BIZ0803,resource_820,Marketing,Digital Marketing,Testing,Team Gamma,CC180,100.0,SIMULATED
-BIZ0804,resource_821,Marketing,Digital Marketing,Production,Team Epsilon,CC629,100.0,SIMULATED
-BIZ0805,resource_822,Research,Data Science,Development,Team Delta,CC277,100.0,SIMULATED
-BIZ0806,resource_823,Finance,Financial Systems,Development,Team Beta,CC143,100.0,SIMULATED
-BIZ0807,resource_824,Marketing,Digital Marketing,Production,Team Delta,CC306,100.0,SIMULATED
-BIZ0808,resource_825,Finance,Business Analytics,Testing,Team Alpha,CC189,100.0,SIMULATED
-BIZ0809,resource_826,Marketing,Customer Analytics,Production,Team Gamma,CC977,100.0,SIMULATED
-BIZ0810,resource_827,Operations,Infrastructure,Development,Team Epsilon,CC701,100.0,SIMULATED
-BIZ0811,resource_828,Research,AI Research,Development,Team Delta,CC253,100.0,SIMULATED
-BIZ0812,resource_829,Finance,Financial Systems,Development,Team Epsilon,CC898,100.0,SIMULATED
-BIZ0813,resource_83,Engineering,Application Development,Production,Team Gamma,CC998,100.0,SIMULATED
-BIZ0814,resource_830,Marketing,Customer Analytics,Testing,Team Delta,CC685,100.0,SIMULATED
-BIZ0815,resource_831,Research,AI Research,Development,Team Beta,CC382,100.0,SIMULATED
-BIZ0816,resource_832,Marketing,Digital Marketing,Production,Team Epsilon,CC797,100.0,SIMULATED
-BIZ0817,resource_833,Marketing,Digital Marketing,Testing,Team Gamma,CC807,100.0,SIMULATED
-BIZ0818,resource_834,Finance,Financial Systems,Production,Team Delta,CC375,100.0,SIMULATED
-BIZ0819,resource_835,Operations,Cloud Operations,Testing,Team Gamma,CC418,100.0,SIMULATED
-BIZ0820,resource_836,Operations,Infrastructure,Production,Team Alpha,CC989,100.0,SIMULATED
-BIZ0821,resource_837,Finance,Financial Systems,Testing,Team Delta,CC892,100.0,SIMULATED
-BIZ0822,resource_838,Operations,Infrastructure,Production,Team Delta,CC719,100.0,SIMULATED
-BIZ0823,resource_839,Engineering,Cloud Platform,Testing,Team Beta,CC943,100.0,SIMULATED
-BIZ0824,resource_84,Marketing,Customer Analytics,Production,Team Gamma,CC940,100.0,SIMULATED
-BIZ0825,resource_840,Engineering,Cloud Platform,Development,Team Gamma,CC826,100.0,SIMULATED
-BIZ0826,resource_841,Research,AI Research,Development,Team Epsilon,CC682,100.0,SIMULATED
-BIZ0827,resource_842,Engineering,Cloud Platform,Development,Team Beta,CC957,100.0,SIMULATED
-BIZ0828,resource_843,Engineering,Cloud Platform,Development,Team Delta,CC151,100.0,SIMULATED
-BIZ0829,resource_844,Operations,Cloud Operations,Testing,Team Gamma,CC943,100.0,SIMULATED
-BIZ0830,resource_845,Marketing,Customer Analytics,Production,Team Alpha,CC797,100.0,SIMULATED
-BIZ0831,resource_846,Engineering,Cloud Platform,Testing,Team Delta,CC708,100.0,SIMULATED
-BIZ0832,resource_847,Marketing,Digital Marketing,Testing,Team Epsilon,CC664,100.0,SIMULATED
-BIZ0833,resource_848,Operations,Infrastructure,Development,Team Gamma,CC866,100.0,SIMULATED
-BIZ0834,resource_849,Engineering,Application Development,Development,Team Delta,CC150,100.0,SIMULATED
-BIZ0835,resource_85,Finance,Financial Systems,Development,Team Beta,CC793,100.0,SIMULATED
-BIZ0836,resource_850,Finance,Business Analytics,Production,Team Delta,CC625,100.0,SIMULATED
-BIZ0837,resource_851,Engineering,Cloud Platform,Testing,Team Beta,CC762,100.0,SIMULATED
-BIZ0838,resource_852,Finance,Financial Systems,Development,Team Gamma,CC722,100.0,SIMULATED
-BIZ0839,resource_853,Operations,Infrastructure,Testing,Team Delta,CC972,100.0,SIMULATED
-BIZ0840,resource_854,Operations,Infrastructure,Testing,Team Beta,CC577,100.0,SIMULATED
-BIZ0841,resource_855,Operations,Infrastructure,Production,Team Alpha,CC107,100.0,SIMULATED
-BIZ0842,resource_856,Research,AI Research,Production,Team Epsilon,CC723,100.0,SIMULATED
-BIZ0843,resource_857,Operations,Infrastructure,Production,Team Alpha,CC593,100.0,SIMULATED
-BIZ0844,resource_858,Engineering,Application Development,Testing,Team Gamma,CC982,100.0,SIMULATED
-BIZ0845,resource_859,Operations,Infrastructure,Production,Team Gamma,CC292,100.0,SIMULATED
-BIZ0846,resource_86,Finance,Financial Systems,Development,Team Epsilon,CC513,100.0,SIMULATED
-BIZ0847,resource_860,Operations,Cloud Operations,Production,Team Alpha,CC771,100.0,SIMULATED
-BIZ0848,resource_861,Marketing,Customer Analytics,Testing,Team Delta,CC514,100.0,SIMULATED
-BIZ0849,resource_862,Marketing,Digital Marketing,Production,Team Epsilon,CC935,100.0,SIMULATED
-BIZ0850,resource_863,Finance,Business Analytics,Production,Team Beta,CC802,100.0,SIMULATED
-BIZ0851,resource_864,Research,AI Research,Production,Team Gamma,CC619,100.0,SIMULATED
-BIZ0852,resource_865,Operations,Cloud Operations,Production,Team Epsilon,CC285,100.0,SIMULATED
-BIZ0853,resource_866,Operations,Cloud Operations,Testing,Team Beta,CC858,100.0,SIMULATED
-BIZ0854,resource_867,Operations,Cloud Operations,Production,Team Gamma,CC770,100.0,SIMULATED
-BIZ0855,resource_868,Engineering,Cloud Platform,Testing,Team Beta,CC862,100.0,SIMULATED
-BIZ0856,resource_869,Operations,Infrastructure,Testing,Team Gamma,CC366,100.0,SIMULATED
-BIZ0857,resource_87,Research,AI Research,Testing,Team Alpha,CC581,100.0,SIMULATED
-BIZ0858,resource_870,Engineering,Cloud Platform,Testing,Team Beta,CC612,100.0,SIMULATED
-BIZ0859,resource_871,Engineering,Application Development,Production,Team Gamma,CC523,100.0,SIMULATED
-BIZ0860,resource_872,Engineering,Cloud Platform,Development,Team Beta,CC450,100.0,SIMULATED
-BIZ0861,resource_873,Marketing,Customer Analytics,Development,Team Gamma,CC983,100.0,SIMULATED
-BIZ0862,resource_874,Finance,Financial Systems,Testing,Team Gamma,CC746,100.0,SIMULATED
-BIZ0863,resource_875,Finance,Business Analytics,Production,Team Alpha,CC104,100.0,SIMULATED
-BIZ0864,resource_876,Marketing,Customer Analytics,Development,Team Beta,CC690,100.0,SIMULATED
-BIZ0865,resource_877,Finance,Business Analytics,Development,Team Beta,CC729,100.0,SIMULATED
-BIZ0866,resource_878,Marketing,Customer Analytics,Testing,Team Delta,CC588,100.0,SIMULATED
-BIZ0867,resource_879,Marketing,Digital Marketing,Development,Team Epsilon,CC304,100.0,SIMULATED
-BIZ0868,resource_88,Operations,Cloud Operations,Testing,Team Epsilon,CC295,100.0,SIMULATED
-BIZ0869,resource_880,Engineering,Cloud Platform,Production,Team Beta,CC331,100.0,SIMULATED
-BIZ0870,resource_881,Operations,Infrastructure,Development,Team Alpha,CC492,100.0,SIMULATED
-BIZ0871,resource_882,Research,AI Research,Development,Team Alpha,CC943,100.0,SIMULATED
-BIZ0872,resource_883,Engineering,Application Development,Testing,Team Delta,CC845,100.0,SIMULATED
-BIZ0873,resource_884,Research,AI Research,Testing,Team Beta,CC450,100.0,SIMULATED
-BIZ0874,resource_885,Marketing,Customer Analytics,Development,Team Beta,CC931,100.0,SIMULATED
-BIZ0875,resource_886,Marketing,Digital Marketing,Development,Team Beta,CC844,100.0,SIMULATED
-BIZ0876,resource_887,Finance,Financial Systems,Production,Team Alpha,CC703,100.0,SIMULATED
-BIZ0877,resource_888,Research,Data Science,Development,Team Gamma,CC828,100.0,SIMULATED
-BIZ0878,resource_889,Engineering,Application Development,Production,Team Gamma,CC889,100.0,SIMULATED
-BIZ0879,resource_89,Research,Data Science,Production,Team Alpha,CC777,100.0,SIMULATED
-BIZ0880,resource_890,Engineering,Cloud Platform,Development,Team Alpha,CC526,100.0,SIMULATED
-BIZ0881,resource_891,Marketing,Customer Analytics,Development,Team Epsilon,CC358,100.0,SIMULATED
-BIZ0882,resource_892,Marketing,Digital Marketing,Development,Team Alpha,CC408,100.0,SIMULATED
-BIZ0883,resource_893,Marketing,Digital Marketing,Production,Team Epsilon,CC376,100.0,SIMULATED
-BIZ0884,resource_894,Research,Data Science,Testing,Team Alpha,CC623,100.0,SIMULATED
-BIZ0885,resource_895,Research,Data Science,Testing,Team Alpha,CC903,100.0,SIMULATED
-BIZ0886,resource_896,Engineering,Application Development,Development,Team Epsilon,CC304,100.0,SIMULATED
-BIZ0887,resource_897,Operations,Cloud Operations,Testing,Team Delta,CC402,100.0,SIMULATED
-BIZ0888,resource_898,Finance,Financial Systems,Production,Team Delta,CC312,100.0,SIMULATED
-BIZ0889,resource_899,Marketing,Customer Analytics,Development,Team Alpha,CC113,100.0,SIMULATED
-BIZ0890,resource_9,Engineering,Cloud Platform,Production,Team Delta,CC252,100.0,SIMULATED
-BIZ0891,resource_90,Engineering,Cloud Platform,Production,Team Alpha,CC362,100.0,SIMULATED
-BIZ0892,resource_900,Finance,Business Analytics,Testing,Team Gamma,CC575,100.0,SIMULATED
-BIZ0893,resource_901,Engineering,Cloud Platform,Development,Team Alpha,CC972,100.0,SIMULATED
-BIZ0894,resource_902,Operations,Infrastructure,Production,Team Gamma,CC536,100.0,SIMULATED
-BIZ0895,resource_903,Engineering,Cloud Platform,Development,Team Alpha,CC972,100.0,SIMULATED
-BIZ0896,resource_904,Finance,Financial Systems,Testing,Team Gamma,CC548,100.0,SIMULATED
-BIZ0897,resource_905,Research,AI Research,Production,Team Alpha,CC481,100.0,SIMULATED
-BIZ0898,resource_906,Operations,Cloud Operations,Development,Team Delta,CC509,100.0,SIMULATED
-BIZ0899,resource_907,Marketing,Customer Analytics,Testing,Team Delta,CC919,100.0,SIMULATED
-BIZ0900,resource_908,Marketing,Digital Marketing,Development,Team Beta,CC812,100.0,SIMULATED
-BIZ0901,resource_909,Engineering,Cloud Platform,Development,Team Delta,CC704,100.0,SIMULATED
-BIZ0902,resource_91,Marketing,Customer Analytics,Development,Team Epsilon,CC488,100.0,SIMULATED
-BIZ0903,resource_910,Operations,Cloud Operations,Production,Team Beta,CC594,100.0,SIMULATED
-BIZ0904,resource_911,Marketing,Digital Marketing,Testing,Team Delta,CC147,100.0,SIMULATED
-BIZ0905,resource_912,Engineering,Application Development,Production,Team Gamma,CC112,100.0,SIMULATED
-BIZ0906,resource_913,Research,Data Science,Production,Team Gamma,CC631,100.0,SIMULATED
-BIZ0907,resource_914,Research,Data Science,Testing,Team Beta,CC593,100.0,SIMULATED
-BIZ0908,resource_915,Operations,Infrastructure,Development,Team Epsilon,CC727,100.0,SIMULATED
-BIZ0909,resource_916,Engineering,Cloud Platform,Production,Team Beta,CC617,100.0,SIMULATED
-BIZ0910,resource_917,Marketing,Customer Analytics,Development,Team Alpha,CC869,100.0,SIMULATED
-BIZ0911,resource_918,Marketing,Customer Analytics,Development,Team Gamma,CC384,100.0,SIMULATED
-BIZ0912,resource_919,Engineering,Cloud Platform,Production,Team Delta,CC512,100.0,SIMULATED
-BIZ0913,resource_92,Finance,Financial Systems,Testing,Team Delta,CC920,100.0,SIMULATED
-BIZ0914,resource_920,Research,AI Research,Development,Team Delta,CC557,100.0,SIMULATED
-BIZ0915,resource_921,Operations,Cloud Operations,Testing,Team Alpha,CC205,100.0,SIMULATED
-BIZ0916,resource_922,Marketing,Customer Analytics,Development,Team Epsilon,CC662,100.0,SIMULATED
-BIZ0917,resource_923,Engineering,Cloud Platform,Production,Team Epsilon,CC752,100.0,SIMULATED
-BIZ0918,resource_924,Operations,Cloud Operations,Production,Team Delta,CC449,100.0,SIMULATED
-BIZ0919,resource_925,Operations,Cloud Operations,Development,Team Delta,CC439,100.0,SIMULATED
-BIZ0920,resource_926,Research,AI Research,Production,Team Gamma,CC833,100.0,SIMULATED
-BIZ0921,resource_927,Marketing,Digital Marketing,Development,Team Beta,CC102,100.0,SIMULATED
-BIZ0922,resource_928,Operations,Infrastructure,Production,Team Gamma,CC660,100.0,SIMULATED
-BIZ0923,resource_929,Research,AI Research,Production,Team Alpha,CC146,100.0,SIMULATED
-BIZ0924,resource_93,Finance,Business Analytics,Development,Team Delta,CC209,100.0,SIMULATED
-BIZ0925,resource_930,Operations,Cloud Operations,Development,Team Alpha,CC972,100.0,SIMULATED
-BIZ0926,resource_931,Marketing,Digital Marketing,Testing,Team Beta,CC833,100.0,SIMULATED
-BIZ0927,resource_932,Operations,Cloud Operations,Testing,Team Alpha,CC748,100.0,SIMULATED
-BIZ0928,resource_933,Research,Data Science,Testing,Team Delta,CC774,100.0,SIMULATED
-BIZ0929,resource_934,Research,Data Science,Testing,Team Alpha,CC643,100.0,SIMULATED
-BIZ0930,resource_935,Engineering,Application Development,Production,Team Delta,CC620,100.0,SIMULATED
-BIZ0931,resource_936,Finance,Financial Systems,Production,Team Beta,CC206,100.0,SIMULATED
-BIZ0932,resource_937,Marketing,Customer Analytics,Production,Team Delta,CC528,100.0,SIMULATED
-BIZ0933,resource_938,Research,Data Science,Testing,Team Delta,CC451,100.0,SIMULATED
-BIZ0934,resource_939,Operations,Infrastructure,Development,Team Beta,CC522,100.0,SIMULATED
-BIZ0935,resource_94,Research,AI Research,Production,Team Epsilon,CC981,100.0,SIMULATED
-BIZ0936,resource_940,Operations,Cloud Operations,Development,Team Beta,CC739,100.0,SIMULATED
-BIZ0937,resource_941,Operations,Infrastructure,Production,Team Beta,CC827,100.0,SIMULATED
-BIZ0938,resource_942,Finance,Business Analytics,Production,Team Alpha,CC879,100.0,SIMULATED
-BIZ0939,resource_943,Operations,Infrastructure,Production,Team Epsilon,CC783,100.0,SIMULATED
-BIZ0940,resource_944,Marketing,Customer Analytics,Testing,Team Alpha,CC635,100.0,SIMULATED
-BIZ0941,resource_945,Engineering,Cloud Platform,Testing,Team Beta,CC154,100.0,SIMULATED
-BIZ0942,resource_946,Engineering,Cloud Platform,Testing,Team Beta,CC393,100.0,SIMULATED
-BIZ0943,resource_947,Operations,Cloud Operations,Development,Team Gamma,CC308,100.0,SIMULATED
-BIZ0944,resource_948,Research,Data Science,Testing,Team Delta,CC204,100.0,SIMULATED
-BIZ0945,resource_949,Research,Data Science,Production,Team Epsilon,CC498,100.0,SIMULATED
-BIZ0946,resource_95,Finance,Business Analytics,Production,Team Alpha,CC490,100.0,SIMULATED
-BIZ0947,resource_950,Marketing,Customer Analytics,Production,Team Gamma,CC665,100.0,SIMULATED
-BIZ0948,resource_951,Engineering,Cloud Platform,Production,Team Gamma,CC307,100.0,SIMULATED
-BIZ0949,resource_952,Research,AI Research,Development,Team Gamma,CC873,100.0,SIMULATED
-BIZ0950,resource_953,Research,Data Science,Production,Team Beta,CC401,100.0,SIMULATED
-BIZ0951,resource_954,Marketing,Digital Marketing,Production,Team Alpha,CC291,100.0,SIMULATED
-BIZ0952,resource_955,Finance,Financial Systems,Testing,Team Alpha,CC538,100.0,SIMULATED
-BIZ0953,resource_956,Operations,Infrastructure,Development,Team Beta,CC698,100.0,SIMULATED
-BIZ0954,resource_957,Operations,Cloud Operations,Testing,Team Delta,CC826,100.0,SIMULATED
-BIZ0955,resource_958,Finance,Financial Systems,Development,Team Gamma,CC711,100.0,SIMULATED
-BIZ0956,resource_959,Engineering,Application Development,Testing,Team Epsilon,CC663,100.0,SIMULATED
-BIZ0957,resource_96,Operations,Cloud Operations,Production,Team Gamma,CC638,100.0,SIMULATED
-BIZ0958,resource_960,Finance,Financial Systems,Production,Team Alpha,CC905,100.0,SIMULATED
-BIZ0959,resource_961,Research,Data Science,Testing,Team Epsilon,CC649,100.0,SIMULATED
-BIZ0960,resource_962,Marketing,Digital Marketing,Testing,Team Beta,CC318,100.0,SIMULATED
-BIZ0961,resource_963,Operations,Infrastructure,Testing,Team Gamma,CC323,100.0,SIMULATED
-BIZ0962,resource_964,Research,AI Research,Production,Team Alpha,CC217,100.0,SIMULATED
-BIZ0963,resource_965,Operations,Infrastructure,Development,Team Epsilon,CC736,100.0,SIMULATED
-BIZ0964,resource_966,Finance,Financial Systems,Production,Team Gamma,CC490,100.0,SIMULATED
-BIZ0965,resource_967,Engineering,Application Development,Testing,Team Epsilon,CC841,100.0,SIMULATED
-BIZ0966,resource_968,Operations,Cloud Operations,Production,Team Gamma,CC626,100.0,SIMULATED
-BIZ0967,resource_969,Research,AI Research,Testing,Team Alpha,CC403,100.0,SIMULATED
-BIZ0968,resource_97,Finance,Business Analytics,Production,Team Alpha,CC198,100.0,SIMULATED
-BIZ0969,resource_970,Finance,Financial Systems,Production,Team Alpha,CC315,100.0,SIMULATED
-BIZ0970,resource_971,Finance,Business Analytics,Development,Team Beta,CC650,100.0,SIMULATED
-BIZ0971,resource_972,Marketing,Digital Marketing,Production,Team Beta,CC124,100.0,SIMULATED
-BIZ0972,resource_973,Marketing,Customer Analytics,Development,Team Alpha,CC175,100.0,SIMULATED
-BIZ0973,resource_974,Engineering,Cloud Platform,Testing,Team Epsilon,CC172,100.0,SIMULATED
-BIZ0974,resource_975,Research,Data Science,Testing,Team Delta,CC497,100.0,SIMULATED
-BIZ0975,resource_976,Marketing,Customer Analytics,Testing,Team Gamma,CC117,100.0,SIMULATED
-BIZ0976,resource_977,Marketing,Digital Marketing,Production,Team Alpha,CC756,100.0,SIMULATED
-BIZ0977,resource_978,Research,Data Science,Production,Team Epsilon,CC146,100.0,SIMULATED
-BIZ0978,resource_979,Engineering,Application Development,Production,Team Alpha,CC396,100.0,SIMULATED
-BIZ0979,resource_98,Operations,Cloud Operations,Testing,Team Delta,CC490,100.0,SIMULATED
-BIZ0980,resource_980,Marketing,Digital Marketing,Testing,Team Beta,CC646,100.0,SIMULATED
-BIZ0981,resource_981,Finance,Financial Systems,Production,Team Delta,CC915,100.0,SIMULATED
-BIZ0982,resource_982,Research,AI Research,Production,Team Beta,CC405,100.0,SIMULATED
-BIZ0983,resource_983,Operations,Cloud Operations,Production,Team Epsilon,CC244,100.0,SIMULATED
-BIZ0984,resource_984,Engineering,Cloud Platform,Development,Team Epsilon,CC710,100.0,SIMULATED
-BIZ0985,resource_985,Marketing,Digital Marketing,Testing,Team Beta,CC866,100.0,SIMULATED
-BIZ0986,resource_986,Operations,Cloud Operations,Testing,Team Epsilon,CC245,100.0,SIMULATED
-BIZ0987,resource_987,Finance,Financial Systems,Development,Team Epsilon,CC954,100.0,SIMULATED
-BIZ0988,resource_988,Operations,Cloud Operations,Development,Team Beta,CC787,100.0,SIMULATED
-BIZ0989,resource_989,Research,Data Science,Production,Team Delta,CC760,100.0,SIMULATED
-BIZ0990,resource_99,Research,Data Science,Testing,Team Alpha,CC356,100.0,SIMULATED
-BIZ0991,resource_990,Engineering,Cloud Platform,Production,Team Epsilon,CC598,100.0,SIMULATED
-BIZ0992,resource_991,Operations,Infrastructure,Development,Team Beta,CC202,100.0,SIMULATED
-BIZ0993,resource_992,Operations,Cloud Operations,Development,Team Gamma,CC597,100.0,SIMULATED
-BIZ0994,resource_993,Marketing,Customer Analytics,Production,Team Gamma,CC810,100.0,SIMULATED
-BIZ0995,resource_994,Research,Data Science,Production,Team Epsilon,CC473,100.0,SIMULATED
-BIZ0996,resource_995,Operations,Infrastructure,Development,Team Alpha,CC420,100.0,SIMULATED
-BIZ0997,resource_996,Finance,Financial Systems,Production,Team Delta,CC383,100.0,SIMULATED
-BIZ0998,resource_997,Operations,Cloud Operations,Production,Team Gamma,CC998,100.0,SIMULATED
-BIZ0999,resource_998,Marketing,Customer Analytics,Testing,Team Gamma,CC893,100.0,SIMULATED
-BIZ1000,resource_999,Operations,Infrastructure,Production,Team Alpha,CC279,100.0,SIMULATED
+BIZ0001,resource_1,Engineering,Cloud Platform,Production,Team Gamma,CC101,100.0,SIMULATED
+BIZ0002,resource_10,Finance,Financial Systems,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0003,resource_100,Research,Data Science,Production,Team Delta,CC105,100.0,SIMULATED
+BIZ0004,resource_1000,Engineering,Cloud Platform,Development,Team Beta,CC101,100.0,SIMULATED
+BIZ0005,resource_101,Finance,Financial Systems,Production,Team Beta,CC102,100.0,SIMULATED
+BIZ0006,resource_102,Research,AI Research,Development,Team Delta,CC105,100.0,SIMULATED
+BIZ0007,resource_103,Research,AI Research,Development,Team Beta,CC105,100.0,SIMULATED
+BIZ0008,resource_104,Marketing,Customer Analytics,Testing,Team Beta,CC104,100.0,SIMULATED
+BIZ0009,resource_105,Finance,Business Analytics,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0010,resource_106,Marketing,Digital Marketing,Testing,Team Gamma,CC104,100.0,SIMULATED
+BIZ0011,resource_107,Research,AI Research,Development,Team Delta,CC105,100.0,SIMULATED
+BIZ0012,resource_108,Research,Data Science,Testing,Team Alpha,CC105,100.0,SIMULATED
+BIZ0013,resource_109,Research,AI Research,Production,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0014,resource_11,Operations,Cloud Operations,Production,Team Alpha,CC103,100.0,SIMULATED
+BIZ0015,resource_110,Engineering,Cloud Platform,Testing,Team Alpha,CC101,100.0,SIMULATED
+BIZ0016,resource_111,Finance,Financial Systems,Testing,Team Gamma,CC102,100.0,SIMULATED
+BIZ0017,resource_112,Marketing,Customer Analytics,Development,Team Gamma,CC104,100.0,SIMULATED
+BIZ0018,resource_113,Operations,Cloud Operations,Production,Team Gamma,CC103,100.0,SIMULATED
+BIZ0019,resource_114,Engineering,Cloud Platform,Production,Team Beta,CC101,100.0,SIMULATED
+BIZ0020,resource_115,Finance,Business Analytics,Testing,Team Gamma,CC102,100.0,SIMULATED
+BIZ0021,resource_116,Research,Data Science,Production,Team Gamma,CC105,100.0,SIMULATED
+BIZ0022,resource_117,Engineering,Cloud Platform,Development,Team Gamma,CC101,100.0,SIMULATED
+BIZ0023,resource_118,Marketing,Customer Analytics,Development,Team Beta,CC104,100.0,SIMULATED
+BIZ0024,resource_119,Research,AI Research,Development,Team Delta,CC105,100.0,SIMULATED
+BIZ0025,resource_12,Marketing,Customer Analytics,Development,Team Gamma,CC104,100.0,SIMULATED
+BIZ0026,resource_120,Finance,Financial Systems,Production,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0027,resource_121,Research,AI Research,Production,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0028,resource_122,Marketing,Customer Analytics,Testing,Team Beta,CC104,100.0,SIMULATED
+BIZ0029,resource_123,Finance,Business Analytics,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0030,resource_124,Engineering,Cloud Platform,Production,Team Beta,CC101,100.0,SIMULATED
+BIZ0031,resource_125,Marketing,Digital Marketing,Testing,Team Delta,CC104,100.0,SIMULATED
+BIZ0032,resource_126,Research,AI Research,Production,Team Gamma,CC105,100.0,SIMULATED
+BIZ0033,resource_127,Research,Data Science,Production,Team Alpha,CC105,100.0,SIMULATED
+BIZ0034,resource_128,Research,AI Research,Production,Team Gamma,CC105,100.0,SIMULATED
+BIZ0035,resource_129,Engineering,Application Development,Testing,Team Beta,CC101,100.0,SIMULATED
+BIZ0036,resource_13,Marketing,Digital Marketing,Production,Team Gamma,CC104,100.0,SIMULATED
+BIZ0037,resource_130,Research,Data Science,Production,Team Alpha,CC105,100.0,SIMULATED
+BIZ0038,resource_131,Operations,Cloud Operations,Development,Team Gamma,CC103,100.0,SIMULATED
+BIZ0039,resource_132,Finance,Financial Systems,Production,Team Gamma,CC102,100.0,SIMULATED
+BIZ0040,resource_133,Marketing,Digital Marketing,Development,Team Gamma,CC104,100.0,SIMULATED
+BIZ0041,resource_134,Operations,Cloud Operations,Development,Team Beta,CC103,100.0,SIMULATED
+BIZ0042,resource_135,Research,Data Science,Development,Team Delta,CC105,100.0,SIMULATED
+BIZ0043,resource_136,Engineering,Cloud Platform,Development,Team Delta,CC101,100.0,SIMULATED
+BIZ0044,resource_137,Research,Data Science,Testing,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0045,resource_138,Research,AI Research,Development,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0046,resource_139,Finance,Business Analytics,Testing,Team Gamma,CC102,100.0,SIMULATED
+BIZ0047,resource_14,Marketing,Customer Analytics,Development,Team Beta,CC104,100.0,SIMULATED
+BIZ0048,resource_140,Finance,Financial Systems,Testing,Team Alpha,CC102,100.0,SIMULATED
+BIZ0049,resource_141,Research,Data Science,Production,Team Beta,CC105,100.0,SIMULATED
+BIZ0050,resource_142,Engineering,Cloud Platform,Production,Team Alpha,CC101,100.0,SIMULATED
+BIZ0051,resource_143,Finance,Financial Systems,Development,Team Gamma,CC102,100.0,SIMULATED
+BIZ0052,resource_144,Engineering,Cloud Platform,Testing,Team Delta,CC101,100.0,SIMULATED
+BIZ0053,resource_145,Finance,Financial Systems,Production,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0054,resource_146,Research,AI Research,Development,Team Delta,CC105,100.0,SIMULATED
+BIZ0055,resource_147,Marketing,Digital Marketing,Development,Team Alpha,CC104,100.0,SIMULATED
+BIZ0056,resource_148,Marketing,Customer Analytics,Testing,Team Delta,CC104,100.0,SIMULATED
+BIZ0057,resource_149,Marketing,Digital Marketing,Production,Team Alpha,CC104,100.0,SIMULATED
+BIZ0058,resource_15,Engineering,Application Development,Production,Team Gamma,CC101,100.0,SIMULATED
+BIZ0059,resource_150,Engineering,Cloud Platform,Development,Team Beta,CC101,100.0,SIMULATED
+BIZ0060,resource_151,Research,AI Research,Development,Team Delta,CC105,100.0,SIMULATED
+BIZ0061,resource_152,Finance,Business Analytics,Testing,Team Beta,CC102,100.0,SIMULATED
+BIZ0062,resource_153,Engineering,Application Development,Production,Team Alpha,CC101,100.0,SIMULATED
+BIZ0063,resource_154,Engineering,Cloud Platform,Development,Team Beta,CC101,100.0,SIMULATED
+BIZ0064,resource_155,Finance,Business Analytics,Testing,Team Delta,CC102,100.0,SIMULATED
+BIZ0065,resource_156,Finance,Business Analytics,Development,Team Beta,CC102,100.0,SIMULATED
+BIZ0066,resource_157,Marketing,Digital Marketing,Testing,Team Gamma,CC104,100.0,SIMULATED
+BIZ0067,resource_158,Marketing,Customer Analytics,Testing,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0068,resource_159,Marketing,Digital Marketing,Development,Team Gamma,CC104,100.0,SIMULATED
+BIZ0069,resource_16,Finance,Financial Systems,Production,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0070,resource_160,Engineering,Application Development,Development,Team Alpha,CC101,100.0,SIMULATED
+BIZ0071,resource_161,Research,AI Research,Production,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0072,resource_162,Finance,Financial Systems,Production,Team Alpha,CC102,100.0,SIMULATED
+BIZ0073,resource_163,Finance,Financial Systems,Production,Team Alpha,CC102,100.0,SIMULATED
+BIZ0074,resource_164,Finance,Business Analytics,Development,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0075,resource_165,Finance,Financial Systems,Production,Team Alpha,CC102,100.0,SIMULATED
+BIZ0076,resource_166,Marketing,Customer Analytics,Testing,Team Beta,CC104,100.0,SIMULATED
+BIZ0077,resource_167,Operations,Cloud Operations,Testing,Team Delta,CC103,100.0,SIMULATED
+BIZ0078,resource_168,Finance,Business Analytics,Testing,Team Gamma,CC102,100.0,SIMULATED
+BIZ0079,resource_169,Engineering,Cloud Platform,Testing,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0080,resource_17,Research,Data Science,Development,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0081,resource_170,Finance,Business Analytics,Development,Team Gamma,CC102,100.0,SIMULATED
+BIZ0082,resource_171,Engineering,Cloud Platform,Testing,Team Gamma,CC101,100.0,SIMULATED
+BIZ0083,resource_172,Finance,Business Analytics,Production,Team Gamma,CC102,100.0,SIMULATED
+BIZ0084,resource_173,Research,Data Science,Production,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0085,resource_174,Operations,Cloud Operations,Development,Team Gamma,CC103,100.0,SIMULATED
+BIZ0086,resource_175,Engineering,Cloud Platform,Production,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0087,resource_176,Finance,Business Analytics,Testing,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0088,resource_177,Finance,Business Analytics,Development,Team Gamma,CC102,100.0,SIMULATED
+BIZ0089,resource_178,Research,AI Research,Testing,Team Alpha,CC105,100.0,SIMULATED
+BIZ0090,resource_179,Engineering,Application Development,Testing,Team Alpha,CC101,100.0,SIMULATED
+BIZ0091,resource_18,Engineering,Application Development,Development,Team Gamma,CC101,100.0,SIMULATED
+BIZ0092,resource_180,Finance,Business Analytics,Production,Team Delta,CC102,100.0,SIMULATED
+BIZ0093,resource_181,Research,Data Science,Development,Team Alpha,CC105,100.0,SIMULATED
+BIZ0094,resource_182,Finance,Financial Systems,Testing,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0095,resource_183,Research,Data Science,Testing,Team Beta,CC105,100.0,SIMULATED
+BIZ0096,resource_184,Engineering,Application Development,Testing,Team Alpha,CC101,100.0,SIMULATED
+BIZ0097,resource_185,Operations,Cloud Operations,Production,Team Beta,CC103,100.0,SIMULATED
+BIZ0098,resource_186,Engineering,Application Development,Production,Team Delta,CC101,100.0,SIMULATED
+BIZ0099,resource_187,Research,Data Science,Development,Team Beta,CC105,100.0,SIMULATED
+BIZ0100,resource_188,Finance,Business Analytics,Development,Team Beta,CC102,100.0,SIMULATED
+BIZ0101,resource_189,Operations,Infrastructure,Production,Team Beta,CC103,100.0,SIMULATED
+BIZ0102,resource_19,Operations,Cloud Operations,Production,Team Alpha,CC103,100.0,SIMULATED
+BIZ0103,resource_190,Marketing,Digital Marketing,Testing,Team Beta,CC104,100.0,SIMULATED
+BIZ0104,resource_191,Finance,Business Analytics,Testing,Team Gamma,CC102,100.0,SIMULATED
+BIZ0105,resource_192,Finance,Financial Systems,Development,Team Beta,CC102,100.0,SIMULATED
+BIZ0106,resource_193,Marketing,Customer Analytics,Testing,Team Alpha,CC104,100.0,SIMULATED
+BIZ0107,resource_194,Operations,Infrastructure,Production,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0108,resource_195,Marketing,Customer Analytics,Development,Team Alpha,CC104,100.0,SIMULATED
+BIZ0109,resource_196,Operations,Cloud Operations,Production,Team Gamma,CC103,100.0,SIMULATED
+BIZ0110,resource_197,Engineering,Cloud Platform,Production,Team Delta,CC101,100.0,SIMULATED
+BIZ0111,resource_198,Operations,Infrastructure,Testing,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0112,resource_199,Research,Data Science,Testing,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0113,resource_2,Finance,Business Analytics,Development,Team Delta,CC102,100.0,SIMULATED
+BIZ0114,resource_20,Engineering,Cloud Platform,Testing,Team Delta,CC101,100.0,SIMULATED
+BIZ0115,resource_200,Engineering,Application Development,Production,Team Gamma,CC101,100.0,SIMULATED
+BIZ0116,resource_201,Engineering,Application Development,Production,Team Gamma,CC101,100.0,SIMULATED
+BIZ0117,resource_202,Marketing,Customer Analytics,Testing,Team Gamma,CC104,100.0,SIMULATED
+BIZ0118,resource_203,Research,Data Science,Development,Team Delta,CC105,100.0,SIMULATED
+BIZ0119,resource_204,Marketing,Digital Marketing,Production,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0120,resource_205,Operations,Infrastructure,Production,Team Alpha,CC103,100.0,SIMULATED
+BIZ0121,resource_206,Operations,Infrastructure,Development,Team Delta,CC103,100.0,SIMULATED
+BIZ0122,resource_207,Research,AI Research,Testing,Team Delta,CC105,100.0,SIMULATED
+BIZ0123,resource_208,Marketing,Digital Marketing,Production,Team Delta,CC104,100.0,SIMULATED
+BIZ0124,resource_209,Finance,Financial Systems,Testing,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0125,resource_21,Research,AI Research,Development,Team Beta,CC105,100.0,SIMULATED
+BIZ0126,resource_210,Operations,Cloud Operations,Development,Team Beta,CC103,100.0,SIMULATED
+BIZ0127,resource_211,Engineering,Cloud Platform,Development,Team Delta,CC101,100.0,SIMULATED
+BIZ0128,resource_212,Research,Data Science,Testing,Team Delta,CC105,100.0,SIMULATED
+BIZ0129,resource_213,Research,Data Science,Production,Team Delta,CC105,100.0,SIMULATED
+BIZ0130,resource_214,Marketing,Customer Analytics,Development,Team Beta,CC104,100.0,SIMULATED
+BIZ0131,resource_215,Engineering,Cloud Platform,Testing,Team Beta,CC101,100.0,SIMULATED
+BIZ0132,resource_216,Finance,Business Analytics,Development,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0133,resource_217,Finance,Financial Systems,Testing,Team Beta,CC102,100.0,SIMULATED
+BIZ0134,resource_218,Marketing,Customer Analytics,Testing,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0135,resource_219,Research,AI Research,Production,Team Delta,CC105,100.0,SIMULATED
+BIZ0136,resource_22,Finance,Business Analytics,Testing,Team Gamma,CC102,100.0,SIMULATED
+BIZ0137,resource_220,Finance,Business Analytics,Production,Team Delta,CC102,100.0,SIMULATED
+BIZ0138,resource_221,Finance,Business Analytics,Testing,Team Alpha,CC102,100.0,SIMULATED
+BIZ0139,resource_222,Operations,Cloud Operations,Testing,Team Gamma,CC103,100.0,SIMULATED
+BIZ0140,resource_223,Operations,Cloud Operations,Development,Team Beta,CC103,100.0,SIMULATED
+BIZ0141,resource_224,Finance,Business Analytics,Production,Team Beta,CC102,100.0,SIMULATED
+BIZ0142,resource_225,Finance,Financial Systems,Testing,Team Delta,CC102,100.0,SIMULATED
+BIZ0143,resource_226,Operations,Infrastructure,Testing,Team Alpha,CC103,100.0,SIMULATED
+BIZ0144,resource_227,Finance,Business Analytics,Testing,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0145,resource_228,Engineering,Application Development,Testing,Team Alpha,CC101,100.0,SIMULATED
+BIZ0146,resource_229,Operations,Infrastructure,Testing,Team Delta,CC103,100.0,SIMULATED
+BIZ0147,resource_23,Research,Data Science,Testing,Team Beta,CC105,100.0,SIMULATED
+BIZ0148,resource_230,Operations,Infrastructure,Testing,Team Alpha,CC103,100.0,SIMULATED
+BIZ0149,resource_231,Marketing,Customer Analytics,Production,Team Delta,CC104,100.0,SIMULATED
+BIZ0150,resource_232,Finance,Business Analytics,Development,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0151,resource_233,Research,Data Science,Testing,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0152,resource_234,Research,Data Science,Development,Team Delta,CC105,100.0,SIMULATED
+BIZ0153,resource_235,Finance,Business Analytics,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0154,resource_236,Operations,Infrastructure,Testing,Team Beta,CC103,100.0,SIMULATED
+BIZ0155,resource_237,Marketing,Customer Analytics,Testing,Team Delta,CC104,100.0,SIMULATED
+BIZ0156,resource_238,Operations,Infrastructure,Testing,Team Alpha,CC103,100.0,SIMULATED
+BIZ0157,resource_239,Marketing,Digital Marketing,Production,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0158,resource_24,Engineering,Application Development,Development,Team Alpha,CC101,100.0,SIMULATED
+BIZ0159,resource_240,Engineering,Cloud Platform,Development,Team Beta,CC101,100.0,SIMULATED
+BIZ0160,resource_241,Engineering,Cloud Platform,Development,Team Beta,CC101,100.0,SIMULATED
+BIZ0161,resource_242,Marketing,Digital Marketing,Production,Team Beta,CC104,100.0,SIMULATED
+BIZ0162,resource_243,Marketing,Customer Analytics,Testing,Team Beta,CC104,100.0,SIMULATED
+BIZ0163,resource_244,Research,Data Science,Development,Team Gamma,CC105,100.0,SIMULATED
+BIZ0164,resource_245,Engineering,Cloud Platform,Testing,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0165,resource_246,Marketing,Customer Analytics,Production,Team Beta,CC104,100.0,SIMULATED
+BIZ0166,resource_247,Engineering,Cloud Platform,Development,Team Gamma,CC101,100.0,SIMULATED
+BIZ0167,resource_248,Research,Data Science,Production,Team Alpha,CC105,100.0,SIMULATED
+BIZ0168,resource_249,Operations,Infrastructure,Production,Team Gamma,CC103,100.0,SIMULATED
+BIZ0169,resource_25,Engineering,Application Development,Development,Team Delta,CC101,100.0,SIMULATED
+BIZ0170,resource_250,Marketing,Digital Marketing,Testing,Team Gamma,CC104,100.0,SIMULATED
+BIZ0171,resource_251,Marketing,Digital Marketing,Testing,Team Beta,CC104,100.0,SIMULATED
+BIZ0172,resource_252,Research,AI Research,Production,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0173,resource_253,Marketing,Customer Analytics,Testing,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0174,resource_254,Operations,Infrastructure,Development,Team Alpha,CC103,100.0,SIMULATED
+BIZ0175,resource_255,Operations,Infrastructure,Development,Team Delta,CC103,100.0,SIMULATED
+BIZ0176,resource_256,Research,AI Research,Testing,Team Alpha,CC105,100.0,SIMULATED
+BIZ0177,resource_257,Marketing,Customer Analytics,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0178,resource_258,Finance,Business Analytics,Testing,Team Gamma,CC102,100.0,SIMULATED
+BIZ0179,resource_259,Operations,Infrastructure,Production,Team Alpha,CC103,100.0,SIMULATED
+BIZ0180,resource_26,Research,Data Science,Development,Team Beta,CC105,100.0,SIMULATED
+BIZ0181,resource_260,Marketing,Customer Analytics,Production,Team Beta,CC104,100.0,SIMULATED
+BIZ0182,resource_261,Marketing,Customer Analytics,Testing,Team Alpha,CC104,100.0,SIMULATED
+BIZ0183,resource_262,Engineering,Application Development,Development,Team Delta,CC101,100.0,SIMULATED
+BIZ0184,resource_263,Finance,Business Analytics,Production,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0185,resource_264,Operations,Infrastructure,Production,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0186,resource_265,Operations,Infrastructure,Production,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0187,resource_266,Operations,Infrastructure,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0188,resource_267,Operations,Infrastructure,Testing,Team Beta,CC103,100.0,SIMULATED
+BIZ0189,resource_268,Engineering,Cloud Platform,Testing,Team Alpha,CC101,100.0,SIMULATED
+BIZ0190,resource_269,Research,Data Science,Development,Team Beta,CC105,100.0,SIMULATED
+BIZ0191,resource_27,Marketing,Customer Analytics,Production,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0192,resource_270,Research,AI Research,Development,Team Beta,CC105,100.0,SIMULATED
+BIZ0193,resource_271,Operations,Cloud Operations,Testing,Team Beta,CC103,100.0,SIMULATED
+BIZ0194,resource_272,Operations,Cloud Operations,Production,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0195,resource_273,Finance,Business Analytics,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0196,resource_274,Research,AI Research,Production,Team Beta,CC105,100.0,SIMULATED
+BIZ0197,resource_275,Marketing,Digital Marketing,Development,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0198,resource_276,Operations,Infrastructure,Testing,Team Delta,CC103,100.0,SIMULATED
+BIZ0199,resource_277,Operations,Cloud Operations,Development,Team Gamma,CC103,100.0,SIMULATED
+BIZ0200,resource_278,Marketing,Digital Marketing,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0201,resource_279,Marketing,Digital Marketing,Production,Team Alpha,CC104,100.0,SIMULATED
+BIZ0202,resource_28,Finance,Financial Systems,Production,Team Gamma,CC102,100.0,SIMULATED
+BIZ0203,resource_280,Engineering,Cloud Platform,Development,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0204,resource_281,Marketing,Digital Marketing,Production,Team Delta,CC104,100.0,SIMULATED
+BIZ0205,resource_282,Marketing,Customer Analytics,Testing,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0206,resource_283,Marketing,Customer Analytics,Production,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0207,resource_284,Engineering,Cloud Platform,Development,Team Beta,CC101,100.0,SIMULATED
+BIZ0208,resource_285,Operations,Cloud Operations,Development,Team Beta,CC103,100.0,SIMULATED
+BIZ0209,resource_286,Finance,Financial Systems,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0210,resource_287,Marketing,Customer Analytics,Production,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0211,resource_288,Marketing,Customer Analytics,Development,Team Beta,CC104,100.0,SIMULATED
+BIZ0212,resource_289,Operations,Infrastructure,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0213,resource_29,Engineering,Cloud Platform,Testing,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0214,resource_290,Finance,Business Analytics,Development,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0215,resource_291,Finance,Financial Systems,Testing,Team Beta,CC102,100.0,SIMULATED
+BIZ0216,resource_292,Engineering,Cloud Platform,Development,Team Gamma,CC101,100.0,SIMULATED
+BIZ0217,resource_293,Research,AI Research,Testing,Team Alpha,CC105,100.0,SIMULATED
+BIZ0218,resource_294,Marketing,Customer Analytics,Production,Team Delta,CC104,100.0,SIMULATED
+BIZ0219,resource_295,Operations,Infrastructure,Testing,Team Alpha,CC103,100.0,SIMULATED
+BIZ0220,resource_296,Research,Data Science,Testing,Team Gamma,CC105,100.0,SIMULATED
+BIZ0221,resource_297,Research,AI Research,Development,Team Alpha,CC105,100.0,SIMULATED
+BIZ0222,resource_298,Finance,Financial Systems,Production,Team Gamma,CC102,100.0,SIMULATED
+BIZ0223,resource_299,Research,Data Science,Development,Team Delta,CC105,100.0,SIMULATED
+BIZ0224,resource_3,Research,AI Research,Testing,Team Beta,CC105,100.0,SIMULATED
+BIZ0225,resource_30,Research,AI Research,Production,Team Delta,CC105,100.0,SIMULATED
+BIZ0226,resource_300,Engineering,Application Development,Testing,Team Delta,CC101,100.0,SIMULATED
+BIZ0227,resource_301,Operations,Infrastructure,Production,Team Alpha,CC103,100.0,SIMULATED
+BIZ0228,resource_302,Finance,Business Analytics,Testing,Team Delta,CC102,100.0,SIMULATED
+BIZ0229,resource_303,Operations,Infrastructure,Production,Team Alpha,CC103,100.0,SIMULATED
+BIZ0230,resource_304,Marketing,Digital Marketing,Testing,Team Gamma,CC104,100.0,SIMULATED
+BIZ0231,resource_305,Operations,Cloud Operations,Testing,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0232,resource_306,Engineering,Application Development,Testing,Team Alpha,CC101,100.0,SIMULATED
+BIZ0233,resource_307,Finance,Business Analytics,Production,Team Delta,CC102,100.0,SIMULATED
+BIZ0234,resource_308,Marketing,Digital Marketing,Development,Team Gamma,CC104,100.0,SIMULATED
+BIZ0235,resource_309,Research,Data Science,Testing,Team Delta,CC105,100.0,SIMULATED
+BIZ0236,resource_31,Marketing,Digital Marketing,Development,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0237,resource_310,Finance,Financial Systems,Testing,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0238,resource_311,Engineering,Application Development,Development,Team Beta,CC101,100.0,SIMULATED
+BIZ0239,resource_312,Engineering,Application Development,Development,Team Beta,CC101,100.0,SIMULATED
+BIZ0240,resource_313,Marketing,Customer Analytics,Production,Team Gamma,CC104,100.0,SIMULATED
+BIZ0241,resource_314,Marketing,Customer Analytics,Testing,Team Beta,CC104,100.0,SIMULATED
+BIZ0242,resource_315,Marketing,Digital Marketing,Testing,Team Beta,CC104,100.0,SIMULATED
+BIZ0243,resource_316,Research,Data Science,Development,Team Gamma,CC105,100.0,SIMULATED
+BIZ0244,resource_317,Marketing,Customer Analytics,Production,Team Gamma,CC104,100.0,SIMULATED
+BIZ0245,resource_318,Engineering,Application Development,Production,Team Gamma,CC101,100.0,SIMULATED
+BIZ0246,resource_319,Research,AI Research,Development,Team Delta,CC105,100.0,SIMULATED
+BIZ0247,resource_32,Research,AI Research,Testing,Team Gamma,CC105,100.0,SIMULATED
+BIZ0248,resource_320,Research,AI Research,Testing,Team Gamma,CC105,100.0,SIMULATED
+BIZ0249,resource_321,Finance,Financial Systems,Production,Team Delta,CC102,100.0,SIMULATED
+BIZ0250,resource_322,Finance,Business Analytics,Development,Team Gamma,CC102,100.0,SIMULATED
+BIZ0251,resource_323,Marketing,Customer Analytics,Testing,Team Beta,CC104,100.0,SIMULATED
+BIZ0252,resource_324,Marketing,Digital Marketing,Development,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0253,resource_325,Research,AI Research,Development,Team Delta,CC105,100.0,SIMULATED
+BIZ0254,resource_326,Engineering,Application Development,Development,Team Beta,CC101,100.0,SIMULATED
+BIZ0255,resource_327,Marketing,Digital Marketing,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0256,resource_328,Operations,Infrastructure,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0257,resource_329,Engineering,Application Development,Production,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0258,resource_33,Marketing,Customer Analytics,Production,Team Delta,CC104,100.0,SIMULATED
+BIZ0259,resource_330,Research,Data Science,Production,Team Alpha,CC105,100.0,SIMULATED
+BIZ0260,resource_331,Finance,Business Analytics,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0261,resource_332,Marketing,Digital Marketing,Production,Team Alpha,CC104,100.0,SIMULATED
+BIZ0262,resource_333,Marketing,Digital Marketing,Production,Team Gamma,CC104,100.0,SIMULATED
+BIZ0263,resource_334,Engineering,Cloud Platform,Testing,Team Alpha,CC101,100.0,SIMULATED
+BIZ0264,resource_335,Operations,Infrastructure,Testing,Team Delta,CC103,100.0,SIMULATED
+BIZ0265,resource_336,Finance,Financial Systems,Production,Team Delta,CC102,100.0,SIMULATED
+BIZ0266,resource_337,Research,Data Science,Development,Team Beta,CC105,100.0,SIMULATED
+BIZ0267,resource_338,Engineering,Application Development,Production,Team Beta,CC101,100.0,SIMULATED
+BIZ0268,resource_339,Marketing,Digital Marketing,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0269,resource_34,Operations,Infrastructure,Testing,Team Alpha,CC103,100.0,SIMULATED
+BIZ0270,resource_340,Marketing,Customer Analytics,Production,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0271,resource_341,Finance,Financial Systems,Testing,Team Gamma,CC102,100.0,SIMULATED
+BIZ0272,resource_342,Research,AI Research,Production,Team Delta,CC105,100.0,SIMULATED
+BIZ0273,resource_343,Operations,Infrastructure,Testing,Team Beta,CC103,100.0,SIMULATED
+BIZ0274,resource_344,Marketing,Customer Analytics,Development,Team Beta,CC104,100.0,SIMULATED
+BIZ0275,resource_345,Marketing,Customer Analytics,Production,Team Gamma,CC104,100.0,SIMULATED
+BIZ0276,resource_346,Operations,Cloud Operations,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0277,resource_347,Operations,Cloud Operations,Production,Team Alpha,CC103,100.0,SIMULATED
+BIZ0278,resource_348,Research,AI Research,Testing,Team Beta,CC105,100.0,SIMULATED
+BIZ0279,resource_349,Research,AI Research,Development,Team Beta,CC105,100.0,SIMULATED
+BIZ0280,resource_35,Research,AI Research,Production,Team Beta,CC105,100.0,SIMULATED
+BIZ0281,resource_350,Engineering,Cloud Platform,Testing,Team Delta,CC101,100.0,SIMULATED
+BIZ0282,resource_351,Engineering,Application Development,Production,Team Beta,CC101,100.0,SIMULATED
+BIZ0283,resource_352,Engineering,Application Development,Testing,Team Delta,CC101,100.0,SIMULATED
+BIZ0284,resource_353,Finance,Financial Systems,Development,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0285,resource_354,Operations,Infrastructure,Development,Team Gamma,CC103,100.0,SIMULATED
+BIZ0286,resource_355,Marketing,Customer Analytics,Production,Team Gamma,CC104,100.0,SIMULATED
+BIZ0287,resource_356,Engineering,Application Development,Development,Team Beta,CC101,100.0,SIMULATED
+BIZ0288,resource_357,Finance,Business Analytics,Production,Team Gamma,CC102,100.0,SIMULATED
+BIZ0289,resource_358,Engineering,Application Development,Development,Team Gamma,CC101,100.0,SIMULATED
+BIZ0290,resource_359,Research,Data Science,Testing,Team Gamma,CC105,100.0,SIMULATED
+BIZ0291,resource_36,Operations,Infrastructure,Production,Team Gamma,CC103,100.0,SIMULATED
+BIZ0292,resource_360,Engineering,Cloud Platform,Testing,Team Alpha,CC101,100.0,SIMULATED
+BIZ0293,resource_361,Research,AI Research,Production,Team Beta,CC105,100.0,SIMULATED
+BIZ0294,resource_362,Engineering,Application Development,Production,Team Gamma,CC101,100.0,SIMULATED
+BIZ0295,resource_363,Marketing,Digital Marketing,Development,Team Alpha,CC104,100.0,SIMULATED
+BIZ0296,resource_364,Engineering,Application Development,Testing,Team Alpha,CC101,100.0,SIMULATED
+BIZ0297,resource_365,Engineering,Cloud Platform,Production,Team Beta,CC101,100.0,SIMULATED
+BIZ0298,resource_366,Marketing,Customer Analytics,Testing,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0299,resource_367,Marketing,Digital Marketing,Testing,Team Alpha,CC104,100.0,SIMULATED
+BIZ0300,resource_368,Marketing,Customer Analytics,Testing,Team Alpha,CC104,100.0,SIMULATED
+BIZ0301,resource_369,Operations,Cloud Operations,Testing,Team Delta,CC103,100.0,SIMULATED
+BIZ0302,resource_37,Finance,Business Analytics,Development,Team Gamma,CC102,100.0,SIMULATED
+BIZ0303,resource_370,Research,AI Research,Development,Team Delta,CC105,100.0,SIMULATED
+BIZ0304,resource_371,Operations,Cloud Operations,Development,Team Delta,CC103,100.0,SIMULATED
+BIZ0305,resource_372,Engineering,Cloud Platform,Production,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0306,resource_373,Engineering,Cloud Platform,Testing,Team Beta,CC101,100.0,SIMULATED
+BIZ0307,resource_374,Finance,Financial Systems,Development,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0308,resource_375,Finance,Financial Systems,Development,Team Gamma,CC102,100.0,SIMULATED
+BIZ0309,resource_376,Finance,Financial Systems,Testing,Team Beta,CC102,100.0,SIMULATED
+BIZ0310,resource_377,Finance,Business Analytics,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0311,resource_378,Engineering,Cloud Platform,Development,Team Gamma,CC101,100.0,SIMULATED
+BIZ0312,resource_379,Finance,Business Analytics,Development,Team Beta,CC102,100.0,SIMULATED
+BIZ0313,resource_38,Operations,Cloud Operations,Development,Team Delta,CC103,100.0,SIMULATED
+BIZ0314,resource_380,Research,Data Science,Production,Team Alpha,CC105,100.0,SIMULATED
+BIZ0315,resource_381,Marketing,Customer Analytics,Testing,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0316,resource_382,Research,Data Science,Testing,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0317,resource_383,Finance,Financial Systems,Production,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0318,resource_384,Operations,Infrastructure,Production,Team Alpha,CC103,100.0,SIMULATED
+BIZ0319,resource_385,Engineering,Application Development,Testing,Team Delta,CC101,100.0,SIMULATED
+BIZ0320,resource_386,Engineering,Application Development,Production,Team Delta,CC101,100.0,SIMULATED
+BIZ0321,resource_387,Engineering,Cloud Platform,Testing,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0322,resource_388,Finance,Financial Systems,Development,Team Gamma,CC102,100.0,SIMULATED
+BIZ0323,resource_389,Research,AI Research,Testing,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0324,resource_39,Research,AI Research,Testing,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0325,resource_390,Research,AI Research,Development,Team Alpha,CC105,100.0,SIMULATED
+BIZ0326,resource_391,Research,Data Science,Testing,Team Delta,CC105,100.0,SIMULATED
+BIZ0327,resource_392,Finance,Business Analytics,Testing,Team Delta,CC102,100.0,SIMULATED
+BIZ0328,resource_393,Marketing,Customer Analytics,Production,Team Alpha,CC104,100.0,SIMULATED
+BIZ0329,resource_394,Operations,Infrastructure,Testing,Team Gamma,CC103,100.0,SIMULATED
+BIZ0330,resource_395,Operations,Cloud Operations,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0331,resource_396,Engineering,Cloud Platform,Development,Team Alpha,CC101,100.0,SIMULATED
+BIZ0332,resource_397,Marketing,Digital Marketing,Production,Team Gamma,CC104,100.0,SIMULATED
+BIZ0333,resource_398,Finance,Financial Systems,Production,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0334,resource_399,Research,AI Research,Production,Team Alpha,CC105,100.0,SIMULATED
+BIZ0335,resource_4,Marketing,Customer Analytics,Production,Team Delta,CC104,100.0,SIMULATED
+BIZ0336,resource_40,Engineering,Application Development,Production,Team Gamma,CC101,100.0,SIMULATED
+BIZ0337,resource_400,Operations,Cloud Operations,Production,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0338,resource_401,Finance,Financial Systems,Production,Team Delta,CC102,100.0,SIMULATED
+BIZ0339,resource_402,Finance,Financial Systems,Testing,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0340,resource_403,Operations,Cloud Operations,Testing,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0341,resource_404,Finance,Business Analytics,Production,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0342,resource_405,Research,Data Science,Production,Team Gamma,CC105,100.0,SIMULATED
+BIZ0343,resource_406,Engineering,Cloud Platform,Testing,Team Gamma,CC101,100.0,SIMULATED
+BIZ0344,resource_407,Operations,Infrastructure,Development,Team Beta,CC103,100.0,SIMULATED
+BIZ0345,resource_408,Finance,Business Analytics,Development,Team Beta,CC102,100.0,SIMULATED
+BIZ0346,resource_409,Engineering,Cloud Platform,Production,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0347,resource_41,Finance,Business Analytics,Testing,Team Delta,CC102,100.0,SIMULATED
+BIZ0348,resource_410,Operations,Cloud Operations,Testing,Team Gamma,CC103,100.0,SIMULATED
+BIZ0349,resource_411,Operations,Cloud Operations,Development,Team Beta,CC103,100.0,SIMULATED
+BIZ0350,resource_412,Finance,Financial Systems,Production,Team Alpha,CC102,100.0,SIMULATED
+BIZ0351,resource_413,Operations,Infrastructure,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0352,resource_414,Marketing,Customer Analytics,Testing,Team Gamma,CC104,100.0,SIMULATED
+BIZ0353,resource_415,Finance,Financial Systems,Testing,Team Delta,CC102,100.0,SIMULATED
+BIZ0354,resource_416,Engineering,Application Development,Production,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0355,resource_417,Marketing,Customer Analytics,Development,Team Beta,CC104,100.0,SIMULATED
+BIZ0356,resource_418,Marketing,Digital Marketing,Development,Team Beta,CC104,100.0,SIMULATED
+BIZ0357,resource_419,Operations,Cloud Operations,Development,Team Gamma,CC103,100.0,SIMULATED
+BIZ0358,resource_42,Operations,Infrastructure,Development,Team Alpha,CC103,100.0,SIMULATED
+BIZ0359,resource_420,Marketing,Customer Analytics,Development,Team Beta,CC104,100.0,SIMULATED
+BIZ0360,resource_421,Marketing,Digital Marketing,Production,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0361,resource_422,Operations,Cloud Operations,Testing,Team Alpha,CC103,100.0,SIMULATED
+BIZ0362,resource_423,Marketing,Digital Marketing,Testing,Team Alpha,CC104,100.0,SIMULATED
+BIZ0363,resource_424,Operations,Infrastructure,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0364,resource_425,Marketing,Customer Analytics,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0365,resource_426,Engineering,Application Development,Development,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0366,resource_427,Marketing,Customer Analytics,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0367,resource_428,Engineering,Cloud Platform,Testing,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0368,resource_429,Marketing,Digital Marketing,Testing,Team Gamma,CC104,100.0,SIMULATED
+BIZ0369,resource_43,Operations,Cloud Operations,Testing,Team Beta,CC103,100.0,SIMULATED
+BIZ0370,resource_430,Engineering,Cloud Platform,Production,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0371,resource_431,Finance,Business Analytics,Testing,Team Beta,CC102,100.0,SIMULATED
+BIZ0372,resource_432,Finance,Financial Systems,Development,Team Gamma,CC102,100.0,SIMULATED
+BIZ0373,resource_433,Finance,Financial Systems,Production,Team Beta,CC102,100.0,SIMULATED
+BIZ0374,resource_434,Engineering,Cloud Platform,Production,Team Delta,CC101,100.0,SIMULATED
+BIZ0375,resource_435,Marketing,Customer Analytics,Production,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0376,resource_436,Research,AI Research,Production,Team Gamma,CC105,100.0,SIMULATED
+BIZ0377,resource_437,Finance,Business Analytics,Development,Team Delta,CC102,100.0,SIMULATED
+BIZ0378,resource_438,Marketing,Customer Analytics,Testing,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0379,resource_439,Engineering,Application Development,Production,Team Alpha,CC101,100.0,SIMULATED
+BIZ0380,resource_44,Operations,Infrastructure,Testing,Team Alpha,CC103,100.0,SIMULATED
+BIZ0381,resource_440,Engineering,Application Development,Testing,Team Alpha,CC101,100.0,SIMULATED
+BIZ0382,resource_441,Engineering,Application Development,Testing,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0383,resource_442,Research,Data Science,Testing,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0384,resource_443,Finance,Business Analytics,Production,Team Delta,CC102,100.0,SIMULATED
+BIZ0385,resource_444,Research,Data Science,Development,Team Delta,CC105,100.0,SIMULATED
+BIZ0386,resource_445,Engineering,Application Development,Production,Team Alpha,CC101,100.0,SIMULATED
+BIZ0387,resource_446,Research,Data Science,Development,Team Beta,CC105,100.0,SIMULATED
+BIZ0388,resource_447,Marketing,Customer Analytics,Production,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0389,resource_448,Research,Data Science,Testing,Team Gamma,CC105,100.0,SIMULATED
+BIZ0390,resource_449,Operations,Infrastructure,Testing,Team Gamma,CC103,100.0,SIMULATED
+BIZ0391,resource_45,Research,Data Science,Production,Team Gamma,CC105,100.0,SIMULATED
+BIZ0392,resource_450,Engineering,Application Development,Development,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0393,resource_451,Marketing,Customer Analytics,Testing,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0394,resource_452,Finance,Business Analytics,Development,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0395,resource_453,Finance,Business Analytics,Testing,Team Delta,CC102,100.0,SIMULATED
+BIZ0396,resource_454,Finance,Financial Systems,Testing,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0397,resource_455,Marketing,Customer Analytics,Development,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0398,resource_456,Engineering,Application Development,Production,Team Gamma,CC101,100.0,SIMULATED
+BIZ0399,resource_457,Engineering,Application Development,Testing,Team Beta,CC101,100.0,SIMULATED
+BIZ0400,resource_458,Finance,Business Analytics,Testing,Team Beta,CC102,100.0,SIMULATED
+BIZ0401,resource_459,Finance,Financial Systems,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0402,resource_46,Operations,Cloud Operations,Production,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0403,resource_460,Research,Data Science,Production,Team Gamma,CC105,100.0,SIMULATED
+BIZ0404,resource_461,Research,Data Science,Production,Team Delta,CC105,100.0,SIMULATED
+BIZ0405,resource_462,Finance,Financial Systems,Development,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0406,resource_463,Finance,Business Analytics,Development,Team Delta,CC102,100.0,SIMULATED
+BIZ0407,resource_464,Operations,Cloud Operations,Testing,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0408,resource_465,Operations,Infrastructure,Development,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0409,resource_466,Finance,Business Analytics,Testing,Team Beta,CC102,100.0,SIMULATED
+BIZ0410,resource_467,Operations,Infrastructure,Testing,Team Gamma,CC103,100.0,SIMULATED
+BIZ0411,resource_468,Marketing,Customer Analytics,Development,Team Beta,CC104,100.0,SIMULATED
+BIZ0412,resource_469,Research,Data Science,Testing,Team Alpha,CC105,100.0,SIMULATED
+BIZ0413,resource_47,Marketing,Customer Analytics,Production,Team Alpha,CC104,100.0,SIMULATED
+BIZ0414,resource_470,Research,Data Science,Testing,Team Alpha,CC105,100.0,SIMULATED
+BIZ0415,resource_471,Finance,Business Analytics,Testing,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0416,resource_472,Finance,Business Analytics,Development,Team Beta,CC102,100.0,SIMULATED
+BIZ0417,resource_473,Marketing,Customer Analytics,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0418,resource_474,Engineering,Application Development,Production,Team Gamma,CC101,100.0,SIMULATED
+BIZ0419,resource_475,Finance,Business Analytics,Development,Team Gamma,CC102,100.0,SIMULATED
+BIZ0420,resource_476,Finance,Financial Systems,Testing,Team Alpha,CC102,100.0,SIMULATED
+BIZ0421,resource_477,Operations,Cloud Operations,Development,Team Alpha,CC103,100.0,SIMULATED
+BIZ0422,resource_478,Operations,Infrastructure,Production,Team Beta,CC103,100.0,SIMULATED
+BIZ0423,resource_479,Marketing,Customer Analytics,Production,Team Alpha,CC104,100.0,SIMULATED
+BIZ0424,resource_48,Engineering,Cloud Platform,Testing,Team Beta,CC101,100.0,SIMULATED
+BIZ0425,resource_480,Finance,Business Analytics,Development,Team Gamma,CC102,100.0,SIMULATED
+BIZ0426,resource_481,Finance,Business Analytics,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0427,resource_482,Finance,Business Analytics,Production,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0428,resource_483,Marketing,Digital Marketing,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0429,resource_484,Research,Data Science,Production,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0430,resource_485,Research,Data Science,Production,Team Beta,CC105,100.0,SIMULATED
+BIZ0431,resource_486,Operations,Infrastructure,Development,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0432,resource_487,Operations,Cloud Operations,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0433,resource_488,Finance,Financial Systems,Production,Team Gamma,CC102,100.0,SIMULATED
+BIZ0434,resource_489,Engineering,Cloud Platform,Testing,Team Delta,CC101,100.0,SIMULATED
+BIZ0435,resource_49,Engineering,Application Development,Testing,Team Gamma,CC101,100.0,SIMULATED
+BIZ0436,resource_490,Engineering,Application Development,Development,Team Gamma,CC101,100.0,SIMULATED
+BIZ0437,resource_491,Finance,Financial Systems,Production,Team Gamma,CC102,100.0,SIMULATED
+BIZ0438,resource_492,Finance,Financial Systems,Testing,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0439,resource_493,Operations,Cloud Operations,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0440,resource_494,Marketing,Digital Marketing,Development,Team Alpha,CC104,100.0,SIMULATED
+BIZ0441,resource_495,Marketing,Digital Marketing,Testing,Team Beta,CC104,100.0,SIMULATED
+BIZ0442,resource_496,Engineering,Cloud Platform,Development,Team Gamma,CC101,100.0,SIMULATED
+BIZ0443,resource_497,Operations,Infrastructure,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0444,resource_498,Operations,Cloud Operations,Production,Team Beta,CC103,100.0,SIMULATED
+BIZ0445,resource_499,Operations,Infrastructure,Development,Team Gamma,CC103,100.0,SIMULATED
+BIZ0446,resource_5,Operations,Cloud Operations,Testing,Team Delta,CC103,100.0,SIMULATED
+BIZ0447,resource_50,Marketing,Customer Analytics,Testing,Team Gamma,CC104,100.0,SIMULATED
+BIZ0448,resource_500,Finance,Business Analytics,Production,Team Delta,CC102,100.0,SIMULATED
+BIZ0449,resource_501,Operations,Infrastructure,Development,Team Delta,CC103,100.0,SIMULATED
+BIZ0450,resource_502,Engineering,Application Development,Production,Team Beta,CC101,100.0,SIMULATED
+BIZ0451,resource_503,Research,AI Research,Testing,Team Alpha,CC105,100.0,SIMULATED
+BIZ0452,resource_504,Engineering,Application Development,Production,Team Gamma,CC101,100.0,SIMULATED
+BIZ0453,resource_505,Operations,Infrastructure,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0454,resource_506,Finance,Business Analytics,Testing,Team Delta,CC102,100.0,SIMULATED
+BIZ0455,resource_507,Engineering,Application Development,Production,Team Delta,CC101,100.0,SIMULATED
+BIZ0456,resource_508,Operations,Cloud Operations,Development,Team Delta,CC103,100.0,SIMULATED
+BIZ0457,resource_509,Operations,Cloud Operations,Development,Team Beta,CC103,100.0,SIMULATED
+BIZ0458,resource_51,Research,AI Research,Development,Team Beta,CC105,100.0,SIMULATED
+BIZ0459,resource_510,Engineering,Cloud Platform,Production,Team Gamma,CC101,100.0,SIMULATED
+BIZ0460,resource_511,Operations,Infrastructure,Production,Team Alpha,CC103,100.0,SIMULATED
+BIZ0461,resource_512,Research,Data Science,Production,Team Delta,CC105,100.0,SIMULATED
+BIZ0462,resource_513,Operations,Infrastructure,Testing,Team Alpha,CC103,100.0,SIMULATED
+BIZ0463,resource_514,Research,Data Science,Production,Team Gamma,CC105,100.0,SIMULATED
+BIZ0464,resource_515,Marketing,Customer Analytics,Production,Team Gamma,CC104,100.0,SIMULATED
+BIZ0465,resource_516,Finance,Financial Systems,Development,Team Beta,CC102,100.0,SIMULATED
+BIZ0466,resource_517,Marketing,Customer Analytics,Production,Team Alpha,CC104,100.0,SIMULATED
+BIZ0467,resource_518,Operations,Infrastructure,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0468,resource_519,Finance,Business Analytics,Production,Team Delta,CC102,100.0,SIMULATED
+BIZ0469,resource_52,Finance,Financial Systems,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0470,resource_520,Marketing,Digital Marketing,Production,Team Delta,CC104,100.0,SIMULATED
+BIZ0471,resource_521,Engineering,Application Development,Production,Team Gamma,CC101,100.0,SIMULATED
+BIZ0472,resource_522,Engineering,Application Development,Testing,Team Beta,CC101,100.0,SIMULATED
+BIZ0473,resource_523,Finance,Business Analytics,Production,Team Beta,CC102,100.0,SIMULATED
+BIZ0474,resource_524,Engineering,Cloud Platform,Development,Team Beta,CC101,100.0,SIMULATED
+BIZ0475,resource_525,Marketing,Digital Marketing,Testing,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0476,resource_526,Research,AI Research,Testing,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0477,resource_527,Finance,Financial Systems,Development,Team Gamma,CC102,100.0,SIMULATED
+BIZ0478,resource_528,Marketing,Customer Analytics,Production,Team Delta,CC104,100.0,SIMULATED
+BIZ0479,resource_529,Marketing,Digital Marketing,Development,Team Gamma,CC104,100.0,SIMULATED
+BIZ0480,resource_53,Engineering,Application Development,Testing,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0481,resource_530,Operations,Cloud Operations,Production,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0482,resource_531,Finance,Financial Systems,Testing,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0483,resource_532,Engineering,Cloud Platform,Production,Team Beta,CC101,100.0,SIMULATED
+BIZ0484,resource_533,Operations,Cloud Operations,Development,Team Gamma,CC103,100.0,SIMULATED
+BIZ0485,resource_534,Finance,Business Analytics,Production,Team Gamma,CC102,100.0,SIMULATED
+BIZ0486,resource_535,Engineering,Application Development,Development,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0487,resource_536,Operations,Cloud Operations,Production,Team Gamma,CC103,100.0,SIMULATED
+BIZ0488,resource_537,Research,Data Science,Production,Team Beta,CC105,100.0,SIMULATED
+BIZ0489,resource_538,Research,Data Science,Development,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0490,resource_539,Research,AI Research,Production,Team Alpha,CC105,100.0,SIMULATED
+BIZ0491,resource_54,Engineering,Cloud Platform,Development,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0492,resource_540,Operations,Cloud Operations,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0493,resource_541,Research,Data Science,Testing,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0494,resource_542,Operations,Infrastructure,Testing,Team Beta,CC103,100.0,SIMULATED
+BIZ0495,resource_543,Marketing,Customer Analytics,Testing,Team Alpha,CC104,100.0,SIMULATED
+BIZ0496,resource_544,Engineering,Cloud Platform,Testing,Team Delta,CC101,100.0,SIMULATED
+BIZ0497,resource_545,Marketing,Customer Analytics,Development,Team Gamma,CC104,100.0,SIMULATED
+BIZ0498,resource_546,Research,Data Science,Testing,Team Gamma,CC105,100.0,SIMULATED
+BIZ0499,resource_547,Operations,Infrastructure,Development,Team Gamma,CC103,100.0,SIMULATED
+BIZ0500,resource_548,Research,Data Science,Testing,Team Beta,CC105,100.0,SIMULATED
+BIZ0501,resource_549,Marketing,Digital Marketing,Testing,Team Delta,CC104,100.0,SIMULATED
+BIZ0502,resource_55,Finance,Financial Systems,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0503,resource_550,Operations,Infrastructure,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0504,resource_551,Finance,Financial Systems,Testing,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0505,resource_552,Operations,Cloud Operations,Development,Team Delta,CC103,100.0,SIMULATED
+BIZ0506,resource_553,Research,AI Research,Testing,Team Gamma,CC105,100.0,SIMULATED
+BIZ0507,resource_554,Marketing,Digital Marketing,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0508,resource_555,Research,AI Research,Development,Team Beta,CC105,100.0,SIMULATED
+BIZ0509,resource_556,Research,AI Research,Development,Team Alpha,CC105,100.0,SIMULATED
+BIZ0510,resource_557,Operations,Infrastructure,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0511,resource_558,Operations,Cloud Operations,Development,Team Delta,CC103,100.0,SIMULATED
+BIZ0512,resource_559,Finance,Business Analytics,Production,Team Gamma,CC102,100.0,SIMULATED
+BIZ0513,resource_56,Marketing,Customer Analytics,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0514,resource_560,Engineering,Cloud Platform,Testing,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0515,resource_561,Operations,Cloud Operations,Testing,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0516,resource_562,Marketing,Customer Analytics,Production,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0517,resource_563,Engineering,Cloud Platform,Development,Team Delta,CC101,100.0,SIMULATED
+BIZ0518,resource_564,Operations,Infrastructure,Production,Team Gamma,CC103,100.0,SIMULATED
+BIZ0519,resource_565,Finance,Financial Systems,Production,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0520,resource_566,Marketing,Digital Marketing,Development,Team Alpha,CC104,100.0,SIMULATED
+BIZ0521,resource_567,Finance,Business Analytics,Testing,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0522,resource_568,Marketing,Digital Marketing,Production,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0523,resource_569,Finance,Business Analytics,Production,Team Gamma,CC102,100.0,SIMULATED
+BIZ0524,resource_57,Finance,Business Analytics,Production,Team Gamma,CC102,100.0,SIMULATED
+BIZ0525,resource_570,Research,AI Research,Production,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0526,resource_571,Research,AI Research,Production,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0527,resource_572,Operations,Infrastructure,Development,Team Gamma,CC103,100.0,SIMULATED
+BIZ0528,resource_573,Operations,Cloud Operations,Testing,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0529,resource_574,Operations,Cloud Operations,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0530,resource_575,Operations,Cloud Operations,Production,Team Alpha,CC103,100.0,SIMULATED
+BIZ0531,resource_576,Research,AI Research,Development,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0532,resource_577,Research,AI Research,Development,Team Beta,CC105,100.0,SIMULATED
+BIZ0533,resource_578,Engineering,Cloud Platform,Development,Team Alpha,CC101,100.0,SIMULATED
+BIZ0534,resource_579,Marketing,Customer Analytics,Testing,Team Beta,CC104,100.0,SIMULATED
+BIZ0535,resource_58,Marketing,Digital Marketing,Testing,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0536,resource_580,Research,AI Research,Production,Team Alpha,CC105,100.0,SIMULATED
+BIZ0537,resource_581,Finance,Financial Systems,Production,Team Gamma,CC102,100.0,SIMULATED
+BIZ0538,resource_582,Marketing,Customer Analytics,Testing,Team Beta,CC104,100.0,SIMULATED
+BIZ0539,resource_583,Marketing,Customer Analytics,Production,Team Gamma,CC104,100.0,SIMULATED
+BIZ0540,resource_584,Operations,Infrastructure,Development,Team Beta,CC103,100.0,SIMULATED
+BIZ0541,resource_585,Operations,Infrastructure,Development,Team Gamma,CC103,100.0,SIMULATED
+BIZ0542,resource_586,Operations,Cloud Operations,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0543,resource_587,Operations,Infrastructure,Testing,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0544,resource_588,Operations,Infrastructure,Development,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0545,resource_589,Research,AI Research,Testing,Team Gamma,CC105,100.0,SIMULATED
+BIZ0546,resource_59,Finance,Business Analytics,Development,Team Gamma,CC102,100.0,SIMULATED
+BIZ0547,resource_590,Engineering,Application Development,Testing,Team Gamma,CC101,100.0,SIMULATED
+BIZ0548,resource_591,Marketing,Digital Marketing,Development,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0549,resource_592,Operations,Infrastructure,Development,Team Alpha,CC103,100.0,SIMULATED
+BIZ0550,resource_593,Research,Data Science,Development,Team Alpha,CC105,100.0,SIMULATED
+BIZ0551,resource_594,Research,Data Science,Production,Team Beta,CC105,100.0,SIMULATED
+BIZ0552,resource_595,Engineering,Cloud Platform,Testing,Team Gamma,CC101,100.0,SIMULATED
+BIZ0553,resource_596,Marketing,Digital Marketing,Production,Team Beta,CC104,100.0,SIMULATED
+BIZ0554,resource_597,Engineering,Cloud Platform,Testing,Team Delta,CC101,100.0,SIMULATED
+BIZ0555,resource_598,Marketing,Digital Marketing,Testing,Team Gamma,CC104,100.0,SIMULATED
+BIZ0556,resource_599,Operations,Cloud Operations,Development,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0557,resource_6,Finance,Financial Systems,Development,Team Delta,CC102,100.0,SIMULATED
+BIZ0558,resource_60,Finance,Financial Systems,Testing,Team Delta,CC102,100.0,SIMULATED
+BIZ0559,resource_600,Finance,Business Analytics,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0560,resource_601,Operations,Cloud Operations,Testing,Team Gamma,CC103,100.0,SIMULATED
+BIZ0561,resource_602,Marketing,Customer Analytics,Development,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0562,resource_603,Marketing,Customer Analytics,Development,Team Alpha,CC104,100.0,SIMULATED
+BIZ0563,resource_604,Operations,Cloud Operations,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0564,resource_605,Operations,Cloud Operations,Development,Team Gamma,CC103,100.0,SIMULATED
+BIZ0565,resource_606,Operations,Cloud Operations,Development,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0566,resource_607,Marketing,Customer Analytics,Production,Team Gamma,CC104,100.0,SIMULATED
+BIZ0567,resource_608,Engineering,Application Development,Production,Team Alpha,CC101,100.0,SIMULATED
+BIZ0568,resource_609,Finance,Financial Systems,Testing,Team Gamma,CC102,100.0,SIMULATED
+BIZ0569,resource_61,Finance,Financial Systems,Testing,Team Delta,CC102,100.0,SIMULATED
+BIZ0570,resource_610,Finance,Business Analytics,Testing,Team Gamma,CC102,100.0,SIMULATED
+BIZ0571,resource_611,Operations,Cloud Operations,Testing,Team Gamma,CC103,100.0,SIMULATED
+BIZ0572,resource_612,Finance,Financial Systems,Production,Team Alpha,CC102,100.0,SIMULATED
+BIZ0573,resource_613,Marketing,Customer Analytics,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0574,resource_614,Research,AI Research,Production,Team Alpha,CC105,100.0,SIMULATED
+BIZ0575,resource_615,Operations,Infrastructure,Production,Team Beta,CC103,100.0,SIMULATED
+BIZ0576,resource_616,Finance,Financial Systems,Testing,Team Beta,CC102,100.0,SIMULATED
+BIZ0577,resource_617,Marketing,Customer Analytics,Testing,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0578,resource_618,Marketing,Digital Marketing,Development,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0579,resource_619,Engineering,Application Development,Production,Team Gamma,CC101,100.0,SIMULATED
+BIZ0580,resource_62,Engineering,Cloud Platform,Development,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0581,resource_620,Research,Data Science,Production,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0582,resource_621,Finance,Financial Systems,Testing,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0583,resource_622,Marketing,Digital Marketing,Production,Team Beta,CC104,100.0,SIMULATED
+BIZ0584,resource_623,Research,AI Research,Development,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0585,resource_624,Marketing,Digital Marketing,Testing,Team Beta,CC104,100.0,SIMULATED
+BIZ0586,resource_625,Research,AI Research,Testing,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0587,resource_626,Engineering,Application Development,Production,Team Gamma,CC101,100.0,SIMULATED
+BIZ0588,resource_627,Engineering,Application Development,Testing,Team Alpha,CC101,100.0,SIMULATED
+BIZ0589,resource_628,Finance,Financial Systems,Development,Team Delta,CC102,100.0,SIMULATED
+BIZ0590,resource_629,Operations,Cloud Operations,Production,Team Alpha,CC103,100.0,SIMULATED
+BIZ0591,resource_63,Engineering,Application Development,Development,Team Gamma,CC101,100.0,SIMULATED
+BIZ0592,resource_630,Marketing,Digital Marketing,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0593,resource_631,Operations,Infrastructure,Testing,Team Delta,CC103,100.0,SIMULATED
+BIZ0594,resource_632,Marketing,Digital Marketing,Production,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0595,resource_633,Finance,Business Analytics,Development,Team Beta,CC102,100.0,SIMULATED
+BIZ0596,resource_634,Research,AI Research,Production,Team Beta,CC105,100.0,SIMULATED
+BIZ0597,resource_635,Finance,Financial Systems,Development,Team Gamma,CC102,100.0,SIMULATED
+BIZ0598,resource_636,Marketing,Customer Analytics,Production,Team Delta,CC104,100.0,SIMULATED
+BIZ0599,resource_637,Finance,Financial Systems,Testing,Team Gamma,CC102,100.0,SIMULATED
+BIZ0600,resource_638,Finance,Business Analytics,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0601,resource_639,Engineering,Application Development,Production,Team Alpha,CC101,100.0,SIMULATED
+BIZ0602,resource_64,Finance,Financial Systems,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0603,resource_640,Research,Data Science,Testing,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0604,resource_641,Engineering,Cloud Platform,Production,Team Alpha,CC101,100.0,SIMULATED
+BIZ0605,resource_642,Marketing,Customer Analytics,Development,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0606,resource_643,Finance,Financial Systems,Development,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0607,resource_644,Operations,Cloud Operations,Production,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0608,resource_645,Operations,Infrastructure,Development,Team Gamma,CC103,100.0,SIMULATED
+BIZ0609,resource_646,Finance,Financial Systems,Testing,Team Gamma,CC102,100.0,SIMULATED
+BIZ0610,resource_647,Operations,Cloud Operations,Production,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0611,resource_648,Finance,Business Analytics,Production,Team Delta,CC102,100.0,SIMULATED
+BIZ0612,resource_649,Engineering,Application Development,Production,Team Delta,CC101,100.0,SIMULATED
+BIZ0613,resource_65,Research,AI Research,Production,Team Delta,CC105,100.0,SIMULATED
+BIZ0614,resource_650,Marketing,Digital Marketing,Testing,Team Delta,CC104,100.0,SIMULATED
+BIZ0615,resource_651,Finance,Business Analytics,Development,Team Beta,CC102,100.0,SIMULATED
+BIZ0616,resource_652,Operations,Cloud Operations,Testing,Team Alpha,CC103,100.0,SIMULATED
+BIZ0617,resource_653,Research,AI Research,Testing,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0618,resource_654,Research,Data Science,Testing,Team Beta,CC105,100.0,SIMULATED
+BIZ0619,resource_655,Operations,Cloud Operations,Testing,Team Alpha,CC103,100.0,SIMULATED
+BIZ0620,resource_656,Marketing,Customer Analytics,Development,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0621,resource_657,Finance,Financial Systems,Testing,Team Delta,CC102,100.0,SIMULATED
+BIZ0622,resource_658,Research,Data Science,Development,Team Beta,CC105,100.0,SIMULATED
+BIZ0623,resource_659,Research,Data Science,Testing,Team Beta,CC105,100.0,SIMULATED
+BIZ0624,resource_66,Operations,Infrastructure,Development,Team Beta,CC103,100.0,SIMULATED
+BIZ0625,resource_660,Finance,Financial Systems,Production,Team Delta,CC102,100.0,SIMULATED
+BIZ0626,resource_661,Finance,Financial Systems,Testing,Team Beta,CC102,100.0,SIMULATED
+BIZ0627,resource_662,Research,AI Research,Testing,Team Delta,CC105,100.0,SIMULATED
+BIZ0628,resource_663,Marketing,Customer Analytics,Testing,Team Gamma,CC104,100.0,SIMULATED
+BIZ0629,resource_664,Operations,Infrastructure,Testing,Team Alpha,CC103,100.0,SIMULATED
+BIZ0630,resource_665,Marketing,Customer Analytics,Development,Team Gamma,CC104,100.0,SIMULATED
+BIZ0631,resource_666,Operations,Infrastructure,Development,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0632,resource_667,Finance,Financial Systems,Development,Team Gamma,CC102,100.0,SIMULATED
+BIZ0633,resource_668,Research,AI Research,Testing,Team Beta,CC105,100.0,SIMULATED
+BIZ0634,resource_669,Finance,Business Analytics,Development,Team Delta,CC102,100.0,SIMULATED
+BIZ0635,resource_67,Research,Data Science,Testing,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0636,resource_670,Operations,Infrastructure,Testing,Team Delta,CC103,100.0,SIMULATED
+BIZ0637,resource_671,Marketing,Digital Marketing,Production,Team Gamma,CC104,100.0,SIMULATED
+BIZ0638,resource_672,Finance,Financial Systems,Production,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0639,resource_673,Marketing,Digital Marketing,Production,Team Alpha,CC104,100.0,SIMULATED
+BIZ0640,resource_674,Research,Data Science,Development,Team Alpha,CC105,100.0,SIMULATED
+BIZ0641,resource_675,Engineering,Application Development,Development,Team Beta,CC101,100.0,SIMULATED
+BIZ0642,resource_676,Engineering,Cloud Platform,Development,Team Beta,CC101,100.0,SIMULATED
+BIZ0643,resource_677,Research,AI Research,Testing,Team Alpha,CC105,100.0,SIMULATED
+BIZ0644,resource_678,Research,AI Research,Production,Team Delta,CC105,100.0,SIMULATED
+BIZ0645,resource_679,Engineering,Cloud Platform,Production,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0646,resource_68,Marketing,Digital Marketing,Development,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0647,resource_680,Operations,Infrastructure,Development,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0648,resource_681,Marketing,Digital Marketing,Development,Team Alpha,CC104,100.0,SIMULATED
+BIZ0649,resource_682,Research,Data Science,Development,Team Beta,CC105,100.0,SIMULATED
+BIZ0650,resource_683,Research,AI Research,Testing,Team Gamma,CC105,100.0,SIMULATED
+BIZ0651,resource_684,Marketing,Digital Marketing,Testing,Team Delta,CC104,100.0,SIMULATED
+BIZ0652,resource_685,Marketing,Digital Marketing,Production,Team Beta,CC104,100.0,SIMULATED
+BIZ0653,resource_686,Operations,Cloud Operations,Production,Team Alpha,CC103,100.0,SIMULATED
+BIZ0654,resource_687,Engineering,Application Development,Testing,Team Delta,CC101,100.0,SIMULATED
+BIZ0655,resource_688,Research,AI Research,Development,Team Alpha,CC105,100.0,SIMULATED
+BIZ0656,resource_689,Finance,Financial Systems,Testing,Team Delta,CC102,100.0,SIMULATED
+BIZ0657,resource_69,Operations,Cloud Operations,Production,Team Alpha,CC103,100.0,SIMULATED
+BIZ0658,resource_690,Finance,Financial Systems,Production,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0659,resource_691,Marketing,Customer Analytics,Development,Team Alpha,CC104,100.0,SIMULATED
+BIZ0660,resource_692,Operations,Cloud Operations,Development,Team Gamma,CC103,100.0,SIMULATED
+BIZ0661,resource_693,Engineering,Cloud Platform,Production,Team Beta,CC101,100.0,SIMULATED
+BIZ0662,resource_694,Marketing,Digital Marketing,Testing,Team Beta,CC104,100.0,SIMULATED
+BIZ0663,resource_695,Research,Data Science,Production,Team Delta,CC105,100.0,SIMULATED
+BIZ0664,resource_696,Research,AI Research,Testing,Team Beta,CC105,100.0,SIMULATED
+BIZ0665,resource_697,Engineering,Application Development,Development,Team Alpha,CC101,100.0,SIMULATED
+BIZ0666,resource_698,Marketing,Digital Marketing,Development,Team Gamma,CC104,100.0,SIMULATED
+BIZ0667,resource_699,Research,AI Research,Testing,Team Alpha,CC105,100.0,SIMULATED
+BIZ0668,resource_7,Operations,Infrastructure,Testing,Team Beta,CC103,100.0,SIMULATED
+BIZ0669,resource_70,Operations,Infrastructure,Testing,Team Beta,CC103,100.0,SIMULATED
+BIZ0670,resource_700,Research,AI Research,Development,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0671,resource_701,Operations,Cloud Operations,Production,Team Alpha,CC103,100.0,SIMULATED
+BIZ0672,resource_702,Engineering,Application Development,Development,Team Delta,CC101,100.0,SIMULATED
+BIZ0673,resource_703,Finance,Business Analytics,Testing,Team Gamma,CC102,100.0,SIMULATED
+BIZ0674,resource_704,Engineering,Cloud Platform,Development,Team Gamma,CC101,100.0,SIMULATED
+BIZ0675,resource_705,Marketing,Customer Analytics,Testing,Team Alpha,CC104,100.0,SIMULATED
+BIZ0676,resource_706,Finance,Financial Systems,Development,Team Delta,CC102,100.0,SIMULATED
+BIZ0677,resource_707,Marketing,Customer Analytics,Development,Team Alpha,CC104,100.0,SIMULATED
+BIZ0678,resource_708,Engineering,Application Development,Production,Team Alpha,CC101,100.0,SIMULATED
+BIZ0679,resource_709,Research,AI Research,Testing,Team Alpha,CC105,100.0,SIMULATED
+BIZ0680,resource_71,Operations,Infrastructure,Testing,Team Alpha,CC103,100.0,SIMULATED
+BIZ0681,resource_710,Research,Data Science,Production,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0682,resource_711,Finance,Business Analytics,Development,Team Beta,CC102,100.0,SIMULATED
+BIZ0683,resource_712,Operations,Infrastructure,Testing,Team Delta,CC103,100.0,SIMULATED
+BIZ0684,resource_713,Finance,Financial Systems,Development,Team Delta,CC102,100.0,SIMULATED
+BIZ0685,resource_714,Operations,Infrastructure,Testing,Team Delta,CC103,100.0,SIMULATED
+BIZ0686,resource_715,Engineering,Application Development,Testing,Team Beta,CC101,100.0,SIMULATED
+BIZ0687,resource_716,Marketing,Digital Marketing,Testing,Team Alpha,CC104,100.0,SIMULATED
+BIZ0688,resource_717,Finance,Business Analytics,Development,Team Delta,CC102,100.0,SIMULATED
+BIZ0689,resource_718,Operations,Infrastructure,Testing,Team Delta,CC103,100.0,SIMULATED
+BIZ0690,resource_719,Operations,Infrastructure,Production,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0691,resource_72,Finance,Business Analytics,Testing,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0692,resource_720,Finance,Business Analytics,Testing,Team Beta,CC102,100.0,SIMULATED
+BIZ0693,resource_721,Marketing,Customer Analytics,Testing,Team Delta,CC104,100.0,SIMULATED
+BIZ0694,resource_722,Research,Data Science,Testing,Team Delta,CC105,100.0,SIMULATED
+BIZ0695,resource_723,Operations,Infrastructure,Testing,Team Alpha,CC103,100.0,SIMULATED
+BIZ0696,resource_724,Research,Data Science,Production,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0697,resource_725,Finance,Financial Systems,Production,Team Delta,CC102,100.0,SIMULATED
+BIZ0698,resource_726,Finance,Business Analytics,Testing,Team Alpha,CC102,100.0,SIMULATED
+BIZ0699,resource_727,Marketing,Customer Analytics,Development,Team Gamma,CC104,100.0,SIMULATED
+BIZ0700,resource_728,Finance,Business Analytics,Production,Team Beta,CC102,100.0,SIMULATED
+BIZ0701,resource_729,Marketing,Customer Analytics,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0702,resource_73,Research,AI Research,Production,Team Delta,CC105,100.0,SIMULATED
+BIZ0703,resource_730,Research,AI Research,Production,Team Alpha,CC105,100.0,SIMULATED
+BIZ0704,resource_731,Operations,Cloud Operations,Development,Team Beta,CC103,100.0,SIMULATED
+BIZ0705,resource_732,Operations,Cloud Operations,Production,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0706,resource_733,Engineering,Application Development,Testing,Team Delta,CC101,100.0,SIMULATED
+BIZ0707,resource_734,Engineering,Cloud Platform,Development,Team Gamma,CC101,100.0,SIMULATED
+BIZ0708,resource_735,Finance,Financial Systems,Testing,Team Gamma,CC102,100.0,SIMULATED
+BIZ0709,resource_736,Marketing,Customer Analytics,Production,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0710,resource_737,Research,Data Science,Testing,Team Alpha,CC105,100.0,SIMULATED
+BIZ0711,resource_738,Marketing,Digital Marketing,Testing,Team Delta,CC104,100.0,SIMULATED
+BIZ0712,resource_739,Engineering,Cloud Platform,Production,Team Beta,CC101,100.0,SIMULATED
+BIZ0713,resource_74,Operations,Infrastructure,Testing,Team Delta,CC103,100.0,SIMULATED
+BIZ0714,resource_740,Finance,Business Analytics,Testing,Team Delta,CC102,100.0,SIMULATED
+BIZ0715,resource_741,Engineering,Application Development,Production,Team Delta,CC101,100.0,SIMULATED
+BIZ0716,resource_742,Operations,Cloud Operations,Testing,Team Alpha,CC103,100.0,SIMULATED
+BIZ0717,resource_743,Engineering,Cloud Platform,Testing,Team Alpha,CC101,100.0,SIMULATED
+BIZ0718,resource_744,Finance,Financial Systems,Production,Team Beta,CC102,100.0,SIMULATED
+BIZ0719,resource_745,Research,Data Science,Testing,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0720,resource_746,Marketing,Customer Analytics,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0721,resource_747,Finance,Financial Systems,Production,Team Delta,CC102,100.0,SIMULATED
+BIZ0722,resource_748,Marketing,Digital Marketing,Production,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0723,resource_749,Finance,Business Analytics,Production,Team Delta,CC102,100.0,SIMULATED
+BIZ0724,resource_75,Marketing,Digital Marketing,Production,Team Beta,CC104,100.0,SIMULATED
+BIZ0725,resource_750,Finance,Business Analytics,Production,Team Alpha,CC102,100.0,SIMULATED
+BIZ0726,resource_751,Research,Data Science,Production,Team Beta,CC105,100.0,SIMULATED
+BIZ0727,resource_752,Operations,Infrastructure,Development,Team Delta,CC103,100.0,SIMULATED
+BIZ0728,resource_753,Engineering,Application Development,Production,Team Delta,CC101,100.0,SIMULATED
+BIZ0729,resource_754,Research,AI Research,Production,Team Delta,CC105,100.0,SIMULATED
+BIZ0730,resource_755,Research,AI Research,Production,Team Alpha,CC105,100.0,SIMULATED
+BIZ0731,resource_756,Operations,Infrastructure,Testing,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0732,resource_757,Finance,Business Analytics,Production,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0733,resource_758,Engineering,Cloud Platform,Testing,Team Alpha,CC101,100.0,SIMULATED
+BIZ0734,resource_759,Finance,Business Analytics,Development,Team Beta,CC102,100.0,SIMULATED
+BIZ0735,resource_76,Operations,Cloud Operations,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0736,resource_760,Marketing,Digital Marketing,Production,Team Delta,CC104,100.0,SIMULATED
+BIZ0737,resource_761,Marketing,Digital Marketing,Testing,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0738,resource_762,Finance,Financial Systems,Testing,Team Gamma,CC102,100.0,SIMULATED
+BIZ0739,resource_763,Finance,Financial Systems,Testing,Team Delta,CC102,100.0,SIMULATED
+BIZ0740,resource_764,Research,Data Science,Testing,Team Alpha,CC105,100.0,SIMULATED
+BIZ0741,resource_765,Marketing,Digital Marketing,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0742,resource_766,Research,AI Research,Testing,Team Delta,CC105,100.0,SIMULATED
+BIZ0743,resource_767,Marketing,Customer Analytics,Testing,Team Beta,CC104,100.0,SIMULATED
+BIZ0744,resource_768,Engineering,Cloud Platform,Development,Team Gamma,CC101,100.0,SIMULATED
+BIZ0745,resource_769,Engineering,Application Development,Development,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0746,resource_77,Operations,Cloud Operations,Testing,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0747,resource_770,Marketing,Digital Marketing,Production,Team Alpha,CC104,100.0,SIMULATED
+BIZ0748,resource_771,Operations,Infrastructure,Production,Team Alpha,CC103,100.0,SIMULATED
+BIZ0749,resource_772,Marketing,Digital Marketing,Testing,Team Alpha,CC104,100.0,SIMULATED
+BIZ0750,resource_773,Finance,Business Analytics,Development,Team Delta,CC102,100.0,SIMULATED
+BIZ0751,resource_774,Operations,Infrastructure,Development,Team Delta,CC103,100.0,SIMULATED
+BIZ0752,resource_775,Engineering,Cloud Platform,Development,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0753,resource_776,Operations,Infrastructure,Development,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0754,resource_777,Finance,Financial Systems,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0755,resource_778,Research,AI Research,Production,Team Gamma,CC105,100.0,SIMULATED
+BIZ0756,resource_779,Research,Data Science,Testing,Team Gamma,CC105,100.0,SIMULATED
+BIZ0757,resource_78,Operations,Infrastructure,Production,Team Alpha,CC103,100.0,SIMULATED
+BIZ0758,resource_780,Finance,Business Analytics,Development,Team Gamma,CC102,100.0,SIMULATED
+BIZ0759,resource_781,Finance,Financial Systems,Development,Team Beta,CC102,100.0,SIMULATED
+BIZ0760,resource_782,Operations,Cloud Operations,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0761,resource_783,Marketing,Digital Marketing,Production,Team Gamma,CC104,100.0,SIMULATED
+BIZ0762,resource_784,Marketing,Customer Analytics,Testing,Team Alpha,CC104,100.0,SIMULATED
+BIZ0763,resource_785,Engineering,Application Development,Production,Team Gamma,CC101,100.0,SIMULATED
+BIZ0764,resource_786,Operations,Infrastructure,Testing,Team Gamma,CC103,100.0,SIMULATED
+BIZ0765,resource_787,Research,Data Science,Production,Team Alpha,CC105,100.0,SIMULATED
+BIZ0766,resource_788,Marketing,Customer Analytics,Development,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0767,resource_789,Marketing,Digital Marketing,Testing,Team Beta,CC104,100.0,SIMULATED
+BIZ0768,resource_79,Marketing,Customer Analytics,Testing,Team Gamma,CC104,100.0,SIMULATED
+BIZ0769,resource_790,Operations,Cloud Operations,Production,Team Delta,CC103,100.0,SIMULATED
+BIZ0770,resource_791,Operations,Cloud Operations,Development,Team Alpha,CC103,100.0,SIMULATED
+BIZ0771,resource_792,Marketing,Digital Marketing,Development,Team Beta,CC104,100.0,SIMULATED
+BIZ0772,resource_793,Marketing,Customer Analytics,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0773,resource_794,Finance,Financial Systems,Production,Team Gamma,CC102,100.0,SIMULATED
+BIZ0774,resource_795,Finance,Business Analytics,Development,Team Gamma,CC102,100.0,SIMULATED
+BIZ0775,resource_796,Operations,Cloud Operations,Testing,Team Beta,CC103,100.0,SIMULATED
+BIZ0776,resource_797,Engineering,Application Development,Production,Team Gamma,CC101,100.0,SIMULATED
+BIZ0777,resource_798,Finance,Business Analytics,Production,Team Alpha,CC102,100.0,SIMULATED
+BIZ0778,resource_799,Engineering,Cloud Platform,Development,Team Delta,CC101,100.0,SIMULATED
+BIZ0779,resource_8,Engineering,Cloud Platform,Production,Team Beta,CC101,100.0,SIMULATED
+BIZ0780,resource_80,Research,AI Research,Development,Team Alpha,CC105,100.0,SIMULATED
+BIZ0781,resource_800,Operations,Cloud Operations,Testing,Team Beta,CC103,100.0,SIMULATED
+BIZ0782,resource_801,Marketing,Digital Marketing,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0783,resource_802,Engineering,Cloud Platform,Development,Team Gamma,CC101,100.0,SIMULATED
+BIZ0784,resource_803,Operations,Infrastructure,Development,Team Delta,CC103,100.0,SIMULATED
+BIZ0785,resource_804,Finance,Financial Systems,Development,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0786,resource_805,Research,Data Science,Production,Team Beta,CC105,100.0,SIMULATED
+BIZ0787,resource_806,Marketing,Customer Analytics,Production,Team Beta,CC104,100.0,SIMULATED
+BIZ0788,resource_807,Finance,Business Analytics,Production,Team Delta,CC102,100.0,SIMULATED
+BIZ0789,resource_808,Finance,Financial Systems,Development,Team Beta,CC102,100.0,SIMULATED
+BIZ0790,resource_809,Engineering,Application Development,Testing,Team Delta,CC101,100.0,SIMULATED
+BIZ0791,resource_81,Operations,Cloud Operations,Development,Team Gamma,CC103,100.0,SIMULATED
+BIZ0792,resource_810,Engineering,Cloud Platform,Production,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0793,resource_811,Research,AI Research,Production,Team Alpha,CC105,100.0,SIMULATED
+BIZ0794,resource_812,Operations,Cloud Operations,Production,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0795,resource_813,Research,Data Science,Production,Team Delta,CC105,100.0,SIMULATED
+BIZ0796,resource_814,Operations,Cloud Operations,Development,Team Delta,CC103,100.0,SIMULATED
+BIZ0797,resource_815,Marketing,Digital Marketing,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0798,resource_816,Research,Data Science,Production,Team Alpha,CC105,100.0,SIMULATED
+BIZ0799,resource_817,Operations,Infrastructure,Development,Team Delta,CC103,100.0,SIMULATED
+BIZ0800,resource_818,Research,AI Research,Testing,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0801,resource_819,Finance,Business Analytics,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0802,resource_82,Research,Data Science,Development,Team Gamma,CC105,100.0,SIMULATED
+BIZ0803,resource_820,Finance,Financial Systems,Development,Team Delta,CC102,100.0,SIMULATED
+BIZ0804,resource_821,Research,AI Research,Production,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0805,resource_822,Marketing,Customer Analytics,Production,Team Delta,CC104,100.0,SIMULATED
+BIZ0806,resource_823,Engineering,Cloud Platform,Testing,Team Alpha,CC101,100.0,SIMULATED
+BIZ0807,resource_824,Operations,Cloud Operations,Production,Team Beta,CC103,100.0,SIMULATED
+BIZ0808,resource_825,Finance,Business Analytics,Testing,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0809,resource_826,Engineering,Application Development,Production,Team Delta,CC101,100.0,SIMULATED
+BIZ0810,resource_827,Finance,Financial Systems,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0811,resource_828,Marketing,Digital Marketing,Testing,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0812,resource_829,Research,Data Science,Testing,Team Beta,CC105,100.0,SIMULATED
+BIZ0813,resource_83,Engineering,Cloud Platform,Production,Team Beta,CC101,100.0,SIMULATED
+BIZ0814,resource_830,Engineering,Cloud Platform,Testing,Team Gamma,CC101,100.0,SIMULATED
+BIZ0815,resource_831,Research,AI Research,Development,Team Gamma,CC105,100.0,SIMULATED
+BIZ0816,resource_832,Finance,Business Analytics,Production,Team Alpha,CC102,100.0,SIMULATED
+BIZ0817,resource_833,Engineering,Application Development,Testing,Team Gamma,CC101,100.0,SIMULATED
+BIZ0818,resource_834,Research,Data Science,Testing,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0819,resource_835,Engineering,Application Development,Testing,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0820,resource_836,Operations,Cloud Operations,Testing,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0821,resource_837,Finance,Business Analytics,Development,Team Gamma,CC102,100.0,SIMULATED
+BIZ0822,resource_838,Engineering,Cloud Platform,Development,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0823,resource_839,Engineering,Cloud Platform,Development,Team Beta,CC101,100.0,SIMULATED
+BIZ0824,resource_84,Engineering,Application Development,Testing,Team Delta,CC101,100.0,SIMULATED
+BIZ0825,resource_840,Finance,Financial Systems,Development,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0826,resource_841,Marketing,Digital Marketing,Testing,Team Beta,CC104,100.0,SIMULATED
+BIZ0827,resource_842,Marketing,Customer Analytics,Testing,Team Alpha,CC104,100.0,SIMULATED
+BIZ0828,resource_843,Research,AI Research,Development,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0829,resource_844,Engineering,Cloud Platform,Development,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0830,resource_845,Engineering,Application Development,Development,Team Delta,CC101,100.0,SIMULATED
+BIZ0831,resource_846,Operations,Infrastructure,Testing,Team Alpha,CC103,100.0,SIMULATED
+BIZ0832,resource_847,Research,AI Research,Development,Team Gamma,CC105,100.0,SIMULATED
+BIZ0833,resource_848,Finance,Business Analytics,Production,Team Gamma,CC102,100.0,SIMULATED
+BIZ0834,resource_849,Research,Data Science,Testing,Team Gamma,CC105,100.0,SIMULATED
+BIZ0835,resource_85,Research,AI Research,Development,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0836,resource_850,Finance,Financial Systems,Development,Team Delta,CC102,100.0,SIMULATED
+BIZ0837,resource_851,Engineering,Cloud Platform,Production,Team Gamma,CC101,100.0,SIMULATED
+BIZ0838,resource_852,Engineering,Application Development,Development,Team Delta,CC101,100.0,SIMULATED
+BIZ0839,resource_853,Operations,Cloud Operations,Development,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0840,resource_854,Finance,Business Analytics,Testing,Team Alpha,CC102,100.0,SIMULATED
+BIZ0841,resource_855,Finance,Business Analytics,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0842,resource_856,Finance,Business Analytics,Production,Team Gamma,CC102,100.0,SIMULATED
+BIZ0843,resource_857,Marketing,Digital Marketing,Production,Team Alpha,CC104,100.0,SIMULATED
+BIZ0844,resource_858,Research,Data Science,Production,Team Delta,CC105,100.0,SIMULATED
+BIZ0845,resource_859,Engineering,Cloud Platform,Testing,Team Beta,CC101,100.0,SIMULATED
+BIZ0846,resource_86,Finance,Business Analytics,Testing,Team Gamma,CC102,100.0,SIMULATED
+BIZ0847,resource_860,Marketing,Customer Analytics,Testing,Team Delta,CC104,100.0,SIMULATED
+BIZ0848,resource_861,Operations,Cloud Operations,Development,Team Beta,CC103,100.0,SIMULATED
+BIZ0849,resource_862,Finance,Financial Systems,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0850,resource_863,Finance,Business Analytics,Testing,Team Gamma,CC102,100.0,SIMULATED
+BIZ0851,resource_864,Marketing,Digital Marketing,Production,Team Gamma,CC104,100.0,SIMULATED
+BIZ0852,resource_865,Finance,Business Analytics,Testing,Team Delta,CC102,100.0,SIMULATED
+BIZ0853,resource_866,Operations,Cloud Operations,Development,Team Beta,CC103,100.0,SIMULATED
+BIZ0854,resource_867,Operations,Cloud Operations,Development,Team Gamma,CC103,100.0,SIMULATED
+BIZ0855,resource_868,Finance,Financial Systems,Production,Team Beta,CC102,100.0,SIMULATED
+BIZ0856,resource_869,Operations,Infrastructure,Production,Team Alpha,CC103,100.0,SIMULATED
+BIZ0857,resource_87,Operations,Infrastructure,Development,Team Alpha,CC103,100.0,SIMULATED
+BIZ0858,resource_870,Marketing,Customer Analytics,Production,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0859,resource_871,Finance,Financial Systems,Testing,Team Alpha,CC102,100.0,SIMULATED
+BIZ0860,resource_872,Finance,Financial Systems,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0861,resource_873,Finance,Financial Systems,Development,Team Delta,CC102,100.0,SIMULATED
+BIZ0862,resource_874,Operations,Cloud Operations,Production,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0863,resource_875,Operations,Cloud Operations,Development,Team Alpha,CC103,100.0,SIMULATED
+BIZ0864,resource_876,Finance,Business Analytics,Development,Team Alpha,CC102,100.0,SIMULATED
+BIZ0865,resource_877,Operations,Cloud Operations,Development,Team Delta,CC103,100.0,SIMULATED
+BIZ0866,resource_878,Engineering,Cloud Platform,Production,Team Delta,CC101,100.0,SIMULATED
+BIZ0867,resource_879,Marketing,Customer Analytics,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0868,resource_88,Marketing,Digital Marketing,Testing,Team Beta,CC104,100.0,SIMULATED
+BIZ0869,resource_880,Finance,Business Analytics,Testing,Team Delta,CC102,100.0,SIMULATED
+BIZ0870,resource_881,Finance,Financial Systems,Production,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0871,resource_882,Research,Data Science,Production,Team Gamma,CC105,100.0,SIMULATED
+BIZ0872,resource_883,Marketing,Customer Analytics,Production,Team Delta,CC104,100.0,SIMULATED
+BIZ0873,resource_884,Engineering,Cloud Platform,Testing,Team Delta,CC101,100.0,SIMULATED
+BIZ0874,resource_885,Finance,Business Analytics,Development,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0875,resource_886,Finance,Financial Systems,Testing,Team Gamma,CC102,100.0,SIMULATED
+BIZ0876,resource_887,Marketing,Customer Analytics,Testing,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0877,resource_888,Research,AI Research,Testing,Team Gamma,CC105,100.0,SIMULATED
+BIZ0878,resource_889,Finance,Financial Systems,Testing,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0879,resource_89,Finance,Financial Systems,Testing,Team Alpha,CC102,100.0,SIMULATED
+BIZ0880,resource_890,Marketing,Customer Analytics,Production,Team Beta,CC104,100.0,SIMULATED
+BIZ0881,resource_891,Finance,Financial Systems,Development,Team Beta,CC102,100.0,SIMULATED
+BIZ0882,resource_892,Operations,Cloud Operations,Development,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0883,resource_893,Marketing,Customer Analytics,Development,Team Beta,CC104,100.0,SIMULATED
+BIZ0884,resource_894,Finance,Business Analytics,Production,Team Gamma,CC102,100.0,SIMULATED
+BIZ0885,resource_895,Research,Data Science,Production,Team Gamma,CC105,100.0,SIMULATED
+BIZ0886,resource_896,Research,Data Science,Production,Team Beta,CC105,100.0,SIMULATED
+BIZ0887,resource_897,Marketing,Customer Analytics,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0888,resource_898,Engineering,Cloud Platform,Development,Team Beta,CC101,100.0,SIMULATED
+BIZ0889,resource_899,Research,Data Science,Development,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0890,resource_9,Marketing,Digital Marketing,Testing,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0891,resource_90,Finance,Financial Systems,Testing,Team Beta,CC102,100.0,SIMULATED
+BIZ0892,resource_900,Operations,Cloud Operations,Development,Team Beta,CC103,100.0,SIMULATED
+BIZ0893,resource_901,Research,Data Science,Development,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0894,resource_902,Operations,Cloud Operations,Testing,Team Delta,CC103,100.0,SIMULATED
+BIZ0895,resource_903,Research,Data Science,Testing,Team Gamma,CC105,100.0,SIMULATED
+BIZ0896,resource_904,Operations,Cloud Operations,Development,Team Delta,CC103,100.0,SIMULATED
+BIZ0897,resource_905,Marketing,Customer Analytics,Development,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0898,resource_906,Research,AI Research,Development,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0899,resource_907,Finance,Business Analytics,Testing,Team Gamma,CC102,100.0,SIMULATED
+BIZ0900,resource_908,Finance,Financial Systems,Production,Team Alpha,CC102,100.0,SIMULATED
+BIZ0901,resource_909,Research,AI Research,Production,Team Alpha,CC105,100.0,SIMULATED
+BIZ0902,resource_91,Finance,Business Analytics,Production,Team Beta,CC102,100.0,SIMULATED
+BIZ0903,resource_910,Research,Data Science,Testing,Team Beta,CC105,100.0,SIMULATED
+BIZ0904,resource_911,Operations,Cloud Operations,Development,Team Gamma,CC103,100.0,SIMULATED
+BIZ0905,resource_912,Operations,Cloud Operations,Production,Team Alpha,CC103,100.0,SIMULATED
+BIZ0906,resource_913,Operations,Infrastructure,Development,Team Gamma,CC103,100.0,SIMULATED
+BIZ0907,resource_914,Finance,Financial Systems,Production,Team Alpha,CC102,100.0,SIMULATED
+BIZ0908,resource_915,Operations,Infrastructure,Development,Team Alpha,CC103,100.0,SIMULATED
+BIZ0909,resource_916,Engineering,Application Development,Testing,Team Delta,CC101,100.0,SIMULATED
+BIZ0910,resource_917,Finance,Business Analytics,Testing,Team Delta,CC102,100.0,SIMULATED
+BIZ0911,resource_918,Operations,Infrastructure,Development,Team Delta,CC103,100.0,SIMULATED
+BIZ0912,resource_919,Research,Data Science,Development,Team Delta,CC105,100.0,SIMULATED
+BIZ0913,resource_92,Engineering,Cloud Platform,Testing,Team Alpha,CC101,100.0,SIMULATED
+BIZ0914,resource_920,Operations,Infrastructure,Development,Team Alpha,CC103,100.0,SIMULATED
+BIZ0915,resource_921,Operations,Cloud Operations,Testing,Team Beta,CC103,100.0,SIMULATED
+BIZ0916,resource_922,Engineering,Cloud Platform,Testing,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0917,resource_923,Research,AI Research,Production,Team Alpha,CC105,100.0,SIMULATED
+BIZ0918,resource_924,Marketing,Digital Marketing,Production,Team Delta,CC104,100.0,SIMULATED
+BIZ0919,resource_925,Finance,Financial Systems,Development,Team Gamma,CC102,100.0,SIMULATED
+BIZ0920,resource_926,Finance,Financial Systems,Testing,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0921,resource_927,Research,AI Research,Production,Team Gamma,CC105,100.0,SIMULATED
+BIZ0922,resource_928,Operations,Cloud Operations,Development,Team Alpha,CC103,100.0,SIMULATED
+BIZ0923,resource_929,Marketing,Customer Analytics,Development,Team Alpha,CC104,100.0,SIMULATED
+BIZ0924,resource_93,Operations,Cloud Operations,Testing,Team Alpha,CC103,100.0,SIMULATED
+BIZ0925,resource_930,Operations,Infrastructure,Development,Team Alpha,CC103,100.0,SIMULATED
+BIZ0926,resource_931,Engineering,Cloud Platform,Development,Team Gamma,CC101,100.0,SIMULATED
+BIZ0927,resource_932,Engineering,Application Development,Development,Team Gamma,CC101,100.0,SIMULATED
+BIZ0928,resource_933,Marketing,Customer Analytics,Testing,Team Gamma,CC104,100.0,SIMULATED
+BIZ0929,resource_934,Engineering,Application Development,Development,Team Gamma,CC101,100.0,SIMULATED
+BIZ0930,resource_935,Marketing,Customer Analytics,Development,Team Delta,CC104,100.0,SIMULATED
+BIZ0931,resource_936,Engineering,Application Development,Testing,Team Delta,CC101,100.0,SIMULATED
+BIZ0932,resource_937,Operations,Cloud Operations,Testing,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0933,resource_938,Engineering,Cloud Platform,Production,Team Alpha,CC101,100.0,SIMULATED
+BIZ0934,resource_939,Engineering,Application Development,Production,Team Delta,CC101,100.0,SIMULATED
+BIZ0935,resource_94,Research,Data Science,Production,Team Alpha,CC105,100.0,SIMULATED
+BIZ0936,resource_940,Marketing,Customer Analytics,Production,Team Delta,CC104,100.0,SIMULATED
+BIZ0937,resource_941,Research,Data Science,Testing,Team Gamma,CC105,100.0,SIMULATED
+BIZ0938,resource_942,Engineering,Application Development,Production,Team Alpha,CC101,100.0,SIMULATED
+BIZ0939,resource_943,Research,Data Science,Development,Team Delta,CC105,100.0,SIMULATED
+BIZ0940,resource_944,Finance,Financial Systems,Development,Team Beta,CC102,100.0,SIMULATED
+BIZ0941,resource_945,Finance,Financial Systems,Testing,Team Alpha,CC102,100.0,SIMULATED
+BIZ0942,resource_946,Marketing,Digital Marketing,Production,Team Beta,CC104,100.0,SIMULATED
+BIZ0943,resource_947,Research,AI Research,Testing,Team Alpha,CC105,100.0,SIMULATED
+BIZ0944,resource_948,Engineering,Application Development,Production,Team Delta,CC101,100.0,SIMULATED
+BIZ0945,resource_949,Research,AI Research,Testing,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0946,resource_95,Marketing,Digital Marketing,Production,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0947,resource_950,Research,AI Research,Development,Team Delta,CC105,100.0,SIMULATED
+BIZ0948,resource_951,Finance,Financial Systems,Production,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0949,resource_952,Research,Data Science,Development,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0950,resource_953,Engineering,Application Development,Production,Team Gamma,CC101,100.0,SIMULATED
+BIZ0951,resource_954,Marketing,Customer Analytics,Testing,Team Delta,CC104,100.0,SIMULATED
+BIZ0952,resource_955,Research,AI Research,Development,Team Beta,CC105,100.0,SIMULATED
+BIZ0953,resource_956,Operations,Infrastructure,Development,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0954,resource_957,Research,AI Research,Development,Team Delta,CC105,100.0,SIMULATED
+BIZ0955,resource_958,Operations,Cloud Operations,Development,Team Delta,CC103,100.0,SIMULATED
+BIZ0956,resource_959,Operations,Infrastructure,Development,Team Gamma,CC103,100.0,SIMULATED
+BIZ0957,resource_96,Operations,Infrastructure,Testing,Team Delta,CC103,100.0,SIMULATED
+BIZ0958,resource_960,Engineering,Cloud Platform,Development,Team Gamma,CC101,100.0,SIMULATED
+BIZ0959,resource_961,Marketing,Customer Analytics,Testing,Team Delta,CC104,100.0,SIMULATED
+BIZ0960,resource_962,Research,Data Science,Development,Team Delta,CC105,100.0,SIMULATED
+BIZ0961,resource_963,Finance,Business Analytics,Production,Team Delta,CC102,100.0,SIMULATED
+BIZ0962,resource_964,Research,AI Research,Development,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0963,resource_965,Finance,Financial Systems,Testing,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0964,resource_966,Marketing,Digital Marketing,Production,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0965,resource_967,Engineering,Cloud Platform,Development,Team Beta,CC101,100.0,SIMULATED
+BIZ0966,resource_968,Engineering,Cloud Platform,Development,Team Delta,CC101,100.0,SIMULATED
+BIZ0967,resource_969,Engineering,Application Development,Production,Team Beta,CC101,100.0,SIMULATED
+BIZ0968,resource_97,Operations,Infrastructure,Testing,Team Epsilon,CC103,100.0,SIMULATED
+BIZ0969,resource_970,Marketing,Digital Marketing,Production,Team Alpha,CC104,100.0,SIMULATED
+BIZ0970,resource_971,Finance,Business Analytics,Testing,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0971,resource_972,Marketing,Digital Marketing,Testing,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0972,resource_973,Research,AI Research,Testing,Team Beta,CC105,100.0,SIMULATED
+BIZ0973,resource_974,Operations,Cloud Operations,Testing,Team Alpha,CC103,100.0,SIMULATED
+BIZ0974,resource_975,Marketing,Digital Marketing,Development,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0975,resource_976,Finance,Financial Systems,Production,Team Beta,CC102,100.0,SIMULATED
+BIZ0976,resource_977,Finance,Business Analytics,Production,Team Delta,CC102,100.0,SIMULATED
+BIZ0977,resource_978,Research,Data Science,Production,Team Alpha,CC105,100.0,SIMULATED
+BIZ0978,resource_979,Marketing,Digital Marketing,Production,Team Beta,CC104,100.0,SIMULATED
+BIZ0979,resource_98,Research,Data Science,Development,Team Gamma,CC105,100.0,SIMULATED
+BIZ0980,resource_980,Research,AI Research,Production,Team Gamma,CC105,100.0,SIMULATED
+BIZ0981,resource_981,Marketing,Customer Analytics,Testing,Team Delta,CC104,100.0,SIMULATED
+BIZ0982,resource_982,Operations,Cloud Operations,Testing,Team Gamma,CC103,100.0,SIMULATED
+BIZ0983,resource_983,Research,AI Research,Production,Team Alpha,CC105,100.0,SIMULATED
+BIZ0984,resource_984,Engineering,Application Development,Production,Team Epsilon,CC101,100.0,SIMULATED
+BIZ0985,resource_985,Research,AI Research,Testing,Team Alpha,CC105,100.0,SIMULATED
+BIZ0986,resource_986,Marketing,Digital Marketing,Testing,Team Gamma,CC104,100.0,SIMULATED
+BIZ0987,resource_987,Operations,Infrastructure,Testing,Team Gamma,CC103,100.0,SIMULATED
+BIZ0988,resource_988,Finance,Financial Systems,Production,Team Beta,CC102,100.0,SIMULATED
+BIZ0989,resource_989,Engineering,Application Development,Production,Team Gamma,CC101,100.0,SIMULATED
+BIZ0990,resource_99,Finance,Financial Systems,Production,Team Delta,CC102,100.0,SIMULATED
+BIZ0991,resource_990,Operations,Infrastructure,Testing,Team Delta,CC103,100.0,SIMULATED
+BIZ0992,resource_991,Marketing,Digital Marketing,Production,Team Epsilon,CC104,100.0,SIMULATED
+BIZ0993,resource_992,Finance,Business Analytics,Production,Team Beta,CC102,100.0,SIMULATED
+BIZ0994,resource_993,Research,AI Research,Production,Team Gamma,CC105,100.0,SIMULATED
+BIZ0995,resource_994,Research,AI Research,Development,Team Epsilon,CC105,100.0,SIMULATED
+BIZ0996,resource_995,Finance,Business Analytics,Development,Team Delta,CC102,100.0,SIMULATED
+BIZ0997,resource_996,Finance,Business Analytics,Production,Team Epsilon,CC102,100.0,SIMULATED
+BIZ0998,resource_997,Finance,Business Analytics,Production,Team Alpha,CC102,100.0,SIMULATED
+BIZ0999,resource_998,Finance,Business Analytics,Development,Team Gamma,CC102,100.0,SIMULATED
+BIZ1000,resource_999,Marketing,Customer Analytics,Testing,Team Gamma,CC104,100.0,SIMULATED
