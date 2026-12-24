@@ -1,2 +1,5 @@
 data/
-Member_1_Date_Cleaning/date_cleaned_data.csv
+
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
