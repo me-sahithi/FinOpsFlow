@@ -1,13 +1,13 @@
 # Numeric Data Validation Report
 
-## Dataset overview
+## Dataset Overview
 
 - File: `data/data.csv`
 - Rows: **124,275**
 - Columns: **15**
 - Data file inspected and notebook executed end-to-end.
 
-## Columns and types
+## Columns and Types
 
 - `Resource ID` — `object`
 - `Service Name` — `object`
@@ -25,16 +25,16 @@
 - `Rounded Cost ($)` — `int64`
 - `Total Cost (INR)` — `int64`
 
-## Numeric fields stored as text
+## Numeric Fields Stored as Text
 
 No object/string columns contained parseable numeric values in this dataset.
 
-## Missing values
+## Missing Values
 
 - Total missing cells: **0**.
 - Every column has zero missing values.
 
-## Numeric summary
+## Numeric Summary
 
 | Column | Max | Mean | Median | Zero count |
 |---|---:|---:|---:|---:|
@@ -48,7 +48,7 @@ No object/string columns contained parseable numeric values in this dataset.
 | `Rounded Cost ($)` | 13,991 | 1,419.92 | 557 | 13 |
 | `Total Cost (INR)` | 1.16125e+06 | 117,853 | 46,231 | 13 |
 
-## IQR outlier checks
+## IQR Outlier Checks
 
 Outliers are values below Q1 − 1.5×IQR or above Q3 + 1.5×IQR. Counts are per column; a row may be counted in multiple columns.
 
@@ -64,10 +64,7 @@ Outliers are values below Q1 − 1.5×IQR or above Q3 + 1.5×IQR. Counts are per
 | `Rounded Cost ($)` | -2,399 | 4,505 | 11,323 |
 | `Total Cost (INR)` | -199,117 | 373,915 | 11,323 |
 
-## CPU and memory percentage validation
-
-
-## CPU and memory percentage validation
+## CPU and Memory Percentage Validation
 
 Missing values are included in the PASS/FAIL validation.
 
@@ -78,8 +75,7 @@ Missing values are included in the PASS/FAIL validation.
 
 Both columns contain no missing values or out-of-range values.
 
-
-## Cost formula verification
+## Cost Formula Verification
 
 Formula checked independently for each row:
 
@@ -95,7 +91,7 @@ Tolerance: **$0.01**; a mismatch is a row where the absolute difference exceeds 
 
 `Rounded Cost ($)` is stored as whole dollars. Comparing it to the unrounded product with a one-cent tolerance flags expected rounding differences, so it is not used as the exact-value comparison field. In this dataset, 121,748 rows differ from the raw product by more than $0.01 when compared with `Rounded Cost ($)`.
 
-## Overall conclusion
+## Overall Conclusion
 
 - Dataset has no missing values.
 - Numeric fields are already represented with numeric dtypes; no numeric-looking text fields were detected.
@@ -103,11 +99,8 @@ Tolerance: **$0.01**; a mismatch is a row where the absolute difference exceeds 
 - The unrounded cost formula passes the $0.01 tolerance check.
 - IQR outliers are present in `Usage Quantity`, `Unrounded Cost ($)`, `Rounded Cost ($)`, and `Total Cost (INR)`; these are statistical flags for review, not automatically invalid records.
 
+## Additional Reviewer-Requested Validations
 
-## Additional reviewer-requested validations
-
-### Rounded Cost ($) versus Unrounded Cost ($)
-- 
 ### Rounded Cost ($) versus Unrounded Cost ($)
 
 - Compared all 124,275 rows against nearest-whole-dollar rounding using pandas round-half-to-even semantics.
@@ -119,17 +112,19 @@ Tolerance: **$0.01**; a mismatch is a row where the absolute difference exceeds 
 - The upstream rounding convention needs confirmation.
 - Original dataset values have not been modified. Both mismatches are documented for review.
 
+### Zero Rounded Cost Investigation
 
-### Zero rounded cost investigation
-- 13 rows have zero Rounded Cost ($) and/or Total Cost (INR); all 13 have both fields equal to zero.
-- Their underlying Unrounded Cost ($) values range from $0.1382 to $0.4893, all below $0.50. These zero amounts are consistent with rounding to the nearest whole dollar. The INR zeros follow from the rounded USD amount being zero.
+- 13 rows have zero `Rounded Cost ($)` and/or `Total Cost (INR)`; all 13 have both fields equal to zero.
+- Their underlying `Unrounded Cost ($)` values range from $0.1382 to $0.4893, all below $0.50. These zero amounts are consistent with rounding to the nearest whole dollar. The INR zeros follow from the rounded USD amount being zero.
 
-### Date validation
+### Date Validation
+
 - Parsed both usage date columns as datetimes: parse failures = 0.
 - Rows where Usage End Date is earlier than Usage Start Date: **0**.
 - Rule: `Usage End Date >= Usage Start Date`.
 
-### Negative quantities and prices
+### Negative Quantities and Prices
+
 - Negative Usage Quantity values: **0**.
 - Negative Cost per Quantity ($) values: **0**.
-- No negative values were observed in either field. Keep the validation in place for future loads. If future negative entries represent credits/refunds/reversals, preserve and classify them rather than silently removing them; if the feed is charges-only, flag them for review.
+- No negative values were observed in either field. Keep the

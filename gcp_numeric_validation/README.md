@@ -1,21 +1,39 @@
 # GCP Cloud Billing Numeric Validation
 
-1. Keep the source file at `data/data.csv`.
-2. Install: `pip install pandas numpy jupyter ipykernel`.
-3. Open `02_numeric_checks.ipynb` in Jupyter or VS Code and choose a Python 3 kernel.
-4. Run all cells. The notebook writes `outputs/cost_mismatches.csv`.
-5. Read `reports/numeric_validation_report.md` and `reports/sql_notes.md`.
+## Project Overview
 
-The notebook included here was executed successfully against the supplied CSV.
-## Project Validation Summary
+This project performs numeric validation and analysis of GCP Cloud Billing data using Python, Pandas, NumPy, Jupyter Notebook, and SQLite.
 
-### Dataset Information
-- Dataset: GCP Cloud Billing Cost
-- Source: Hugging Face
-- Total Records: 124,275
-- Total Columns: 15
+## Dataset Information
 
-### Validation Performed
+- **Dataset:** GCP Cloud Billing Cost
+- **Source:** Hugging Face
+- **Total Records:** 124,275
+- **Total Columns:** 15
+- **Dataset Location:** `gcp_numeric_validation/data/data.csv`
+
+Keep the source CSV file at the specified location.
+
+## Installation
+
+Run the following command from the repository root:
+
+```bash
+pip install pandas numpy jupyter ipykernel
+```
+
+## How to Run Numeric Validation
+
+1. Open the project repository in VS Code or a terminal.
+2. Ensure the dataset exists at `gcp_numeric_validation/data/data.csv`.
+3. Open `gcp_numeric_validation/02_numeric_checks.ipynb` in Jupyter Notebook or VS Code.
+4. Select a Python 3 kernel.
+5. Run all notebook cells.
+
+The notebook generates the validation output files in `gcp_numeric_validation/outputs/`.
+
+## Validation Performed
+
 - Data type and missing value checks
 - Numeric statistical analysis
 - Zero-value identification
@@ -26,7 +44,8 @@ The notebook included here was executed successfully against the supplied CSV.
 - Date sequence validation
 - Negative quantity and unit price checks
 
-### Key Findings
+## Key Findings
+
 - No missing values were identified.
 - No CPU or Memory range violations were found.
 - No invalid date sequences were found.
@@ -34,42 +53,40 @@ The notebook included here was executed successfully against the supplied CSV.
 - Two rounded-cost mismatches were identified and investigated.
 - Thirteen zero-cost records were investigated and found consistent with whole-dollar rounding.
 
-### Tools and Technologies
-Python, Pandas, Jupyter Notebook, SQL, VS Code, Git and GitHub.
+## SQLite Database Loading
 
-### How to Run
-### How to Run
+Run the SQL loader from the repository root:
 
-1. Clone or download the project repository.
-2. Install the required Python libraries:
+```bash
+python gcp_numeric_validation/sql/02_load.py
+```
 
-   ```bash
-   pip install pandas numpy
-   ```
+The script:
 
-3. Open `gcp_numeric_validation/02_numeric_checks.ipynb` in Jupyter Notebook or VS Code.
-4. Select the Python kernel.
-5. Run all notebook cells to execute the numeric validations.
+- Reads the source CSV dataset.
+- Creates and loads the SQLite database.
+- Validates the expected row count of 124,275.
+- Validates the expected total unrounded cost of $176,460,601.38.
+- Raises an error and exits unsuccessfully if either validation fails.
 
-### SQL Database Loading
+The SQLite database is generated locally at `gcp_numeric_validation/cloud_billing.db` and should not be committed to GitHub.
 
-1. Ensure the dataset is available at `gcp_numeric_validation/data/data.csv`.
-2. Run the SQL loader from the repository root:
+## Generated Output Files
 
-   ```bash
-   python gcp_numeric_validation/sql/02_load.py
-   ```
+The numeric validation generates four CSV files in `gcp_numeric_validation/outputs/`:
 
-3. The script creates and loads the SQLite database and validates the expected row count and total cost. It raises an error if validation fails.
+1. `cost_mismatches.csv`
+2. `date_validation_issues.csv`
+3. `rounded_cost_mismatches.csv`
+4. `zero_cost_investigation.csv`
 
-### Generated Output Files
+## Validation Reports
 
-The numeric validation generates these four CSV files in the `gcp_numeric_validation/outputs/` folder:
+The detailed reports are available in `gcp_numeric_validation/reports/`:
 
-- `cost_mismatches.csv`
-- `date_validation_issues.csv`
-- `rounded_cost_mismatches.csv`
-- `zero_cost_investigation.csv`
+- `numeric_validation_report.md`
+- `sql_notes.md`
 
-Validation reports are available in the `gcp_numeric_validation/reports/` folder.
+## Tools and Technologies
 
+Python, Pandas, NumPy, Jupyter Notebook, SQLite, VS Code, Git, and GitHub.

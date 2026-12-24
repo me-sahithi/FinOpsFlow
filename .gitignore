@@ -1,3 +1,8 @@
+# Dataset folders
 data/
+
+# Generated date-cleaning output
 Member_1_Date_Cleaning/date_cleaned_data.csv
+
+# Local SQLite database
 /gcp_numeric_validation/cloud_billing.db
