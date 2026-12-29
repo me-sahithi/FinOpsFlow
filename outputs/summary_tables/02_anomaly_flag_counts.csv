@@ -1,0 +1,5 @@
+Flag,Rule,Rows,Cost of flagged rows ($)
+ZERO_COST,Rounded Cost = $0,13,4.3427999999999995
+HIGH_COST,Cost above service mean + 4 x std,358,2256937.0497999997
+LONG_WINDOW,"Window longer than 1,000 hours",367,1089061.6420304398
+UTIL_EXTREME,CPU or Memory exactly 0% or 100%,28,34291.05804788
