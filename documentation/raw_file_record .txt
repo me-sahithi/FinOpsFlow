@@ -1,0 +1,51 @@
+RAW FILE VERIFICATION
+
+Member Name: Sahithi Ch
+
+File Name: data.csv
+
+Number of Rows: 124,275
+Number of Columns: 15
+File Size: 18,937,537 bytes
+
+Verification Status: PASS
+
+Notes: Original dataset verified successfully.
+===============================================================
+2) Member Name: Ankesh Nagdive
+
+File Name: data.csv
+
+Number of Rows: 124,275  (excluding the header)
+Number of Columns: 15
+File Size: 18 mb (18,937,537) bytes
+
+Verification Status: PASS
+
+Notes: Original dataset verified successfully.
+===============================================================
+
+3) Member Name : Saurabh Vanjari
+
+File Name: data.csv
+
+Number of Rows: 124,275
+Number of Columns: 15
+File Size: 18,937,537 bytes
+
+Verification Status: PASS
+
+Notes: Original dataset verified successfully.
+===============================================================
+
+4) Member Name : Mahalakshmi
+
+File Name: data.(1).csv
+
+Number of Rows: 124275
+Number of Columns: 15
+File Size: 18937537 bytes
+
+Verification Status: PASS
+
+Notes: Original dataset verified successfully.
