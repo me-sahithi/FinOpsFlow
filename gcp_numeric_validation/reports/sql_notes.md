@@ -45,3 +45,21 @@ Suggested SQL types are based on the observed CSV fields and values. Adjust prec
 ### Rounded cost and zero amounts
 - Compare `Rounded Cost ($)` with `Unrounded Cost ($)` rounded to the nearest whole dollar. The observed mismatch count is 2 of 124,275. The two mismatches are exact .50 ties and reflect a tie-breaking convention difference; agree the rounding mode with the upstream billing system before enforcing a strict database constraint.
 - 13 rows have both `Rounded Cost ($)` and `Total Cost (INR)` equal to zero. Their unrounded USD amounts range from $0.1382 to $0.4893, below $0.50, so the zeros are consistent with whole-dollar rounding.
+## Actual SQLite Implementation
+
+The project uses SQLite with a table named `cloud_billing`.
+
+The implemented data types are:
+
+- TEXT: Resource ID, Service Name, Usage Unit, Region / Zone, Usage Start Date and Usage End Date.
+- REAL: Usage Quantity, CPU Utilization, Memory Utilization, Cost per Quantity and Unrounded Cost.
+- INTEGER: Network Inbound Data, Network Outbound Data, Rounded Cost and Total Cost.
+
+The SQLite loader performs the following validations:
+
+1. Checks that the expected row count is 124,275.
+2. Checks that the expected unrounded cost total is $176,460,601.38.
+3. Raises an error if either validation fails.
+4. Exits with a non-zero status code when validation fails.
+
+The database validation completed successfully with matching row counts and total costs.
