@@ -90,3 +90,19 @@ The detailed reports are available in `gcp_numeric_validation/reports/`:
 ## Tools and Technologies
 
 Python, Pandas, NumPy, Jupyter Notebook, SQLite, VS Code, Git, and GitHub.
+## Running the SQLite Database Loader
+
+Run the following command from the repository root:
+
+```bash
+python gcp_numeric_validation/sql/02_load.py
+```
+
+The loader reads the billing CSV dataset, creates the SQLite table using the defined schema, and inserts the records into the database.
+
+After loading, it validates:
+
+- Total number of records against the expected count of 124,275.
+- Total unrounded cost against the expected value of $176,460,601.38.
+
+The loader reports PASS when both validations succeed. If either validation fails, it raises an error and exits with a non-zero status code.
