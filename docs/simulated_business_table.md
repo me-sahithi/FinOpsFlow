@@ -1,5 +1,6 @@
 # FinOpsFlow – Simulated Business Table
 
+**Last reviewed:** 31 December 2026
 ## 1. Purpose
 
 The simulated business table provides illustrative business context for the cloud billing dataset.
