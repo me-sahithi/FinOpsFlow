@@ -1,103 +1,80 @@
 
+from pathlib import Path
 import sqlite3
 import pandas as pd
 
-# Project file paths
-CSV_PATH = "data/data.csv"
-DB_PATH = "data/finopsflow.db"
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+CSV_PATH = PROJECT_ROOT / "data" / "data.csv"
+DB_PATH = PROJECT_ROOT / "data" / "finopsflow.db"
 
 print("Loading original CSV...")
 csv_df = pd.read_csv(CSV_PATH)
 
 print("Connecting to SQLite database...")
-connection = sqlite3.connect(DB_PATH)
 
-# 1. Total record count
-csv_count = len(csv_df)
+with sqlite3.connect(DB_PATH) as connection:
+    sql_count = pd.read_sql_query(
+        "SELECT COUNT(*) AS total FROM fact_cloud_billing",
+        connection
+    ).iloc[0, 0]
 
-sql_count = pd.read_sql_query(
-    "SELECT COUNT(*) AS total FROM fact_cloud_billing",
-    connection
-).iloc[0, 0]
+    sql_cost = pd.read_sql_query(
+        "SELECT SUM(unrounded_cost) AS total FROM fact_cloud_billing",
+        connection
+    ).iloc[0, 0]
 
-# 2. Total cloud cost
-csv_cost = csv_df["Unrounded Cost ($)"].sum()
+    sql_monthly_count = pd.read_sql_query(
+        """
+        SELECT month_key, COUNT(*) AS sql_records
+        FROM fact_cloud_billing
+        GROUP BY month_key
+        """,
+        connection
+    )
 
-sql_cost = pd.read_sql_query(
-    "SELECT SUM(unrounded_cost) AS total FROM fact_cloud_billing",
-    connection
-).iloc[0, 0]
+    sql_monthly_cost = pd.read_sql_query(
+        """
+        SELECT month_key, SUM(unrounded_cost) AS sql_cost
+        FROM fact_cloud_billing
+        GROUP BY month_key
+        """,
+        connection
+    )
 
-# 3. Monthly record counts
-csv_df["Usage Start Date"] = pd.to_datetime(
-    csv_df["Usage Start Date"]
-)
-csv_df["month_key"] = (
-    csv_df["Usage Start Date"].dt.strftime("%Y-%m")
-)
+    sql_service_cost = pd.read_sql_query(
+        """
+        SELECT ds.service_name, SUM(f.unrounded_cost) AS sql_cost
+        FROM fact_cloud_billing f
+        JOIN dim_service ds ON f.service_id = ds.service_id
+        GROUP BY ds.service_name
+        """,
+        connection
+    )
+
+csv_df["Usage Start Date"] = pd.to_datetime(csv_df["Usage Start Date"])
+csv_df["month_key"] = csv_df["Usage Start Date"].dt.strftime("%Y-%m")
 
 csv_monthly_count = (
-    csv_df.groupby("month_key")
-    .size()
-    .reset_index(name="csv_records")
+    csv_df.groupby("month_key").size()
+    .rename("csv_records").reset_index()
 )
 
-sql_monthly_count = pd.read_sql_query(
-    """
-    SELECT month_key, COUNT(*) AS sql_records
-    FROM fact_cloud_billing
-    GROUP BY month_key
-    ORDER BY month_key
-    """,
-    connection
+csv_monthly_cost = (
+    csv_df.groupby("month_key")["Unrounded Cost ($)"].sum()
+    .rename("csv_cost").reset_index()
+)
+
+csv_service_cost = (
+    csv_df.groupby("Service Name")["Unrounded Cost ($)"].sum()
+    .rename("csv_cost").reset_index()
 )
 
 monthly_counts = csv_monthly_count.merge(
-    sql_monthly_count,
-    on="month_key",
-    how="outer"
-)
-
-# 4. Monthly costs
-csv_monthly_cost = (
-    csv_df.groupby("month_key")["Unrounded Cost ($)"]
-    .sum()
-    .reset_index(name="csv_cost")
-)
-
-sql_monthly_cost = pd.read_sql_query(
-    """
-    SELECT month_key, SUM(unrounded_cost) AS sql_cost
-    FROM fact_cloud_billing
-    GROUP BY month_key
-    ORDER BY month_key
-    """,
-    connection
+    sql_monthly_count, on="month_key", how="outer"
 )
 
 monthly_costs = csv_monthly_cost.merge(
-    sql_monthly_cost,
-    on="month_key",
-    how="outer"
-)
-
-# 5. Service-wise costs
-csv_service_cost = (
-    csv_df.groupby("Service Name")["Unrounded Cost ($)"]
-    .sum()
-    .reset_index(name="csv_cost")
-)
-
-sql_service_cost = pd.read_sql_query(
-    """
-    SELECT ds.service_name,
-           SUM(f.unrounded_cost) AS sql_cost
-    FROM fact_cloud_billing f
-    JOIN dim_service ds
-        ON f.service_id = ds.service_id
-    GROUP BY ds.service_name
-    """,
-    connection
+    sql_monthly_cost, on="month_key", how="outer"
 )
 
 service_costs = csv_service_cost.merge(
@@ -106,42 +83,40 @@ service_costs = csv_service_cost.merge(
     right_on="service_name",
     how="outer"
 )
+csv_count = len(csv_df)
+checks = {
+    "Total record count": csv_count == sql_count,
+    "Total cost rounded to cents": round(
+        csv_df["Unrounded Cost ($)"].sum(), 2
+    ) == round(sql_cost, 2),
+    "Monthly record counts": (
+        monthly_counts["csv_records"].eq(
+            monthly_counts["sql_records"]
+        )
+    ).all(),
+    "Monthly costs": (
+        (monthly_costs["csv_cost"] - monthly_costs["sql_cost"])
+        .abs().fillna(float("inf")) < 0.005
+    ).all(),
+    "Service-wise costs": (
+        (service_costs["csv_cost"] - service_costs["sql_cost"])
+        .abs().fillna(float("inf")) < 0.005
+    ).all(),
+}
 
-# Display results
 print("\n========== RECONCILIATION RESULTS ==========")
+print(f"CSV records: {len(csv_df):,}")
+print(f"SQLite records: {sql_count:,}")
+print(f"CSV cost: ${csv_df['Unrounded Cost ($)'].sum():,.2f}")
+print(f"SQLite cost: ${sql_cost:,.2f}")
 
-print("\n1. Total record count")
-print("CSV:", csv_count)
-print("SQLite:", sql_count)
-print("Match:", csv_count == sql_count)
+for name, passed in checks.items():
+    print(f"{name}: {'PASS' if passed else 'FAIL'}")
 
-print("\n2. Total cloud cost")
-print("CSV:", round(csv_cost, 2))
-print("SQLite:", round(sql_cost, 2))
-print("Difference:", round(csv_cost - sql_cost, 2))
+if not all(checks.values()):
+    failed = [name for name, passed in checks.items() if not passed]
+    raise AssertionError(
+        "Reconciliation failed: " + ", ".join(failed)
+    )
 
-print("\n3. Monthly record counts")
-print(monthly_counts.to_string(index=False))
-
-print("\nMonthly count differences:")
-print(
-    monthly_counts["csv_records"].fillna(0).eq(
-        monthly_counts["sql_records"].fillna(0)
-    ).all()
-)
-
-print("\n4. Monthly cost comparison")
-monthly_costs["difference"] = (
-    monthly_costs["csv_cost"] - monthly_costs["sql_cost"]
-)
-print(monthly_costs.to_string(index=False))
-
-print("\n5. Service-wise cost comparison")
-service_costs["difference"] = (
-    service_costs["csv_cost"] - service_costs["sql_cost"]
-)
-print(service_costs.to_string(index=False))
-
-connection.close()
-
-print("\nReconciliation script completed.")
+print("\nAll reconciliation checks passed!")
