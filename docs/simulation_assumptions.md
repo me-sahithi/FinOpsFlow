@@ -111,3 +111,44 @@ The analysis identified 358 HIGH_COST records across six services.
 ### Interpretation
 
 The HIGH_COST anomalies were concentrated in six Hours-based services. This finding describes the observed dataset and does not establish that these services inherently have higher anomaly risk.
+
+
+
+
+
+
+## 6. Business Unit Economics Assumptions
+
+### Low-Utilization Screening
+
+A record is classified as a low-utilization candidate when both conditions are satisfied:
+
+- CPU Utilization (%) < 20%
+- Memory Utilization (%) < 20%
+
+Both conditions must be true simultaneously.
+
+This screening identifies potential optimization candidates. Low utilization does not automatically indicate wasted resources.
+
+### Cost per Usage Unit
+
+Service-level cost per usage unit is calculated using:
+
+Cost per Unit = Total Unrounded Cost / Total Usage Quantity
+
+The calculation is performed by grouping records by Service Name and Usage Unit.
+
+This weighted calculation uses total service cost divided by total usage, rather than averaging individual record-level rates.
+
+### Eligible Savings Scope
+
+The low-utilization savings analysis is restricted to these six Hours-based services:
+
+- App Engine
+- Cloud Dataflow
+- Cloud Dataproc
+- Cloud SQL
+- Cloud Spanner
+- Compute Engine
+
+Potential savings scenarios of 20%, 30%, and 50% are applied only to the eligible cost of these records.
