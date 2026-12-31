@@ -1,0 +1,5 @@
+Flag,Rule,Rows
+ZERO_COST,Rounded Cost = $0,13
+HIGH_COST,Cost above service mean + 4 x std,358
+LONG_WINDOW,"Window longer than 1,000 hours",367
+UTIL_EXTREME,CPU or Memory exactly 0% or 100%,28
