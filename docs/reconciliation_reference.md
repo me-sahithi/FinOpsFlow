@@ -58,9 +58,11 @@ The difference is due to row-level rounding.
 
 ## 7. Pending Reconciliation
 
+**Last reviewed:** 31 December 2026
+
 - M2 canonical numeric validation: In progress
 - M3 dimension verification: In progress
-- SQL and Python reconciliation: Partially completed; fresh SQLite rebuild and core totals verified, final integrated reconciliation pending
+- SQL and Python reconciliation: Fresh SQLite rebuild and core totals verified; final integrated dataset reconciliation and peer review remain pending
 - Peer review: Pending
 
 ## 8. Notes
