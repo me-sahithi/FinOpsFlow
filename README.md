@@ -79,7 +79,23 @@ The team uses separate branches to manage individual contributions.
 
 ## 7. Project Status
 
-The project is under active development. Data validation, cleaning, documentation, SQL analysis, unit economics, and Power BI dashboard development are being completed in stages.
+**Last updated:** 31 December 2026
+
+Completed work includes:
+- Raw dataset inspection, date cleaning, and master dataset preparation.
+- Exploratory data analysis and documented findings.
+- Secondary numeric validation cross-check.
+- SQLite database rebuild and verification of core record counts and cost totals.
+- Simulated business table generation, validation, and cost allocation reconciliation.
+- Project documentation and GitHub branch-based workflow.
+
+Remaining work includes:
+- Member 2's canonical numeric validation and Member 3's dimension verification.
+- Final integration and reconciliation of all team deliverables.
+- Completion and review of the Power BI dashboard.
+- Peer review, final project report, presentation, and submission.
+
+**Important:** The simulated business table contains hypothetical business assignments. It does not represent actual customers, departments, revenue, or profit. The secondary numeric validation cross-check does not replace Member 2's canonical validation deliverable.
 
 ---
 
