@@ -1,4 +1,4 @@
-# FinOpsFlow – Numeric Data Validation Report
+# FinOpsFlow ? Secondary Numeric Validation Cross-Check Report
 
 **Dataset:** `master_v0.1.csv`  
 **Validation notebook:** `07_numeric_validation.ipynb`  
@@ -7,7 +7,7 @@
 
 ## 1. Objective
 
-To validate numeric fields in the master dataset and identify missing values, negative values, invalid utilisation percentages, cost inconsistencies, and duration calculation issues.
+To independently cross-check numeric fields in the master dataset and document missing values, negative values, invalid utilisation percentages, cost inconsistencies, and duration calculation issues. This is a secondary cross-check, not Member 2's canonical validation deliverable.
 
 ## 2. Numeric Summary
 
@@ -81,7 +81,7 @@ These records are documented for review. Original values were not modified.
 
 ## 9. Overall Conclusion
 
-Numeric validation was completed on all 124,275 records in the master dataset.
+A secondary numeric validation cross-check was completed on all 124,275 records in the master dataset. Member 2's canonical numeric validation remains a separate deliverable.
 
 The checks found no missing or negative numeric values. CPU and memory utilisation, network usage, and duration calculations passed validation. INR conversion consistently follows the rounded USD cost multiplied by 83.
 
@@ -89,4 +89,4 @@ Two records differ from pandas' round-half-to-even calculation. One of these als
 
 The original master dataset was preserved without modification.
 
-**Validation status:** Completed, with two documented rounding inconsistencies.
+**Secondary cross-check status:** Completed, with two documented rounding inconsistencies. This does not mark the canonical M2 validation as complete.
