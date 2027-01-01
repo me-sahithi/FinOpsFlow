@@ -1,0 +1,14 @@
+	Resource ID	Service Name	Usage Quantity	Usage Unit	Region / Zone	CPU Utilization (%)	Memory Utilization (%)	Network Inbound Data (Bytes)	Network Outbound Data (Bytes)	Usage Start Date	Usage End Date	Cost per Quantity ($)	Unrounded Cost ($)	Rounded Cost ($)	Total Cost (INR)	Calculated Cost	Cost Difference
+1	resource_141	Compute Engine	2	Hours	asia-east1	91.97	89.42	29202099348	30050810112	31-01-2022 18:00	31-01-2022 20:00	0.1749	0.3498	0	0	0.3498	0
+2	resource_244	Cloud SQL	4	Hours	europe-west1	85.81	13.78	5.60305E+11	5.60696E+11	06-06-2022 17:00	06-06-2022 21:00	0.1026	0.4104	0	0	0.4104	0
+3	resource_378	Compute Engine	1	Hours	us-central1	45.38	39.89	59829880202	60002133808	03-09-2022 12:00	03-09-2022 13:00	0.4893	0.4893	0	0	0.4893	0
+4	resource_672	App Engine	3	Hours	europe-west1	86.86	22.92	5.48682E+11	5.49134E+11	11-03-2023 20:00	11-03-2023 23:00	0.1241	0.3723	0	0	0.3723	0
+5	resource_448	App Engine	1	Hours	europe-west1	44.85	20.42	6.4428E+11	6.4492E+11	23-04-2023 08:00	23-04-2023 09:00	0.295	0.295	0	0	0.295	0
+6	resource_634	Cloud SQL	3	Hours	asia-south1	81.1	74.34	2.77272E+11	2.77602E+11	23-06-2023 21:00	24-06-2023 00:00	0.1114	0.3342	0	0	0.3342	0
+7	resource_30	Cloud Dataflow	1	Hours	us-east1	33.64	23.21	7768905075	8721326694	25-07-2023 09:00	25-07-2023 10:00	0.1568	0.1568	0	0	0.1568	0
+8	resource_14	Compute Engine	1	Hours	asia-south1	54.54	52.06	7.10457E+11	7.10983E+11	12-08-2023 02:00	12-08-2023 03:00	0.1382	0.1382	0	0	0.1382	0
+9	resource_14	Compute Engine	2	Hours	asia-south1	10.05	73.89	4.36182E+11	4.36203E+11	13-08-2023 06:00	13-08-2023 08:00	0.2021	0.4042	0	0	0.4042	0
+10	resource_77	Cloud Spanner	1	Hours	asia-south1	60.81	50.81	2.45956E+11	2.46371E+11	19-09-2023 09:00	19-09-2023 10:00	0.2042	0.2042	0	0	0.2042	0
+11	resource_515	Compute Engine	1	Hours	europe-west1	27.94	16.76	8.81887E+11	8.82554E+11	28-09-2023 15:00	28-09-2023 16:00	0.2544	0.2544	0	0	0.2544	0
+12	resource_765	App Engine	1	Hours	us-east1	86.14	79.97	7.31256E+11	7.32096E+11	15-10-2023 06:00	15-10-2023 07:00	0.4767	0.4767	0	0	0.4767	0
+13	resource_27	App Engine	1	Hours	us-east1	36.44	72.62	6.8017E+11	6.80438E+11	19-10-2023 08:00	19-10-2023 09:00	0.4573	0.4573	0	0	0.4573	0
