@@ -97,10 +97,21 @@ They should not be interpreted as guaranteed financial savings.
 
 The Power BI CSV imports have been completed.
 The main fact and dimension relationships have been created.
-The first three dashboard pages have been implemented.
-Basic visual interaction testing has been completed.
-Final KPI checks, formatting review and report quality checks remain to be confirmed.
-The remaining dashboard pages are part of the wider team implementation.
+
+Three dashboard pages have been implemented:
+- Executive Overview
+- Resource Utilization
+- Cost Analysis
+
+KPI cards and cost visuals have been added.
+Monthly cost trends and service-level cost breakdowns have been implemented.
+CPU and memory utilisation visuals have been added.
+Top 10 costly resources are displayed.
+Report slicers and visual interactions have been tested.
+Cross-filtering between relevant visuals has been verified.
+The dashboard has been saved as FinOpsFlow_Dashboard.pbix.
+
+Additional dashboard pages and final project integration remain part of the wider team implementation.
 
 ## 9. Dashboard File
 
